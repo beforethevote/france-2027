@@ -40,7 +40,7 @@ export function Hero() {
       </div>
       <p className="mt-4 text-sm text-muted">
         Dernière mise à jour des données : {frDate(store.lastUpdate)} · {store.sources.length} sources consultées · {store.proposals.length} propositions documentées · {store.questions.reduce((a, q) => a + q.positions.length, 0)} positions sourcées.
-        Le site ne se met pas à jour tout seul : voir le <a className="underline" href="#journal">journal des mises à jour</a>.
+        Mise à jour chaque vendredi, après relecture des sources ; rien ne change automatiquement. Voir le <a className="underline" href="#journal">journal des mises à jour</a>.
       </p>
     </header>
   );

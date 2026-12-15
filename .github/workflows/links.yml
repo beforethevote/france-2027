@@ -1,9 +1,9 @@
 name: Liens des sources
 
-# Chaque lundi à 05:00 UTC, avant la mise à jour hebdomadaire. Ouvre (ou met à jour) un ticket si des liens sont à revoir.
+# Chaque vendredi à 14:00 UTC, avant la mise à jour hebdomadaire de 18 h (heure de Paris). Ouvre (ou met à jour) un ticket si des liens sont à revoir.
 on:
   schedule:
-    - cron: "0 5 * * 1"
+    - cron: "0 14 * * 5"
   workflow_dispatch:
 
 permissions:

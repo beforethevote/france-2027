@@ -8,7 +8,7 @@ export function Journal() {
   const { store } = useApp();
   const log = [...store.changelog].sort((a, b) => b.date.localeCompare(a.date));
   return (
-    <Section id="journal" title="Journal des mises à jour" lead={<p>Le site ne se met pas à jour automatiquement. Chaque modification des données est datée et décrite ici ; une information corrigée n'est pas effacée en silence.</p>}>
+    <Section id="journal" title="Journal des mises à jour" lead={<p>Les données sont mises à jour chaque vendredi (le mardi aussi de mars au second tour), après relecture de chaque source. Rien ne se met à jour automatiquement. Chaque modification des données est datée et décrite ici ; une information corrigée n'est pas effacée en silence.</p>}>
       <ol className="space-y-4">
         {log.map((c) => (
           <li key={c.date + c.title} className="card p-5 md:px-7">
@@ -42,7 +42,7 @@ export function Method() {
     "Portraits des candidats : aucune photographie sous licence vérifiée.",
     "Indicateurs d'éducation, de défense, de prix du logement et de l'énergie ; dépense publique par fonction ; comparaisons avec le Royaume-Uni.",
     "Articles 88-1 et 89 de la Constitution : non relus dans le texte.",
-    "Copies archivées des sources et contrôle automatique des liens : non réalisables depuis l'environnement de fabrication.",
+    "Copies archivées des sources : pas encore réalisées (les liens, eux, sont contrôlés chaque semaine).",
     "Historique complet des sondages et notices de la Commission des sondages.",
   ];
   return (
