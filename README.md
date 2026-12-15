@@ -66,7 +66,7 @@ tests/                  vitest
 - Une position manquante s'affiche « Aucune position documentée à ce jour. » Elle n'est jamais déduite du parti.
 - Pas de note, de classement, de score de crédibilité, de pourcentage de faisabilité, de pronostic, ni de total des chiffrages.
 - Au plus cinq propositions phares par candidat ; moins si moins sont documentées.
-- Ordre alphabétique partout ; monogrammes neutres à la place des portraits.
+- Ordre alphabétique partout ; portraits au même format pour tous, initiales quand aucune photographie libre n'existe.
 
 Détail dans `research/methodology.md`.
 

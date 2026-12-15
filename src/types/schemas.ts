@@ -19,6 +19,9 @@ export const SourceSchema = z.object({
   verificationHistory: z.array(z.object({ date, result: text })).min(1),
 });
 
+/** Crédit du portrait. L'image détourée est dans src/assets/portraits/<id>.webp. */
+export const PortraitSchema = z.object({ author: text, year: z.number().int().nullable(), licence: text, licenceUrl: z.string().url().nullable(), source: z.string().url() });
+
 export const CandidateSchema = z.object({
   id: text, name: text, sortKey: text, party: z.string().nullable(), family: text, familyNote: z.string().nullable(),
   status: z.enum(STATUSES), statusNote: z.string().nullable(), announced: date.nullable(), roles: z.string().nullable(),
@@ -27,7 +30,7 @@ export const CandidateSchema = z.object({
   philosophy: z.string().nullable(), priorities: z.array(z.string()),
   record: z.array(z.object({ text, sources: srcIds })),
   evolutions: z.array(z.object({ topic: text, before: text, after: text, beforeDate: z.string(), afterDate: z.string(), explanation: text, sources: srcIds.min(1) })),
-  analyses: z.array(z.unknown()), openQuestions: z.array(z.string()), withdrawn: date.nullable(), portrait: z.string().nullable(),
+  analyses: z.array(z.unknown()), openQuestions: z.array(z.string()), withdrawn: date.nullable(), portrait: PortraitSchema.nullable(),
 });
 
 export const PartySchema = z.object({ id: text, name: text, candidates: z.array(z.string()).min(1), sources: srcIds });

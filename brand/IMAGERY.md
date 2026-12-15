@@ -1,12 +1,12 @@
 # France 2027 · Imagery, illustration and icons
 
-> **Status:** APPROVED (15 December 2026, brand 1.0.0). « No portraits, typographic monograms » is **APPROVED** (the maintainer, 15 December 2026).
+> **Status:** APPROVED (15 December 2026, brand 1.1.0). Candidate portraits are **APPROVED** in one style only, « Out of frame » (D-19, the maintainer, 15 December 2026).
 
 ## 1. The principle
 
-**The picture is the data.** La Une's pictures are charts, maps, schemas, typographic figures and the hatch. We do not use photos of candidates, stock photos of « France » or decorative illustrations.
+**The picture is the data.** La Une's pictures are charts, maps, schemas, typographic figures and the hatch. Candidate portraits are the one exception, in a single style. We do not use stock photos of « France » or decorative illustrations.
 
-Why: photos of real people are hard to keep fair across 51 personalities (quality, angle, mood), need image rights, and read as endorsement or caricature. Stock photos (flags, ballot boxes, the Élysée) look generic and official.
+Why one portrait style: photos of 51 people differ in quality, angle and mood. The same crop, eye line, size and black-and-white treatment keeps them equal. Stock photos (flags, ballot boxes, the Élysée) look generic and official.
 
 ## 2. What we use
 
@@ -16,12 +16,13 @@ Why: photos of real people are hard to keep fair across 51 personalities (qualit
 | Maps | Territorial data (by département or région) | Real borders (IGN Admin Express, Licence Ouverte), blue sequential scale, hairline borders in paper colour, no relief, no satellite |
 | Schemas | Rules and procedures (sponsorships, two rounds, powers) | Square cells, rules and hatch, no pictograms of people |
 | Typographic figures | Key numbers | Spectral 800 figures (tabular) on a hairline |
-| Monograms | To identify a candidate | Initials in Hanken Grotesk 700, 1 px ink circle, no colour, same size for everyone |
+| Portraits « Out of frame » | To identify a candidate | Freely licensed photo, cut out, black and white, head rising above an ink panel. Same size and eye line for everyone, never retouched |
+| Initials on the hatch | No freely licensed photo yet | Initials in Spectral 800 on the hatch, same size as the portraits |
 | The hatch | No data, not documented | 135°, 1 px every 6 px |
 
 ## 3. Photography · if ever needed
 
-Only for documents and places (an archive page, the Conseil constitutionnel building for a news item), never people. When used:
+Candidate portraits follow D-19: the file is `src/assets/portraits/<id>.webp`, the credit is the `portrait` field in `data/candidates.json`, and both are shown on the site. Other photos are only for documents and places (an archive page, the Conseil constitutionnel building for a news item). When used:
 - Black and white or desaturated, as found in public archives, with credit and licence next to it.
 - Licence must allow reuse: public domain, Licence Ouverte (Etalab) or CC BY with attribution. Record it in the source register.
 - No AI-generated photos, ever. Generated images of real places or people could be mistaken for documents.

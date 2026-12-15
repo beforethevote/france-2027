@@ -92,7 +92,7 @@ Contrast is measured against WCAG 2.2. Values marked « text » pass 4.5:1 as te
 - **One-series charts:** the series in ink. The highlighted point or period in red.
 - **Measured quantities (maps, intensity):** a single blue scale, light to deep: `#DCEBF0 #A9CFDC #6AA8BF #2F7A99 #0B4F6C`. It is never used for candidates or parties.
 - **Categories that are not people (themes, sources):** a validated categorical palette is defined in phase 4 with the dataviz checker.
-- **Candidates never get a colour.** They are told apart by name, position (alphabetical) and monogram.
+- **Candidates never get a colour.** They are told apart by name, position (alphabetical) and portrait.
 
 ## 6. Typography · APPROVED
 
@@ -157,6 +157,6 @@ These make the brand recognisable without its logo:
 | Write « 119,0 % du PIB (fin juin 2026) » | Write « près de 120 % » without a date |
 | Use the scroll story for a real sequence (dates, steps) | Add scroll effects to a simple list |
 | Keep the interface ink on paper | Add tinted cards, gradients or shadows for « depth » |
-| Use monograms (initials) | Use portraits, caricatures or AI faces of real people |
+| Use the same « Out of frame » portrait for everyone, with its credit (D-19) | Use caricatures, AI faces, retouched faces or a bigger portrait for one person |
 | Self-host fonts | Load fonts from a third-party CDN |
 | Keep the tagline exact: « Comprendre avant de choisir » | Paraphrase or translate it in the logo |

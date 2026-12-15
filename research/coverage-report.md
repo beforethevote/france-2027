@@ -35,7 +35,7 @@
 - **Sondages** : pas d'historique ; enquêtes de juillet 2026 reprises de Wikipédia.
 - **Droit** : articles 88-1 et 89 non relus ; conformité européenne des mesures rapportée d'après Toute l'Europe, sans lecture des traités.
 - **Archivage** : aucune copie archivée des sources ; contrôle automatique des liens impossible depuis l'environnement de fabrication (requêtes sortantes bloquées).
-- **Portraits** : monogrammes à la place des photographies, faute de licence vérifiée.
+- **Portraits** : 44 sur 51, sous licence libre (Wikimedia Commons). Manquent : Augustin Billetdoux, Joël Chevé, Christian Collovati, Selma Labib, Jean-François Legendre, Mira Markovic, Benoît Mathieu.
 
 ## À chercher ensuite (par priorité)
 
@@ -50,7 +50,7 @@
 9. Notices de la Commission des sondages ; historique des enquêtes.
 10. Votes au Parlement, déclarations HATVP, comptes de campagne.
 11. Liste officielle des candidats (attendue le 16 mars 2027) : passage au statut « validée ».
-12. Portraits sous licence libre (Wikimedia Commons) avec crédit.
+12. Portraits manquants ou de qualité insuffisante : les demander aux équipes de campagne.
 
 ## Contrôles exécutés
 

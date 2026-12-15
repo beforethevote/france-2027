@@ -1,14 +1,14 @@
 # France 2027 · Design decisions
 
 Every brand and design decision, with its status, date, who decided and why.
-**APPROVED** decisions change only through the process in `design-system/GOVERNANCE.md` (phase 7). **PROPOSED** decisions are open until the maintainer reviews them. All of D-01 to D-18 were approved on 2026-12-15 (brand 1.0.0).
+**APPROVED** decisions change only through the process in `design-system/GOVERNANCE.md` (phase 7). **PROPOSED** decisions are open until the maintainer reviews them. All of D-01 to D-18 were approved on 2026-12-15 (brand 1.0.0). D-19 replaced D-04 later the same day (brand 1.1.0).
 
 | # | Decision | Status | Date | By | Why |
 |---|---|---|---|---|---|
 | D-01 | Keep the name « France 2027 · Comprendre avant de choisir » | APPROVED | 2026-12-15 | Maintainer | Name already in use; tagline is the promise |
-| D-02 | No party colours; candidates told apart by name, order and monogram | APPROVED | 2026-12-15 | Maintainer | Neutrality; 51 personalities can't be coloured fairly |
+| D-02 | No party colours; candidates told apart by name, order and portrait | APPROVED | 2026-12-15 | Maintainer | Neutrality; 51 personalities can't be coloured fairly |
 | D-03 | General public on phones is the first audience | APPROVED | 2026-12-15 | Maintainer | Decides default density |
-| D-04 | Typographic monograms, no portraits | APPROVED | 2026-12-15 | Maintainer | Fairness, rights, no implied endorsement |
+| D-04 | Typographic monograms, no portraits | REPLACED by D-19 | 2026-12-15 | Maintainer | Fairness, rights, no implied endorsement |
 | D-05 | Add map data (départements, 2022 results) to the data plan | APPROVED | 2026-12-15 | Maintainer | Needed for map stories; data work, not brand |
 | D-06 | Direction « La Une » (broadsheet) | APPROVED | 2026-12-15 | Maintainer | Picked from 5 directions; « Atlas » combination tried and rejected the same day |
 | D-07 | Scroll storytelling (pinned graphic, scrolling steps) as a signature pattern | APPROVED | 2026-12-15 | Maintainer | Inspired by the maintainer's references; prototype `brand/` v3 |
@@ -23,6 +23,7 @@ Every brand and design decision, with its status, date, who decided and why.
 | D-16 | Icons: Lucide only, 1.5 px stroke | APPROVED | 2026-12-15 | Maintainer (proposed by Claude) | Already a dependency; ISC licence |
 | D-17 | No AI-generated photos; generated illustrations only for abstract openers, no people | APPROVED | 2026-12-15 | Maintainer (proposed by Claude) | Avoids fake documents and likenesses |
 | D-18 | Motion: purposeful only, off under reduced motion | APPROVED | 2026-12-15 | Maintainer (proposed by Claude) | Accessibility; motion explains data |
+| D-19 | Candidate portraits, « Out of frame » style: cut out, black and white, head rising above an ink panel; same size, eye line and treatment for everyone; initials on the hatch when no free photo exists | APPROVED | 2026-12-15 | Maintainer | Replaces D-04. Faces make 51 people easier to recognise; one treatment keeps them equal |
 
 ## Rejected options (for the record)
 
@@ -33,7 +34,7 @@ Every brand and design decision, with its status, date, who decided and why.
 | Party colours | 2026-12-15 | D-02 |
 | Logos La manchette, Le tampon d'édition (« F + 27 », drawn in v0.1.0), Les guillemets, Le su et le reste | 2026-12-15 | The maintainer picked « Le point » |
 | Pairings Source Serif 4 + Libre Franklin (v0.1.0), Newsreader + Libre Franklin, Frank Ruhl Libre + Schibsted Grotesk, Besley + Archivo | 2026-12-15 | The maintainer picked Spectral + Hanken Grotesk |
-| Candidate portraits or drawn likenesses | 2026-12-15 | D-04 |
+| Drawn likenesses, caricatures or AI faces of candidates | 2026-12-15 | D-17, D-19 |
 
 ## Assets of the exploration
 

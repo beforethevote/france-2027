@@ -1,6 +1,6 @@
 # France 2027 · Design system
 
-Version 1.0.0 (brand 1.0.0, 15 December 2026). Everything here applies the approved decisions in `brand/DESIGN-DECISIONS.md`.
+Version 1.1.0 (brand 1.1.0, 15 December 2026). Everything here applies the approved decisions in `brand/DESIGN-DECISIONS.md`.
 
 ## One source of truth
 
@@ -31,7 +31,7 @@ Tailwind utilities (bg-paper, text-muted, border-line…) and component classes 
 | Colour, data | `data-1` … `data-5` | Sequential blue for measured quantities only. Never candidates or parties |
 | Font | `serif` (Spectral), `sans` (Hanken Grotesk), `mono` (system) | Self-hosted from Fontsource, OFL |
 | Type scale | `display`, `h1`, `h2`, `h3`, `lede`, `body`, `figure`, `ui`, `label` | Classes `.t-display` … `.t-label`; mobile sizes below 640 px |
-| Radius | `none` (default), `sm`, `full` | All Tailwind radii map to `none`: the layout is square. `rounded-full` only for monograms and dots |
+| Radius | `none` (default), `sm`, `full` | All Tailwind radii map to `none`: the layout is square. `rounded-full` only for dots |
 | Shadow | none | All Tailwind shadows are empty: depth comes from rules, not shadows |
 | Rule | `hair` 1px, `thick` 4px, `gap` 3px | The double rule: `.rule-double` |
 | Motion | `fast` 150ms, `base` 200ms, `story` 1000ms, `ease-out`, `ease-story`, `reveal` 14px | Off under `prefers-reduced-motion` |

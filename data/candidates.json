@@ -32,7 +32,13 @@
     "analyses": [],
     "openQuestions": [],
     "withdrawn": null,
-    "portrait": null
+    "portrait": {
+      "author": "Kokluts",
+      "year": 2024,
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nathalie_Arthaud_(LO)_19-05-2024.jpg"
+    }
   },
   {
     "id": "asselineau",
@@ -66,7 +72,13 @@
     "analyses": [],
     "openQuestions": [],
     "withdrawn": null,
-    "portrait": null
+    "portrait": {
+      "author": "Union Populaire Républicaine",
+      "year": 2014,
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_ASSELINEAU.jpg"
+    }
   },
   {
     "id": "attal",
@@ -122,7 +134,13 @@
       "Participera-t-il à une primaire, et se retirerait-il en cas de défaite ?"
     ],
     "withdrawn": null,
-    "portrait": null
+    "portrait": {
+      "author": "Ismail Aissoub",
+      "year": 2025,
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gabriel_Attal_2025_(close_crop).jpg"
+    }
   },
   {
     "id": "autain",
@@ -155,7 +173,13 @@
     "analyses": [],
     "openQuestions": [],
     "withdrawn": "2026-07-11",
-    "portrait": null
+    "portrait": {
+      "author": "Greenbox",
+      "year": 2021,
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20210821_autin.c_6679_(cropped).jpg"
+    }
   },
   {
     "id": "batho",
@@ -190,7 +214,13 @@
     "analyses": [],
     "openQuestions": [],
     "withdrawn": null,
-    "portrait": null
+    "portrait": {
+      "author": "DeuxSevres79",
+      "year": 2018,
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Delphine_Batho_(cropped-2).png"
+    }
   },
   {
     "id": "becht",
@@ -224,7 +254,13 @@
     "analyses": [],
     "openQuestions": [],
     "withdrawn": null,
-    "portrait": null
+    "portrait": {
+      "author": "Palácio do Planalto",
+      "year": 2023,
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Olivier_Becht_2023_(cropped).jpg"
+    }
   },
   {
     "id": "bertrand",
@@ -259,7 +295,13 @@
     "analyses": [],
     "openQuestions": [],
     "withdrawn": null,
-    "portrait": null
+    "portrait": {
+      "author": "Claudio Centonze / European Union, 2025 / EC – Audiovisual Service",
+      "year": 2025,
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Xavier_Bertrand_-_2025_(cropped).jpg"
+    }
   },
   {
     "id": "billetdoux",
@@ -325,7 +367,13 @@
     "analyses": [],
     "openQuestions": [],
     "withdrawn": null,
-    "portrait": null
+    "portrait": {
+      "author": "Benoît Granier",
+      "year": 2022,
+      "licence": "Licence Ouverte (Etalab)",
+      "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence",
+      "source": "https://commons.wikimedia.org/wiki/File:La_Premi%C3%A8re_ministre_fran%C3%A7aise_%C3%89lisabeth_Borne_(cropped).jpg"
+    }
   },
   {
     "id": "bouamrane",
@@ -358,7 +406,13 @@
     "analyses": [],
     "openQuestions": [],
     "withdrawn": "2026-12-03",
-    "portrait": null
+    "portrait": {
+      "author": "Oumma",
+      "year": 2026,
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Karim_Bouamrane_en_2026_(cropped).jpg"
+    }
   },
   {
     "id": "branco",
@@ -395,7 +449,13 @@
     "analyses": [],
     "openQuestions": [],
     "withdrawn": null,
-    "portrait": null
+    "portrait": {
+      "author": "Web Summit",
+      "year": 2019,
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2019_-_Centre_Stage_-_Day_2_VJR21625_(49024215596).jpg"
+    }
   },
   {
     "id": "breton",
@@ -428,7 +488,13 @@
     "analyses": [],
     "openQuestions": [],
     "withdrawn": null,
-    "portrait": null
+    "portrait": {
+      "author": "European Parliament",
+      "year": 2019,
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hearing_of_Commissioner-designate_Thierry_Breton_(49068069128)_(cropped).jpg"
+    }
   },
   {
     "id": "cazeneuve",
@@ -462,7 +528,13 @@
     "analyses": [],
     "openQuestions": [],
     "withdrawn": null,
-    "portrait": null
+    "portrait": {
+      "author": "Jérémy Barande",
+      "year": 2018,
+      "licence": "CC BY-SA 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bernard_Cazeneuve,_(42399145362)_(cropped).jpg"
+    }
   },
   {
     "id": "cheve",
@@ -563,7 +635,13 @@
     "analyses": [],
     "openQuestions": [],
     "withdrawn": null,
-    "portrait": null
+    "portrait": {
+      "author": "Debout la France",
+      "year": 2019,
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nicolas_Dupont-Aignan,_homme_politique_fran%C3%A7ais.jpg"
+    }
   },
   {
     "id": "durif",
@@ -596,7 +674,13 @@
     "analyses": [],
     "openQuestions": [],
     "withdrawn": null,
-    "portrait": null
+    "portrait": {
+      "author": "chatzefratz",
+      "year": 2013,
+      "licence": "CC BY 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sylvain_Durif,_sur_une_aire_d%27autoroute,_en_2013.png"
+    }
   },
   {
     "id": "egger",
@@ -633,7 +717,13 @@
     "analyses": [],
     "openQuestions": [],
     "withdrawn": null,
-    "portrait": null
+    "portrait": {
+      "author": "Thomas Binet",
+      "year": 2021,
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Clara_Egger.jpg"
+    }
   },
   {
     "id": "fauvergue",
@@ -666,7 +756,13 @@
     "analyses": [],
     "openQuestions": [],
     "withdrawn": null,
-    "portrait": null
+    "portrait": {
+      "author": "Domenjod",
+      "year": 2017,
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jean-Michel_Fauvergue.jpg"
+    }
   },
   {
     "id": "glucksmann",
@@ -722,7 +818,13 @@
       "Quels paramètres (seuil, taux) pour la contribution exceptionnelle sur les patrimoines ?"
     ],
     "withdrawn": null,
-    "portrait": null
+    "portrait": {
+      "author": "© European Union, 2024 – Source: European Parliament",
+      "year": 2024,
+      "licence": "réutilisation autorisée avec mention de la source",
+      "licenceUrl": "https://www.europarl.europa.eu/legal-notice/",
+      "source": "https://commons.wikimedia.org/wiki/File:1720448398743_20240708_GLUCKSMANN_Raphael_FR_006.jpg"
+    }
   },
   {
     "id": "hollande",
@@ -756,7 +858,13 @@
     "analyses": [],
     "openQuestions": [],
     "withdrawn": null,
-    "portrait": null
+    "portrait": {
+      "author": "Christophe Licoppe / European Union, 2024 / EC – Audiovisual Service",
+      "year": 2024,
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Hollande_-_Ceremony_of_Honour_for_Jacques_Delors_-_2024.jpg"
+    }
   },
   {
     "id": "kazib",
@@ -791,7 +899,13 @@
     "analyses": [],
     "openQuestions": [],
     "withdrawn": null,
-    "portrait": null
+    "portrait": {
+      "author": "PabloMorao27",
+      "year": 2021,
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Anasse_Kazib,_d%C3%A9cembre_2021.jpg"
+    }
   },
   {
     "id": "labib",
@@ -859,7 +973,13 @@
     "analyses": [],
     "openQuestions": [],
     "withdrawn": null,
-    "portrait": null
+    "portrait": {
+      "author": "Lemrich / Banque centrale européenne",
+      "year": 2019,
+      "licence": "réutilisation autorisée avec mention de la source",
+      "licenceUrl": null,
+      "source": "https://commons.wikimedia.org/wiki/File:Lagarde_ECB_Portrait_2019.jpg"
+    }
   },
   {
     "id": "lalanne",
@@ -894,7 +1014,13 @@
     "analyses": [],
     "openQuestions": [],
     "withdrawn": null,
-    "portrait": null
+    "portrait": {
+      "author": "Thomas Bresson",
+      "year": 2021,
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lalanne_2021_(cropped).jpg"
+    }
   },
   {
     "id": "lassalle",
@@ -928,7 +1054,13 @@
     "analyses": [],
     "openQuestions": [],
     "withdrawn": null,
-    "portrait": null
+    "portrait": {
+      "author": "Antoine Lamielle",
+      "year": 2017,
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jean_Lassalle.jpg"
+    }
   },
   {
     "id": "le-maire",
@@ -961,7 +1093,13 @@
     "analyses": [],
     "openQuestions": [],
     "withdrawn": null,
-    "portrait": null
+    "portrait": {
+      "author": "Belgian Presidency of the Council of the EU 2024",
+      "year": 2024,
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:EU2024BE_240223_Informal_meeting_of_economic_and_financial_affairs_ministers_Gent_JNZT_0040_(53545889372).jpg"
+    }
   },
   {
     "id": "le-pen",
@@ -1012,7 +1150,13 @@
       "Qui porterait la candidature du RN en cas d'empêchement ? (non documenté dans les sources consultées)"
     ],
     "withdrawn": null,
-    "portrait": null
+    "portrait": {
+      "author": "Vox España",
+      "year": 2025,
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_2025_(cropped).jpg"
+    }
   },
   {
     "id": "legendre",
@@ -1096,7 +1240,13 @@
       "Quel calendrier pour le relèvement de l'âge légal ?"
     ],
     "withdrawn": null,
-    "portrait": null
+    "portrait": {
+      "author": "Grégor Sauvagère",
+      "year": 2026,
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:David_Lisnard_en_2026.jpg"
+    }
   },
   {
     "id": "lucas-landy",
@@ -1129,7 +1279,13 @@
     "analyses": [],
     "openQuestions": [],
     "withdrawn": "2026-07-07",
-    "portrait": null
+    "portrait": {
+      "author": "Greenbox",
+      "year": 2021,
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20210819_lucas.benjamin_5936.jpg"
+    }
   },
   {
     "id": "markovic",
@@ -1196,7 +1352,13 @@
     "analyses": [],
     "openQuestions": [],
     "withdrawn": "2026-09-09",
-    "portrait": null
+    "portrait": {
+      "author": "© European Union",
+      "year": 2023,
+      "licence": "réutilisation autorisée avec mention de la source",
+      "licenceUrl": null,
+      "source": "https://commons.wikimedia.org/wiki/File:Member_of_the_European_Parliament_for_France_Lydie_Massard.jpg"
+    }
   },
   {
     "id": "mathieu",
@@ -1312,7 +1474,13 @@
       "Sur l'OTAN, la portée de l'accord avec Les Écologistes reste disputée entre les deux partis."
     ],
     "withdrawn": null,
-    "portrait": null
+    "portrait": {
+      "author": "jlm2017.fr",
+      "year": 2026,
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jean_Luc_M%C3%A9lenchon_en_mai_2026-_55261894422_(cropped).jpg"
+    }
   },
   {
     "id": "mikolajczak",
@@ -1346,7 +1514,13 @@
     "analyses": [],
     "openQuestions": [],
     "withdrawn": null,
-    "portrait": null
+    "portrait": {
+      "author": "JodyPriour",
+      "year": 2026,
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Antoine_Mikolajczak.png"
+    }
   },
   {
     "id": "mlekuz",
@@ -1379,7 +1553,13 @@
     "analyses": [],
     "openQuestions": [],
     "withdrawn": null,
-    "portrait": null
+    "portrait": {
+      "author": "VL Média",
+      "year": 2026,
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_de_Manolo_Mlekuz_01.png"
+    }
   },
   {
     "id": "philippe",
@@ -1435,7 +1615,13 @@
       "Comment se répartissent les « près de 150 milliards d'économies » mesure par mesure ?"
     ],
     "withdrawn": null,
-    "portrait": null
+    "portrait": {
+      "author": "Wasasaq8",
+      "year": 2024,
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Edouard_Philippe_3x4_crop.jpg"
+    }
   },
   {
     "id": "philippot",
@@ -1470,7 +1656,13 @@
     "analyses": [],
     "openQuestions": [],
     "withdrawn": null,
-    "portrait": null
+    "portrait": {
+      "author": "Thomas Bresson",
+      "year": 2022,
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2022-04-16_16-49-26_MAM-Paris_02.jpg"
+    }
   },
   {
     "id": "pigasse",
@@ -1503,7 +1695,13 @@
     "analyses": [],
     "openQuestions": [],
     "withdrawn": null,
-    "portrait": null
+    "portrait": {
+      "author": "Nathan Fabry",
+      "year": 2026,
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Eurocks2026_TDM_MP_NathanFabry.jpg"
+    }
   },
   {
     "id": "platret",
@@ -1536,7 +1734,13 @@
     "analyses": [],
     "openQuestions": [],
     "withdrawn": null,
-    "portrait": null
+    "portrait": {
+      "author": "Jérémy Viger",
+      "year": 2017,
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:GPlatret.jpg"
+    }
   },
   {
     "id": "polony",
@@ -1570,7 +1774,13 @@
     "analyses": [],
     "openQuestions": [],
     "withdrawn": null,
-    "portrait": null
+    "portrait": {
+      "author": "Georges Biard",
+      "year": 2015,
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Natacha_Polony_Cannes_2015.jpg"
+    }
   },
   {
     "id": "retailleau",
@@ -1621,7 +1831,13 @@
       "Six thèmes du projet ne sont pas encore publiés."
     ],
     "withdrawn": null,
-    "portrait": null
+    "portrait": {
+      "author": "Anthonymontardyfr",
+      "year": 2025,
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bruno_Retailleau_-_Ministre_de_l%27Int%C3%A9rieur_fran%C3%A7ais_(cropped).jpg"
+    }
   },
   {
     "id": "riner",
@@ -1655,7 +1871,13 @@
     "analyses": [],
     "openQuestions": [],
     "withdrawn": null,
-    "portrait": null
+    "portrait": {
+      "author": "Georges Biard",
+      "year": 2016,
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Teddy_Riner_Cannes_2016.jpg"
+    }
   },
   {
     "id": "rohou",
@@ -1688,7 +1910,13 @@
     "analyses": [],
     "openQuestions": [],
     "withdrawn": null,
-    "portrait": null
+    "portrait": {
+      "author": "Erwan Rohou",
+      "year": 2026,
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Erwan-rohou-2026.jpg"
+    }
   },
   {
     "id": "roussel",
@@ -1722,7 +1950,13 @@
     "analyses": [],
     "openQuestions": [],
     "withdrawn": null,
-    "portrait": null
+    "portrait": {
+      "author": "Zouhair NAKARA",
+      "year": 2018,
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Roussel_Fabien_1.jpg"
+    }
   },
   {
     "id": "ruffin",
@@ -1755,7 +1989,13 @@
     "analyses": [],
     "openQuestions": [],
     "withdrawn": "2026-11-21",
-    "portrait": null
+    "portrait": {
+      "author": "Thinkerview",
+      "year": 2022,
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Ruffin_(cropped).jpg"
+    }
   },
   {
     "id": "tondelier",
@@ -1790,7 +2030,13 @@
     "analyses": [],
     "openQuestions": [],
     "withdrawn": "2026-12-13",
-    "portrait": null
+    "portrait": {
+      "author": "Selbymay",
+      "year": 2023,
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Huma2023MarineTondelier_(cropped).jpg"
+    }
   },
   {
     "id": "villepin",
@@ -1836,7 +2082,13 @@
       "Quels âges et montants pour le système de retraite « à trois étages » ?"
     ],
     "withdrawn": null,
-    "portrait": null
+    "portrait": {
+      "author": "Georges Seguin (Okki)",
+      "year": 2010,
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_2_cropped.jpg"
+    }
   },
   {
     "id": "wauquiez",
@@ -1869,7 +2121,13 @@
     "analyses": [],
     "openQuestions": [],
     "withdrawn": "2026-07-01",
-    "portrait": null
+    "portrait": {
+      "author": "Un Gone",
+      "year": 2021,
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Laurent_Wauquiez_2021.jpg"
+    }
   },
   {
     "id": "zemmour",
@@ -1905,6 +2163,12 @@
     "analyses": [],
     "openQuestions": [],
     "withdrawn": null,
-    "portrait": null
+    "portrait": {
+      "author": "Anh De France",
+      "year": 2022,
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_d%27%C3%89ric_Zemmour,_avril_2022.jpg"
+    }
   }
 ]
