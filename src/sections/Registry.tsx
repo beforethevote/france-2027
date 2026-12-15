@@ -73,7 +73,7 @@ export function Registry() {
           ))}
         </ul>
       )}
-      <div className="mt-4"><Note>Aucune copie archivée n'a pu être créée depuis l'environnement de fabrication du site : le champ existe dans chaque fiche et reste à remplir. Les liens n'ont pas été recontrôlés automatiquement depuis le {frDate(store.lastUpdate)}.</Note></div>
+      <div className="mt-4"><Note>Aucune copie archivée n'a encore été créée : le champ existe dans chaque fiche et reste à remplir. Les adresses du registre sont contrôlées chaque semaine ; les liens à revoir sont signalés publiquement dans le dépôt du projet.</Note></div>
     </Section>
   );
 }

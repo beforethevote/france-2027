@@ -1,13 +1,13 @@
 # Mise à jour hebdomadaire
 
-Rythme : chaque lundi matin. Du 1er mars 2027 au second tour (2 mai 2027), aussi le jeudi.
+Rythme : chaque vendredi à 18 h (heure de Paris). Du 1er mars 2027 au second tour (2 mai 2027), aussi le mardi.
 
 Personne ne publie sans relecture : la mise à jour est proposée sous forme de *pull request* ; la publication a lieu à la fusion dans `main`.
 
 ## Déroulé
 
-1. Lundi 05:00 UTC : GitHub Actions contrôle les liens du registre et met à jour le ticket « Liens des sources à revoir ».
-2. Lundi matin : la mise à jour est préparée sur une branche `maj/AAAA-MM-JJ` (voir la liste ci-dessous), avec `npm run refresh` pour savoir quoi revérifier.
+1. Vendredi 14:00 UTC : GitHub Actions contrôle les liens du registre et met à jour le ticket « Liens des sources à revoir ».
+2. Vendredi vers 18 h (heure de Paris) : la mise à jour est préparée sur une branche `maj/AAAA-MM-JJ` (voir la liste ci-dessous), avec `npm run refresh` pour savoir quoi revérifier.
 3. `npm run validate && npm test && npm run build` doivent passer.
 4. Une *pull request* est ouverte avec le compte rendu (modèle plus bas).
 5. Relecture humaine, puis fusion : le site est republié automatiquement.
@@ -22,7 +22,7 @@ Personne ne publie sans relecture : la mise à jour est proposée sous forme de 
 | `timeline.json` | Chaque semaine | Événements de campagne datés et sourcés |
 | `programmes.json` | Chaque semaine | Programme publié, complété ou modifié |
 | `proposals.json`, `questions.json` | Chaque semaine pour les candidats qui ont du nouveau, sinon chaque mois | Positions nouvelles ou modifiées : ajout dans `evolutions`, historique conservé |
-| `sources.json` | Sources utilisées dans la semaine : chaque semaine. Liens : contrôle automatique chaque lundi. Relecture complète : chaque mois | Pages disparues ou modifiées, corrections datées (`--stamp`, `--correct`) |
+| `sources.json` | Sources utilisées dans la semaine : chaque semaine. Liens : contrôle automatique chaque vendredi. Relecture complète : chaque mois | Pages disparues ou modifiées, corrections datées (`--stamp`, `--correct`) |
 | `changelog.json` | À chaque mise à jour | Une entrée par mise à jour ; les corrections restent visibles |
 | `election.json` | Chaque mois, puis chaque semaine à partir de mars | Dates officielles, parrainages, décisions du Conseil constitutionnel, liste officielle (attendue le 16 mars 2027) |
 | `france-indicators.json` | Chaque mois, selon les calendriers de publication INSEE et Eurostat | Inflation (mensuelle), chômage, croissance, dette (trimestriels) |

@@ -119,7 +119,7 @@ export default function App() {
           <FactChecks /><History /><Powers /><Polls /><NotebookSection /><Practical /><Registry /><Journal /><Method />
           <footer className="border-t border-line pt-10">
             <p className="font-serif text-3xl font-medium leading-tight md:text-5xl">Comprendre. Comparer. Vérifier. Choisir.</p>
-            <p className="mt-4 max-w-2xl text-sm text-muted">France 2027 est un observatoire indépendant, sans lien avec un parti, un candidat ou une institution. Il ne donne aucune consigne de vote. Données vérifiées le {store.lastUpdate.split("-").reverse().join("/")} ; elles ne se mettent pas à jour automatiquement.</p>
+            <p className="mt-4 max-w-2xl text-sm text-muted">France 2027 est un observatoire indépendant, sans lien avec un parti, un candidat ou une institution. Il ne donne aucune consigne de vote. Données vérifiées le {store.lastUpdate.split("-").reverse().join("/")} ; elles sont mises à jour chaque vendredi, après relecture, jamais automatiquement. Code et données ouverts : <a className="underline" href="https://github.com/beforethevote/france-2027">github.com/beforethevote/france-2027</a>.</p>
             <p className="mt-2 text-sm text-muted">Pour imprimer cette page ou l'enregistrer en PDF, utilisez la fonction d'impression de votre navigateur (Ctrl + P ou ⌘ + P) : la mise en page s'adapte.</p>
           </footer>
         </main>

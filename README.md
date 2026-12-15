@@ -6,7 +6,7 @@ Site : **https://beforethevote.github.io/france-2027/**
 
 Observatoire neutre et sourcé de l'élection présidentielle française de 2027 (premier tour le 18 avril, second tour le 2 mai). Site d'une seule page, en français, sans serveur : toutes les données sont des fichiers JSON publics, vérifiés à chaque publication. Chaque information renvoie à sa source ; quand une information manque, c'est écrit. Le site ne note personne et ne recommande aucun vote.
 
-La date de l'état des données est affichée sur le site et dans le journal des mises à jour. Le site ne se met pas à jour tout seul (voir « Mettre à jour »).
+**Mise à jour chaque vendredi à 18 h (heure de Paris)**, et aussi le mardi du 1er mars au second tour. Chaque mise à jour est relue avant publication : rien ne se met à jour automatiquement. La date de l'état des données est affichée sur le site et dans le journal des mises à jour (voir « Mettre à jour »).
 
 ## Démarrer
 
@@ -69,7 +69,7 @@ Détail dans `research/methodology.md`.
 
 ## Mettre à jour
 
-Il n'y a pas de mise à jour automatique : chaque donnée est relue à sa source avant d'être publiée. Le rythme visé est d'une mise à jour par semaine (deux par semaine de mars au second tour). Le détail du processus et ce qu'il faut revérifier à chaque passage sont dans [`research/mise-a-jour.md`](research/mise-a-jour.md).
+Il n'y a pas de mise à jour automatique : chaque donnée est relue à sa source avant d'être publiée. Rythme : chaque vendredi à 18 h (heure de Paris), et aussi le mardi du 1er mars au second tour. Le détail du processus et ce qu'il faut revérifier à chaque passage sont dans [`research/mise-a-jour.md`](research/mise-a-jour.md).
 
 1. `npm run refresh` liste les sources consultées il y a plus de 30 jours, les échéances dont la date est passée et l'âge du dernier sondage.
 2. Relire les sources, puis modifier les fichiers de `data/`. Nouvelle source : ajouter une entrée avec l'identifiant `SRC-` suivant (ne jamais réutiliser ni renuméroter un identifiant).
@@ -81,7 +81,7 @@ Il n'y a pas de mise à jour automatique : chaque donnée est relue à sa source
 
 Ne pas écraser une information historique : une candidature retirée passe au statut `retiree` avec sa date ; une position qui change s'ajoute dans `evolutions`.
 
-`npm run check-sources` contrôle les adresses du registre. Il tourne aussi chaque lundi sur GitHub Actions, qui ouvre un ticket « Liens des sources à revoir » si besoin.
+`npm run check-sources` contrôle les adresses du registre. Il tourne aussi chaque vendredi après-midi sur GitHub Actions, avant la mise à jour,, qui ouvre un ticket « Liens des sources à revoir » si besoin.
 
 ## Contribuer
 
