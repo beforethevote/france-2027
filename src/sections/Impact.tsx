@@ -7,13 +7,13 @@ import { euro, frNumber, signed } from "@/lib/format";
 function Calc({ title, who, children, formula, assumptions, limits, sources }: { title: string; who?: string; children: ReactNode; formula: string; assumptions: string[]; limits: string; sources: string[] }) {
   return (
     <article className="card p-5 md:p-7">
-      <h3 className="font-serif text-2xl font-medium">{title}</h3>
+      <h3 className="font-serif text-2xl font-bold">{title}</h3>
       {who && <p className="mt-1 text-sm text-muted">{who}</p>}
       <div className="mt-5">{children}</div>
       <dl className="mt-6 grid gap-4 border-t border-line pt-4 text-sm md:grid-cols-3">
-        <div><dt className="label">Formule</dt><dd className="mt-1 font-mono text-xs leading-relaxed text-ink2">{formula}</dd></div>
-        <div><dt className="label">Hypothèses</dt><dd className="mt-1"><ul className="list-disc space-y-1 pl-4 text-ink2">{assumptions.map((a) => <li key={a}>{a}</li>)}</ul></dd></div>
-        <div><dt className="label">Limites</dt><dd className="mt-1 text-ink2">{limits}</dd></div>
+        <div><dt className="label">Formule</dt><dd className="mt-1 font-mono text-xs leading-relaxed text-ink-2">{formula}</dd></div>
+        <div><dt className="label">Hypothèses</dt><dd className="mt-1"><ul className="list-disc space-y-1 pl-4 text-ink-2">{assumptions.map((a) => <li key={a}>{a}</li>)}</ul></dd></div>
+        <div><dt className="label">Limites</dt><dd className="mt-1 text-ink-2">{limits}</dd></div>
       </dl>
       <div className="mt-4"><Cites ids={sources} showId /></div>
     </article>
@@ -25,7 +25,7 @@ const NumInput = ({ label, value, onChange, min, max, step = 1, suffix }: { labe
   </label>
 );
 const Result = ({ label, value, sub }: { label: string; value: string; sub?: string }) => (
-  <div className="rounded bg-surface2 p-4"><p className="label">{label}</p><p className="num mt-1 font-serif text-3xl font-medium leading-tight">{value}</p>{sub && <p className="mt-1 text-xs text-muted">{sub}</p>}</div>
+  <div className="bg-surface-2 p-4"><p className="label">{label}</p><p className="num mt-1 font-serif text-3xl font-bold leading-tight">{value}</p>{sub && <p className="mt-1 text-xs text-muted">{sub}</p>}</div>
 );
 
 export function Impact() {

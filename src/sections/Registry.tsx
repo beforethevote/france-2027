@@ -32,11 +32,11 @@ export function SourceDrawer({ id, onClose }: { id: string | null; onClose: () =
         <Field label="Ce que la source établit">{s.excerpt ?? "Aucun extrait enregistré."}</Field>
         {s.reference && <Field label="Référence précise">{s.reference}</Field>}
         <Field label="Limites">{s.limitations ?? "Aucune limite particulière relevée."}</Field>
-        <Field label="Adresse"><a className="break-all text-accent underline decoration-1 underline-offset-2" href={s.url} target="_blank" rel="noopener noreferrer">{s.url}</a></Field>
-        <Field label="Copie archivée">{s.archivedUrl ? <a className="break-all text-accent underline" href={s.archivedUrl} target="_blank" rel="noopener noreferrer">{s.archivedUrl}</a> : "Aucune copie archivée enregistrée dans cette version."}</Field>
+        <Field label="Adresse"><a className="link break-all" href={s.url} target="_blank" rel="noopener noreferrer">{s.url}</a></Field>
+        <Field label="Copie archivée">{s.archivedUrl ? <a className="link break-all" href={s.archivedUrl} target="_blank" rel="noopener noreferrer">{s.archivedUrl}</a> : "Aucune copie archivée enregistrée dans cette version."}</Field>
         {s.candidates.length > 0 && <Field label="Candidats concernés"><span className="flex flex-wrap gap-x-3 gap-y-1">{s.candidates.map((c) => <button key={c} type="button" className="underline decoration-1 underline-offset-4" onClick={() => { onClose(); setTimeout(() => openCandidate(c), 50); }}>{store.candidate(c)?.name ?? c}</button>)}</span></Field>}
         {s.themes.length > 0 && <Field label="Thèmes">{s.themes.map((t) => store.themeLabel(t)).join(", ")}</Field>}
-        {s.proposalIds.length > 0 && <Field label="Propositions qui la citent"><ul className="space-y-1">{s.proposalIds.map((p) => <li key={p}><button type="button" className="text-left hover:text-accent" onClick={() => jump("propositions", { kind: "proposition", id: p })}><span className="font-mono text-xs text-muted">{p}</span> {store.proposal(p)?.title}</button></li>)}</ul></Field>}
+        {s.proposalIds.length > 0 && <Field label="Propositions qui la citent"><ul className="space-y-1">{s.proposalIds.map((p) => <li key={p}><button type="button" className="text-left hover:underline underline-offset-4" onClick={() => jump("propositions", { kind: "proposition", id: p })}><span className="font-mono text-xs text-muted">{p}</span> {store.proposal(p)?.title}</button></li>)}</ul></Field>}
         <Field label="Utilisée dans">{uses.length ? uses.join(" · ") : "Nulle part pour l'instant."}</Field>
         <Field label="Historique de vérification"><ul className="space-y-1">{s.verificationHistory.map((v) => <li key={v.date + v.result}><span className="num">{frDate(v.date)}</span> : {v.result}</li>)}</ul></Field>
         <Field label="Corrections">{s.corrections.length ? <ul className="space-y-1">{s.corrections.map((c) => <li key={c.date + c.text}>{frDate(c.date)} : {c.text}</li>)}</ul> : "Aucune correction à ce jour."}</Field>
@@ -65,7 +65,7 @@ export function Registry() {
       {list.length === 0 ? <Empty>Aucune source ne correspond à cette recherche.</Empty> : (
         <ul className="mt-3 max-h-[36rem] divide-y divide-line overflow-y-auto rounded-md border border-line bg-surface">
           {list.map((s) => (
-            <li key={s.id}><button type="button" onClick={() => openSource(s.id)} className="grid w-full gap-x-4 gap-y-0.5 px-4 py-3 text-left hover:bg-surface2 md:grid-cols-[6rem_1fr_auto]">
+            <li key={s.id}><button type="button" onClick={() => openSource(s.id)} className="grid w-full gap-x-4 gap-y-0.5 px-4 py-3 text-left hover:bg-surface-2 md:grid-cols-[6rem_1fr_auto]">
               <span className="font-mono text-xs text-muted md:pt-0.5">{s.id}</span>
               <span className="min-w-0"><span className="block text-sm font-medium">{s.title}</span><span className="block text-xs text-muted">{s.organisation}{s.published ? ` · ${frDate(s.published, true)}` : ""}</span></span>
               <span className="flex items-start gap-1.5"><span className="tag">{CATEGORY_LABEL[s.category]}</span>{!s.primary && <span className="tag">Secondaire</span>}</span>

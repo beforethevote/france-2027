@@ -15,5 +15,5 @@ Texte complet de la licence : https://creativecommons.org/licenses/by/4.0/legalc
 ## Ce qui n'est pas couvert
 
 - **Contenus de tiers.** Les citations, extraits et chiffres repris des sources (programmes, presse, institutions, instituts de sondage, statistiques publiques) restent la propriété de leurs auteurs. Ils sont cités brièvement, avec leur source, au titre du droit de courte citation (article L122-5 du code de la propriété intellectuelle). Les données publiques (INSEE, Eurostat, Banque de France, etc.) restent soumises aux conditions de réutilisation de leurs producteurs, indiquées dans le registre des sources.
-- **Polices de caractères.** Newsreader, IBM Plex Sans et IBM Plex Mono sont distribuées sous SIL Open Font License 1.1 (paquets `@fontsource`, inclus dans le site construit).
+- **Polices de caractères.** Spectral (Production Type) et Hanken Grotesk (Alfredo Marco Pradil) sont distribuées sous SIL Open Font License 1.1 (paquets `@fontsource`, inclus dans le site construit ; textes de licence dans `brand/licenses/`).
 - **Noms et marques.** Les noms des partis, des candidats et des institutions sont utilisés à titre d'information.

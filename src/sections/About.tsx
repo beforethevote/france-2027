@@ -13,8 +13,8 @@ export function Journal() {
         {log.map((c) => (
           <li key={c.date + c.title} className="card p-5 md:px-7">
             <p className="eyebrow"><time dateTime={c.date}>{frDate(c.date)}</time> · {TYPE[c.type]}</p>
-            <h3 className="mt-1 font-serif text-xl font-medium">{c.title}</h3>
-            <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-ink2">{c.details.map((d) => <li key={d}>{d}</li>)}</ul>
+            <h3 className="mt-1 font-serif text-xl font-bold">{c.title}</h3>
+            <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-ink-2">{c.details.map((d) => <li key={d}>{d}</li>)}</ul>
             <p className="mt-2 text-xs text-muted">Fichiers concernés : {c.affected.join(", ")}.</p>
           </li>
         ))}
@@ -49,8 +49,8 @@ export function Method() {
     <Section id="methode" title="Méthode et couverture" lead={<p>Comment ce site est fait, ce qu'il couvre, et ce qui lui manque encore.</p>}>
       <div className="grid gap-8 lg:grid-cols-2">
         <div>
-          <h3 className="font-serif text-xl font-medium">Les règles suivies</h3>
-          <ul className="mt-3 space-y-2.5 text-[0.95rem] text-ink2">
+          <h3 className="font-serif text-xl font-bold">Les règles suivies</h3>
+          <ul className="mt-3 space-y-2.5 text-[0.95rem] text-ink-2">
             <li><strong className="text-ink">Rien n'est inventé.</strong> Chaque chiffre, citation ou position renvoie à un document ouvert et lu le {frDate(store.lastUpdate)}.</li>
             <li><strong className="text-ink">Les mêmes rubriques pour tous.</strong> Chaque proposition est décrite avec les mêmes huit champs, chaque candidat avec la même fiche.</li>
             <li><strong className="text-ink">Les manques sont écrits.</strong> « Aucune position documentée à ce jour » signifie que rien n'a pu être lu, pas que le candidat n'a pas d'avis.</li>
@@ -59,8 +59,8 @@ export function Method() {
             <li><strong className="text-ink">Faits, promesses et analyses sont séparés.</strong> Les chiffres des candidats sont signalés comme tels ; les analyses de l'observatoire aussi.</li>
             <li><strong className="text-ink">Ordre alphabétique.</strong> Aucun candidat n'est mis en avant par la mise en page.</li>
           </ul>
-          <h3 className="mt-8 font-serif text-xl font-medium">Les cinq statuts de candidature</h3>
-          <dl className="mt-3 space-y-2 text-sm text-ink2">
+          <h3 className="mt-8 font-serif text-xl font-bold">Les cinq statuts de candidature</h3>
+          <dl className="mt-3 space-y-2 text-sm text-ink-2">
             <div><dt className="inline font-medium text-ink">Validée par le Conseil constitutionnel : </dt><dd className="inline">figure sur la liste officielle. Aucune avant mars 2027.</dd></div>
             <div><dt className="inline font-medium text-ink">Déclarée : </dt><dd className="inline">la personne a annoncé publiquement sa candidature.</dd></div>
             <div><dt className="inline font-medium text-ink">Investie par un parti : </dt><dd className="inline">désignée par un vote ou une instance de son parti.</dd></div>
@@ -69,10 +69,10 @@ export function Method() {
           </dl>
         </div>
         <div>
-          <h3 className="font-serif text-xl font-medium">Ce qui est couvert</h3>
-          <dl className="mt-3 divide-y divide-line border-y border-line">{covered.map(([k, v]) => <div key={k} className="py-2.5"><dt className="text-sm font-medium">{k}</dt><dd className="text-sm text-ink2">{v}</dd></div>)}</dl>
-          <h3 className="mt-8 font-serif text-xl font-medium">Ce qui manque encore</h3>
-          <ul className="mt-3 list-disc space-y-1.5 pl-5 text-sm text-ink2">{missing.map((m) => <li key={m}>{m}</li>)}</ul>
+          <h3 className="font-serif text-xl font-bold">Ce qui est couvert</h3>
+          <dl className="mt-3 divide-y divide-line border-y border-line">{covered.map(([k, v]) => <div key={k} className="py-2.5"><dt className="text-sm font-medium">{k}</dt><dd className="text-sm text-ink-2">{v}</dd></div>)}</dl>
+          <h3 className="mt-8 font-serif text-xl font-bold">Ce qui manque encore</h3>
+          <ul className="mt-3 list-disc space-y-1.5 pl-5 text-sm text-ink-2">{missing.map((m) => <li key={m}>{m}</li>)}</ul>
         </div>
       </div>
       <div className="mt-6"><Note>Une erreur, une source à ajouter ? Les données sont de simples fichiers JSON, exportables depuis le registre des sources. Le rapport de couverture complet et le journal de recherche sont livrés avec le projet (dossier « research »).</Note></div>

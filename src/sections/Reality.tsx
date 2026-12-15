@@ -25,19 +25,19 @@ export function Reality() {
             return (
               <details key={p.id} className="card group">
                 <summary className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 p-4 md:px-6">
-                  <span className="min-w-0"><span className="font-serif text-lg font-medium leading-snug">{p.title}</span><span className="block text-sm text-muted">{store.candidate(p.candidate)?.name} · {path?.label} · {p.id}</span></span>
-                  <span className="flex flex-wrap gap-1.5">{p.markers.map((m) => <span key={m} className="tag tag-ochre">{MARKER_LABEL[m]}</span>)}</span>
+                  <span className="min-w-0"><span className="font-serif text-lg font-bold leading-snug">{p.title}</span><span className="block text-sm text-muted">{store.candidate(p.candidate)?.name} · {path?.label} · {p.id}</span></span>
+                  <span className="flex flex-wrap gap-1.5">{p.markers.map((m) => <span key={m} className="tag tag-warn">{MARKER_LABEL[m]}</span>)}</span>
                 </summary>
                 <div className="border-t border-line p-4 md:px-6">
                   <dl className="grid gap-x-8 gap-y-4 md:grid-cols-2">
                     {ANALYSIS_DIMENSIONS.map((d) => (
-                      <div key={d}><dt className="label">{DIMENSION_LABEL[d]}</dt><dd className={`mt-1 text-sm ${p.analysis[d] ? "text-ink2" : "text-muted"}`}>{p.analysis[d] ?? "Non analysé dans cette version."}</dd></div>
+                      <div key={d}><dt className="label">{DIMENSION_LABEL[d]}</dt><dd className={`mt-1 text-sm ${p.analysis[d] ? "text-ink-2" : "text-muted"}`}>{p.analysis[d] ?? "Non analysé dans cette version."}</dd></div>
                     ))}
                   </dl>
                   <div className="mt-4 flex flex-wrap items-center gap-3 border-t border-line pt-3 text-sm">
                     <span>Portée par <CandidateName id={p.candidate} /></span>
-                    <button type="button" className="text-accent hover:underline" onClick={() => go("pouvoirs", { kind: "voie", id: p.path })}>Voir le parcours « {path?.label} »</button>
-                    <button type="button" className="text-accent hover:underline" onClick={() => go("propositions", { kind: "proposition", id: p.id })}>Voir la fiche complète</button>
+                    <button type="button" className="link" onClick={() => go("pouvoirs", { kind: "voie", id: p.path })}>Voir le parcours « {path?.label} »</button>
+                    <button type="button" className="link" onClick={() => go("propositions", { kind: "proposition", id: p.id })}>Voir la fiche complète</button>
                   </div>
                   <div className="mt-3"><Cites ids={p.sources} showId /></div>
                 </div>
