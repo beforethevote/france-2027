@@ -1,4 +1,6 @@
 version: 2
+# Mises à jour automatiques limitées aux versions mineures et correctives.
+# Les versions majeures (Vite, TypeScript, React…) se font à la main, avec relecture et tests.
 updates:
   - package-ecosystem: npm
     directory: /
@@ -8,6 +10,9 @@ updates:
       dependances:
         patterns: ["*"]
         update-types: [minor, patch]
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: github-actions
     directory: /
     schedule:
