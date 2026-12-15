@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { checkIntegrity, collectSourceRefs, parseDataset } from "../src/lib/integrity";
+import { readdirSync } from "node:fs";
 import { readRaw } from "../scripts/load";
 
 const raw = readRaw();
@@ -26,6 +27,10 @@ describe("données publiées", () => {
     const n: Record<string, number> = {};
     for (const p of data!.proposals) if (p.flagship) n[p.candidate] = (n[p.candidate] ?? 0) + 1;
     expect(Math.max(...Object.values(n))).toBeLessThanOrEqual(5);
+  });
+  it("ont un fichier pour chaque portrait crédité, et un crédit pour chaque fichier", () => {
+    const files = readdirSync(new URL("../src/assets/portraits/", import.meta.url)).filter((f) => f.endsWith(".webp")).map((f) => f.replace(".webp", "")).sort();
+    expect(files).toEqual(data!.candidates.filter((c) => c.portrait).map((c) => c.id).sort());
   });
   it("ne déclarent aucune candidature validée avant la liste officielle", () => { expect(data!.candidates.filter((c) => c.status === "validee")).toEqual([]); });
   it("ont des hypothèses de sondage qui totalisent 100", () => {

@@ -1,4 +1,4 @@
-import { Note, Section } from "@/components/ui";
+import { Note, PortraitCredit, Section } from "@/components/ui";
 import { useApp } from "@/state/app";
 import { frDate } from "@/lib/format";
 
@@ -34,12 +34,14 @@ export function Method() {
     ["Indicateurs", `${store.indicators.length} indicateurs issus de l'Insee, d'Eurostat, du COR, de la Cour des comptes, du SSMSI, du Citepa.`],
     ["Sondages", `${store.polling.polls.length} tableaux issus de quatre enquêtes ; deux lues dans leur notice d'origine.`],
   ];
+  const portraits = store.candidates.filter((c) => c.portrait);
+  const sansPortrait = store.candidates.filter((c) => !c.portrait);
   const missing = [
     `Programmes des ${store.active.length - det} autres candidatures recensées (fiches essentielles uniquement).`,
     "Chiffrages indépendants des programmes : aucun trouvé à ce jour.",
     "Rubriques de vérification de la presse : non accessibles ; les recoupements sont ceux de l'observatoire.",
     "Votes passés, déclarations d'intérêts et de patrimoine, financement des campagnes.",
-    "Portraits des candidats : aucune photographie sous licence vérifiée.",
+    ...(sansPortrait.length ? [`Portraits sous licence libre : il en manque ${sansPortrait.length} (${sansPortrait.map((c) => c.name).join(", ")}).`] : []),
     "Indicateurs d'éducation, de défense, de prix du logement et de l'énergie ; dépense publique par fonction ; comparaisons avec le Royaume-Uni.",
     "Articles 88-1 et 89 de la Constitution : non relus dans le texte.",
     "Copies archivées des sources : pas encore réalisées (les liens, eux, sont contrôlés chaque semaine).",
@@ -75,6 +77,11 @@ export function Method() {
           <ul className="mt-3 list-disc space-y-1.5 pl-5 text-sm text-ink-2">{missing.map((m) => <li key={m}>{m}</li>)}</ul>
         </div>
       </div>
+      <details className="mt-8 border-y border-line py-3">
+        <summary className="cursor-pointer font-serif text-xl font-bold">Crédits des {portraits.length} portraits</summary>
+        <p className="mt-3 max-w-3xl text-sm text-ink-2">Les photographies viennent de Wikimedia Commons. Toutes ont été recadrées, détourées et passées en noir et blanc, sans retouche du visage. Chaque portrait modifié reste sous la licence de sa photographie d'origine.</p>
+        <ul className="mt-3 gap-x-8 text-sm text-ink-2 md:columns-2">{portraits.map((c) => <li key={c.id} className="mb-2 break-inside-avoid"><strong className="text-ink">{c.name}</strong> : <PortraitCredit c={c} /></li>)}</ul>
+      </details>
       <div className="mt-6"><Note>Une erreur, une source à ajouter ? Les données sont de simples fichiers JSON, exportables depuis le registre des sources. Le rapport de couverture complet et le journal de recherche sont livrés avec le projet (dossier « research »).</Note></div>
     </Section>
   );

@@ -3,6 +3,7 @@ import { Bookmark, BookmarkCheck, X } from "lucide-react";
 import { useApp } from "@/state/app";
 import { frDate, initials, NO_POSITION, STATUS_LABEL, STATUS_SHORT } from "@/lib/format";
 import { isBookmarked, toggleBookmark, type Bookmark as Bm } from "@/lib/notebook";
+import { PORTRAITS } from "@/lib/portraits";
 import type { Candidate, Status } from "@/types/schemas";
 
 export function Section({ id, letter, title, lead, children, aside }: { id: string; letter?: string; title: string; lead?: ReactNode; children: ReactNode; aside?: ReactNode }) {
@@ -50,12 +51,23 @@ export function StatusBadge({ status, long = false }: { status: Status; long?: b
   return <span className={cls} title={STATUS_LABEL[status]}>{long ? STATUS_LABEL[status] : STATUS_SHORT[status]}</span>;
 }
 
-/** Monogramme neutre : aucun portrait sous licence vérifiée n'est disponible dans cette version. */
-export function Avatar({ c, size = 40 }: { c: Candidate; size?: number }) {
-  return (
-    <span aria-hidden="true" className="inline-flex shrink-0 items-center justify-center rounded-full border border-ink bg-paper font-sans font-bold text-ink" style={{ width: size, height: size, fontSize: size * 0.34 }}>
-      {initials(c.name)}
+/** Portrait « hors cadre » : même cadre et même taille pour tous. Sans photographie libre, initiales sur la hachure. */
+export function Avatar({ c, size = 88, lazy = false }: { c: Candidate; size?: number; lazy?: boolean }) {
+  const src = c.portrait ? PORTRAITS[c.id] : undefined;
+  if (!src) return (
+    <span aria-hidden="true" className="hatch inline-flex shrink-0 items-center justify-center border border-line" style={{ width: size, height: size }}>
+      <span className="px-1.5 font-serif font-extrabold leading-tight text-ink" style={{ fontSize: size * 0.22 }}>{initials(c.name)}</span>
     </span>
+  );
+  return <span aria-hidden="true" className="portrait" style={{ width: size, height: size }}><img src={src} alt="" width={size} height={size} loading={lazy ? "lazy" : undefined} decoding="async" /></span>;
+}
+
+/** Crédit obligatoire du portrait : auteur, année, licence, page d'origine. */
+export function PortraitCredit({ c }: { c: Candidate }) {
+  const p = c.portrait;
+  if (!p) return <>Aucune photographie sous licence libre trouvée à ce jour.</>;
+  return (
+    <>{p.author}{p.year && !p.author.includes(String(p.year)) ? `, ${p.year}` : ""}, {p.licenceUrl ? <a className="link" href={p.licenceUrl} target="_blank" rel="noopener noreferrer">{p.licence}</a> : p.licence}, via <a className="link" href={p.source} target="_blank" rel="noopener noreferrer">Wikimedia Commons</a></>
   );
 }
 

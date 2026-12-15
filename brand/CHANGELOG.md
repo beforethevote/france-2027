@@ -2,6 +2,11 @@
 
 Versioning: `MAJOR.MINOR.PATCH`. MAJOR = identity change (logo, typefaces, core colours). MINOR = new rule, asset or pattern. PATCH = wording or fix.
 
+## 1.1.0 · 2026-12-15 · APPROVED
+
+- D-19 replaces D-04: candidates now have portraits in the « Out of frame » style. Candidates without a freely licensed photo show their initials on the hatch.
+- New token `portrait-edge`.
+
 ## 1.0.0 · 2026-12-15 · APPROVED
 
 - The maintainer approved D-11 to D-18 (palette, blue data scale, hatch, « Le fil », Lucide icons, no AI photos, motion). Every decision D-01 to D-18 is now APPROVED.

@@ -10,6 +10,7 @@
   --line: #DCDCDC;
   --line-strong: #8A8A87;
   --hatch: #B9B9B9;
+  --portrait-edge: #E9E9E5;
   --accent: #121212;
   --accent-ink: #FFFFFF;
   --accent-soft: #F1F1EF;
@@ -84,6 +85,7 @@
     --line: #333333;
     --line-strong: #6E6E6B;
     --hatch: #555555;
+    --portrait-edge: #D6D6D1;
     --accent: #F2F2F0;
     --accent-ink: #121212;
     --accent-soft: #1F1F1F;
@@ -110,6 +112,7 @@
   --line: #333333;
   --line-strong: #6E6E6B;
   --hatch: #555555;
+  --portrait-edge: #D6D6D1;
   --accent: #F2F2F0;
   --accent-ink: #121212;
   --accent-soft: #1F1F1F;
@@ -137,6 +140,7 @@
     --line: #DCDCDC;
     --line-strong: #8A8A87;
     --hatch: #B9B9B9;
+    --portrait-edge: #E9E9E5;
     --accent: #121212;
     --accent-ink: #FFFFFF;
     --accent-soft: #F1F1EF;
@@ -165,6 +169,7 @@
   --color-line: var(--line);
   --color-line-strong: var(--line-strong);
   --color-hatch: var(--hatch);
+  --color-portrait-edge: var(--portrait-edge);
   --color-accent: var(--accent);
   --color-accent-ink: var(--accent-ink);
   --color-accent-soft: var(--accent-soft);

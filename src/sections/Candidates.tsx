@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { ExternalLink, Search } from "lucide-react";
-import { Avatar, BookmarkButton, Cites, Drawer, Empty, Field, Note, Section, Segmented, StatusBadge, Verified } from "@/components/ui";
+import { Avatar, BookmarkButton, Cites, Drawer, Empty, Field, Note, PortraitCredit, Section, Segmented, StatusBadge, Verified } from "@/components/ui";
 import { useApp } from "@/state/app";
 import { filterCandidates, MAX_COMPARE, toggleCompare } from "@/lib/filters";
 import { frDate, NO_POSITION, PROGRAMME_LABEL, STATUS_LABEL } from "@/lib/format";
@@ -16,10 +16,11 @@ export function CandidateDrawer({ id, onClose }: { id: string | null; onClose: (
   const jump = (anchor: string, focus?: { kind: string; id: string }) => { onClose(); setTimeout(() => go(anchor, focus), 50); };
   return (
     <Drawer open onClose={onClose} title={c.name} eyebrow={c.party ?? "Sans parti indiqué"} wide>
-      <div className="flex flex-wrap items-center gap-3">
-        <Avatar c={c} size={56} />
+      <div className="flex flex-wrap items-end gap-4">
+        <Avatar c={c} size={136} />
         <div className="flex flex-wrap gap-2"><StatusBadge status={c.status} long /><span className="tag">{PROGRAMME_LABEL[c.programme.status]}</span></div>
       </div>
+      <p className="mt-2 text-xs text-muted">{c.portrait ? "Photo : " : ""}<PortraitCredit c={c} />.{c.portrait ? " Recadrée, détourée, passée en noir et blanc." : ""}</p>
       <div className="mt-4 flex flex-wrap gap-2">
         <BookmarkButton kind="candidat" id={c.id} label={c.name} />
         {c.status !== "retiree" && <button type="button" className="btn btn-sm" aria-pressed={compare.includes(c.id)} disabled={!compare.includes(c.id) && compare.length >= MAX_COMPARE} onClick={() => setCompare(toggleCompare(compare, c.id))}>{compare.includes(c.id) ? "Dans la comparaison" : "Ajouter à la comparaison"}</button>}
@@ -46,7 +47,7 @@ export function CandidateDrawer({ id, onClose }: { id: string | null; onClose: (
       {c.record.length > 0 && <><h3 className="mt-8 font-serif text-lg font-bold">Bilan et fonctions exercées</h3><ul className="mt-2 space-y-2">{c.record.map((r) => <li key={r.text} className="text-sm text-ink-2">{r.text}<div className="mt-1"><Cites ids={r.sources} label={null} /></div></li>)}</ul></>}
       {events.length > 0 && <><h3 className="mt-8 font-serif text-lg font-bold">Dans la chronologie</h3><ul className="mt-2 space-y-2">{events.map((e) => <li key={e.id} className="grid grid-cols-[5.5rem_1fr] gap-2 text-sm"><time className="num text-muted" dateTime={e.date}>{frDate(e.date, true)}</time><span>{e.text}</span></li>)}</ul></>}
       {c.openQuestions.length > 0 && <><h3 className="mt-8 font-serif text-lg font-bold">Ce que l'on ne sait pas encore</h3><ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-ink-2">{c.openQuestions.map((q) => <li key={q}>{q}</li>)}</ul></>}
-      <div className="mt-6"><Note>Non documentés dans cette version : votes passés au Parlement, déclarations d'intérêts et de patrimoine, financement de la campagne. Aucun portrait n'est affiché faute de photographie dont la licence ait été vérifiée.</Note></div>
+      <div className="mt-6"><Note>Non documentés dans cette version : votes passés au Parlement, déclarations d'intérêts et de patrimoine, financement de la campagne.</Note></div>
       <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-line pt-4"><Cites ids={c.sources} showId /><Verified date={c.verified} /></div>
     </Drawer>
   );
@@ -75,7 +76,7 @@ export function Candidates() {
           {list.map((c) => (
             <li key={c.id} className="border-b border-r border-line bg-surface">
               <button type="button" onClick={() => openCandidate(c.id)} className="flex h-full w-full items-start gap-3 p-4 text-left transition-colors hover:bg-surface-2">
-                <Avatar c={c} />
+                <Avatar c={c} lazy />
                 <span className="min-w-0 flex-1">
                   <span className="block font-serif text-lg font-bold leading-snug">{c.name}</span>
                   <span className="block truncate text-sm text-muted">{c.party ?? "Sans parti indiqué"}</span>

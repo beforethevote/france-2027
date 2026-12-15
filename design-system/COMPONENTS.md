@@ -30,7 +30,8 @@ Reuse these before writing new markup. All of them read the tokens only (`design
 
 | Component | Use | Rules |
 |---|---|---|
-| `Avatar` | Candidate monogram | Initials in Hanken Grotesk 700, 1px ink circle, no colour, same size for everyone (D-04) |
+| `Avatar` | Candidate portrait « Out of frame » | Same size for everyone in a given list, no colour. Initials on the hatch when there is no free photo (D-19) |
+| `PortraitCredit` | Credit of a portrait | Author, year, licence and original page. Required wherever a portrait is shown large |
 | `CandidateName` | Name that opens the candidate drawer | `.link` style |
 | `StatusBadge` | Candidacy status | Ink tag for « déclarée / validée », dashed for « potentielle », struck through for « retirée » |
 
