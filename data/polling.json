@@ -1,0 +1,690 @@
+{
+  "intro": "Un sondage décrit des intentions de vote à une date donnée, pour une liste de candidats donnée. Ce n'est pas une prévision. Les hypothèses qui ne testent pas les mêmes candidats ne se comparent pas entre elles : chaque tableau se lit séparément.",
+  "caveats": [
+    "À quatre mois du scrutin, la liste officielle des candidats n'existe pas : elle sera arrêtée par le Conseil constitutionnel en mars 2027.",
+    "Marine Tondelier, testée dans ces enquêtes, a retiré sa candidature le 13 décembre 2026, après le terrain.",
+    "Une marge d'erreur s'applique à chaque score ; deux scores proches ne sont pas forcément différents.",
+    "Seules deux enquêtes ont été lues dans leur notice d'origine. Ce relevé n'est pas un historique complet."
+  ],
+  "verified": "2026-12-14",
+  "polls": [
+    {
+      "id": "ipsos-2026-12",
+      "institute": "Ipsos bva",
+      "sponsors": "CEVIPOF, Le Monde, Fondation Jean-Jaurès, Institut Montaigne",
+      "round": 1,
+      "fieldStart": "2026-11-26",
+      "fieldEnd": "2026-12-03",
+      "published": "2026-12-06",
+      "sample": 12490,
+      "sampleNote": "12 490 personnes inscrites sur les listes électorales ; scores calculés sur les personnes certaines d'aller voter ayant exprimé un choix.",
+      "method": "Enquête en ligne (panel), vague 4 de l'Enquête électorale française.",
+      "margin": "Environ ±0,8 point pour un score de 20 %.",
+      "sources": [
+        "SRC-0042",
+        "SRC-0041"
+      ],
+      "limits": "Tableaux lus par extraction automatique du PDF. Natacha Polony n'est testée que dans la première hypothèse. Aucun second tour relevé dans la partie lue.",
+      "hypotheses": [
+        {
+          "id": "ipsos-h1",
+          "label": "Attal, Lisnard, Philippe et Retailleau candidats",
+          "base": 9376,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 29.5
+            },
+            {
+              "candidate": "melenchon",
+              "v": 17.5
+            },
+            {
+              "candidate": "lisnard",
+              "v": 13.5
+            },
+            {
+              "candidate": "glucksmann",
+              "v": 11
+            },
+            {
+              "candidate": "philippe",
+              "v": 7.5
+            },
+            {
+              "candidate": "attal",
+              "v": 3
+            },
+            {
+              "candidate": "retailleau",
+              "v": 3
+            },
+            {
+              "candidate": "zemmour",
+              "v": 3
+            },
+            {
+              "candidate": "tondelier",
+              "v": 2.5
+            },
+            {
+              "candidate": "villepin",
+              "v": 2.5
+            },
+            {
+              "candidate": "roussel",
+              "v": 2
+            },
+            {
+              "candidate": "dupont-aignan",
+              "v": 2
+            },
+            {
+              "candidate": "riner",
+              "v": 1.5
+            },
+            {
+              "candidate": "polony",
+              "v": 1
+            },
+            {
+              "candidate": "arthaud",
+              "v": 0.5
+            }
+          ]
+        },
+        {
+          "id": "ipsos-h2",
+          "label": "Lisnard et Philippe candidats, sans Attal ni Retailleau",
+          "base": 9265,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 30
+            },
+            {
+              "candidate": "melenchon",
+              "v": 17.5
+            },
+            {
+              "candidate": "lisnard",
+              "v": 15.5
+            },
+            {
+              "candidate": "glucksmann",
+              "v": 12
+            },
+            {
+              "candidate": "philippe",
+              "v": 9.5
+            },
+            {
+              "candidate": "zemmour",
+              "v": 3
+            },
+            {
+              "candidate": "tondelier",
+              "v": 3
+            },
+            {
+              "candidate": "villepin",
+              "v": 3
+            },
+            {
+              "candidate": "roussel",
+              "v": 2
+            },
+            {
+              "candidate": "dupont-aignan",
+              "v": 2
+            },
+            {
+              "candidate": "riner",
+              "v": 2
+            },
+            {
+              "candidate": "arthaud",
+              "v": 0.5
+            }
+          ]
+        },
+        {
+          "id": "ipsos-h3",
+          "label": "Attal et Lisnard candidats, sans Philippe ni Retailleau",
+          "base": 9247,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 30.5
+            },
+            {
+              "candidate": "melenchon",
+              "v": 17.5
+            },
+            {
+              "candidate": "lisnard",
+              "v": 17
+            },
+            {
+              "candidate": "glucksmann",
+              "v": 13
+            },
+            {
+              "candidate": "attal",
+              "v": 6
+            },
+            {
+              "candidate": "zemmour",
+              "v": 3
+            },
+            {
+              "candidate": "tondelier",
+              "v": 3
+            },
+            {
+              "candidate": "villepin",
+              "v": 3.5
+            },
+            {
+              "candidate": "roussel",
+              "v": 2
+            },
+            {
+              "candidate": "dupont-aignan",
+              "v": 2
+            },
+            {
+              "candidate": "riner",
+              "v": 2
+            },
+            {
+              "candidate": "arthaud",
+              "v": 0.5
+            }
+          ]
+        },
+        {
+          "id": "ipsos-h4",
+          "label": "Philippe et Retailleau candidats, sans Attal ni Lisnard",
+          "base": 9165,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 33.5
+            },
+            {
+              "candidate": "melenchon",
+              "v": 17.5
+            },
+            {
+              "candidate": "glucksmann",
+              "v": 13
+            },
+            {
+              "candidate": "philippe",
+              "v": 12
+            },
+            {
+              "candidate": "retailleau",
+              "v": 7
+            },
+            {
+              "candidate": "zemmour",
+              "v": 3.5
+            },
+            {
+              "candidate": "tondelier",
+              "v": 3
+            },
+            {
+              "candidate": "villepin",
+              "v": 3.5
+            },
+            {
+              "candidate": "roussel",
+              "v": 2
+            },
+            {
+              "candidate": "dupont-aignan",
+              "v": 2
+            },
+            {
+              "candidate": "riner",
+              "v": 2.5
+            },
+            {
+              "candidate": "arthaud",
+              "v": 0.5
+            }
+          ]
+        },
+        {
+          "id": "ipsos-h5",
+          "label": "Attal et Retailleau candidats, sans Philippe ni Lisnard",
+          "base": 9102,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 34
+            },
+            {
+              "candidate": "melenchon",
+              "v": 17.5
+            },
+            {
+              "candidate": "glucksmann",
+              "v": 14
+            },
+            {
+              "candidate": "attal",
+              "v": 7.5
+            },
+            {
+              "candidate": "retailleau",
+              "v": 9
+            },
+            {
+              "candidate": "zemmour",
+              "v": 3.5
+            },
+            {
+              "candidate": "tondelier",
+              "v": 3
+            },
+            {
+              "candidate": "villepin",
+              "v": 4
+            },
+            {
+              "candidate": "roussel",
+              "v": 2
+            },
+            {
+              "candidate": "dupont-aignan",
+              "v": 2
+            },
+            {
+              "candidate": "riner",
+              "v": 3
+            },
+            {
+              "candidate": "arthaud",
+              "v": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "odoxa-2026-12",
+      "institute": "Odoxa",
+      "sponsors": "Presse régionale, Public Sénat, Le Nouvel Obs",
+      "round": 1,
+      "fieldStart": "2026-12-02",
+      "fieldEnd": "2026-12-03",
+      "published": "2026-12-08",
+      "sample": 1302,
+      "sampleNote": "1 302 personnes, dont 1 202 inscrites sur les listes électorales.",
+      "method": "Enquête par internet, méthode des quotas.",
+      "margin": "Entre ±1,4 et ±3,3 points selon le score.",
+      "sources": [
+        "SRC-0043"
+      ],
+      "limits": "Ni Gabriel Attal, ni Bruno Retailleau, ni Dominique de Villepin ne figurent dans les hypothèses relevées.",
+      "hypotheses": [
+        {
+          "id": "odoxa-h1",
+          "label": "Lisnard et Philippe candidats",
+          "base": null,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 30.5
+            },
+            {
+              "candidate": "melenchon",
+              "v": 19.5
+            },
+            {
+              "candidate": "lisnard",
+              "v": 17.5
+            },
+            {
+              "candidate": "glucksmann",
+              "v": 11.5
+            },
+            {
+              "candidate": "philippe",
+              "v": 9
+            },
+            {
+              "candidate": "zemmour",
+              "v": 3.5
+            },
+            {
+              "candidate": "riner",
+              "v": 3
+            },
+            {
+              "candidate": "tondelier",
+              "v": 2
+            },
+            {
+              "candidate": "dupont-aignan",
+              "v": 2
+            },
+            {
+              "candidate": "roussel",
+              "v": 1
+            },
+            {
+              "candidate": "arthaud",
+              "v": 0.5
+            }
+          ]
+        },
+        {
+          "id": "odoxa-h2",
+          "label": "Philippe candidat, sans Lisnard",
+          "base": null,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 37
+            },
+            {
+              "candidate": "melenchon",
+              "v": 21
+            },
+            {
+              "candidate": "glucksmann",
+              "v": 13
+            },
+            {
+              "candidate": "philippe",
+              "v": 15.5
+            },
+            {
+              "candidate": "zemmour",
+              "v": 5
+            },
+            {
+              "candidate": "riner",
+              "v": 3
+            },
+            {
+              "candidate": "tondelier",
+              "v": 1.5
+            },
+            {
+              "candidate": "dupont-aignan",
+              "v": 2
+            },
+            {
+              "candidate": "roussel",
+              "v": 1
+            },
+            {
+              "candidate": "arthaud",
+              "v": 1
+            }
+          ]
+        },
+        {
+          "id": "odoxa-h3",
+          "label": "Lisnard candidat, sans Philippe",
+          "base": null,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 31.5
+            },
+            {
+              "candidate": "melenchon",
+              "v": 21
+            },
+            {
+              "candidate": "lisnard",
+              "v": 20
+            },
+            {
+              "candidate": "glucksmann",
+              "v": 14
+            },
+            {
+              "candidate": "zemmour",
+              "v": 4.5
+            },
+            {
+              "candidate": "riner",
+              "v": 3.5
+            },
+            {
+              "candidate": "tondelier",
+              "v": 1.5
+            },
+            {
+              "candidate": "dupont-aignan",
+              "v": 2
+            },
+            {
+              "candidate": "roussel",
+              "v": 1
+            },
+            {
+              "candidate": "arthaud",
+              "v": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "odoxa-2026-12-t2",
+      "institute": "Odoxa",
+      "sponsors": "Presse régionale, Public Sénat, Le Nouvel Obs",
+      "round": 2,
+      "fieldStart": "2026-12-02",
+      "fieldEnd": "2026-12-03",
+      "published": "2026-12-08",
+      "sample": 1302,
+      "sampleNote": "1 302 personnes, dont 1 202 inscrites sur les listes électorales.",
+      "method": "Enquête par internet, méthode des quotas.",
+      "margin": "Entre ±1,4 et ±3,3 points selon le score.",
+      "sources": [
+        "SRC-0043"
+      ],
+      "limits": "Duels hypothétiques : rien n'indique quels candidats seront au second tour.",
+      "hypotheses": [
+        {
+          "id": "odoxa-t2-a",
+          "label": "Le Pen – Mélenchon",
+          "base": null,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 64
+            },
+            {
+              "candidate": "melenchon",
+              "v": 36
+            }
+          ]
+        },
+        {
+          "id": "odoxa-t2-b",
+          "label": "Lisnard – Le Pen",
+          "base": null,
+          "results": [
+            {
+              "candidate": "lisnard",
+              "v": 53
+            },
+            {
+              "candidate": "le-pen",
+              "v": 47
+            }
+          ]
+        },
+        {
+          "id": "odoxa-t2-c",
+          "label": "Le Pen – Philippe",
+          "base": null,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 53.5
+            },
+            {
+              "candidate": "philippe",
+              "v": 46.5
+            }
+          ]
+        },
+        {
+          "id": "odoxa-t2-d",
+          "label": "Le Pen – Glucksmann",
+          "base": null,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 54
+            },
+            {
+              "candidate": "glucksmann",
+              "v": 46
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "harris-2026-07-t2",
+      "institute": "Harris Interactive",
+      "sponsors": "Non relevé",
+      "round": 2,
+      "fieldStart": "2026-07-07",
+      "fieldEnd": "2026-07-08",
+      "published": null,
+      "sample": 1582,
+      "sampleNote": "1 582 personnes.",
+      "method": "Non relevée (notice originale non consultée).",
+      "margin": "Non relevée.",
+      "sources": [
+        "SRC-0044"
+      ],
+      "limits": "Chiffres repris d'une source secondaire (Wikipédia) ; la notice de l'institut n'a pas été consultée.",
+      "hypotheses": [
+        {
+          "id": "harris-t2-a",
+          "label": "Le Pen – Philippe",
+          "base": null,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 51
+            },
+            {
+              "candidate": "philippe",
+              "v": 49
+            }
+          ]
+        },
+        {
+          "id": "harris-t2-b",
+          "label": "Le Pen – Attal",
+          "base": null,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 55
+            },
+            {
+              "candidate": "attal",
+              "v": 45
+            }
+          ]
+        },
+        {
+          "id": "harris-t2-c",
+          "label": "Le Pen – Mélenchon",
+          "base": null,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 67
+            },
+            {
+              "candidate": "melenchon",
+              "v": 33
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ifop-2026-07-t2",
+      "institute": "Ifop",
+      "sponsors": "Non relevé",
+      "round": 2,
+      "fieldStart": "2026-07-07",
+      "fieldEnd": "2026-07-08",
+      "published": null,
+      "sample": 984,
+      "sampleNote": "984 personnes.",
+      "method": "Non relevée (notice originale non consultée).",
+      "margin": "Non relevée.",
+      "sources": [
+        "SRC-0044"
+      ],
+      "limits": "Chiffres repris d'une source secondaire (Wikipédia) ; la notice de l'institut n'a pas été consultée.",
+      "hypotheses": [
+        {
+          "id": "ifop-t2-a",
+          "label": "Le Pen – Philippe",
+          "base": null,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 54
+            },
+            {
+              "candidate": "philippe",
+              "v": 46
+            }
+          ]
+        },
+        {
+          "id": "ifop-t2-b",
+          "label": "Le Pen – Attal",
+          "base": null,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 55
+            },
+            {
+              "candidate": "attal",
+              "v": 45
+            }
+          ]
+        },
+        {
+          "id": "ifop-t2-c",
+          "label": "Le Pen – Mélenchon",
+          "base": null,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 70
+            },
+            {
+              "candidate": "melenchon",
+              "v": 30
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

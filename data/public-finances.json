@@ -1,0 +1,162 @@
+{
+  "intro": "Cette section rassemble ce que chaque programme dit de sa trajectoire budgétaire. Les montants sont ceux des candidats. Ils portent sur des périmètres et des horizons différents : ils ne s'additionnent pas et ne se comparent pas ligne à ligne.",
+  "independent": "Aucun chiffrage indépendant des programmes 2027 (Institut Montaigne, OFCE, Institut des politiques publiques, Cour des comptes…) n'a été trouvé lors de la recherche du 14 décembre 2026. Tous les montants ci-dessous viennent des candidats.",
+  "verified": "2026-12-14",
+  "keyFigures": [
+    {
+      "label": "Déficit public 2025",
+      "value": "152,5 Md€",
+      "note": "5,1 points de PIB",
+      "sources": [
+        "SRC-0074"
+      ]
+    },
+    {
+      "label": "Dette publique fin 2025",
+      "value": "3 460,5 Md€",
+      "note": "115,7 points de PIB",
+      "sources": [
+        "SRC-0074"
+      ]
+    },
+    {
+      "label": "Dépenses publiques 2025",
+      "value": "1 694,0 Md€",
+      "note": "56,6 points de PIB",
+      "sources": [
+        "SRC-0074"
+      ]
+    },
+    {
+      "label": "Charge d'intérêts 2026 (prévision)",
+      "value": "77,4 Md€",
+      "note": "2,5 points de PIB ; 65,7 Md€ en 2025",
+      "sources": [
+        "SRC-0074"
+      ]
+    },
+    {
+      "label": "Effort pour stabiliser la dette",
+      "value": "89,6 Md€",
+      "note": "3,0 points de PIB en 2025",
+      "sources": [
+        "SRC-0074"
+      ]
+    },
+    {
+      "label": "Dépenses de retraite 2025",
+      "value": "422 Md€",
+      "note": "14,1 % du PIB",
+      "sources": [
+        "SRC-0073"
+      ]
+    }
+  ],
+  "commitments": [
+    {
+      "candidate": "attal",
+      "trajectory": "Déficit sous 3 % avant 2032, comptes sociaux à l'équilibre en 2032, budget à l'équilibre en 2037.",
+      "savings": "150 Md€ d'économies sur le quinquennat, dont deux tiers sur les dépenses sociales ; « frein d'urgence » de 20 Md€ à l'été 2027 ; 100 000 postes de fonctionnaires en moins (3 Md€).",
+      "taxes": "Suppression de la CSG sur les revenus d'activité : environ 40 Md€ par an (programme), « 40 à 50 milliards » (site).",
+      "spending": "Défense à 3 % du PIB en 2032 ; 14 réacteurs EPR2. Coûts non précisés dans les parties lues.",
+      "rule": "Règle d'or adoptée par référendum, effective en 2037.",
+      "costing": "Chiffrage du candidat, partiel.",
+      "sources": [
+        "SRC-0028",
+        "SRC-0029",
+        "SRC-0018"
+      ]
+    },
+    {
+      "candidate": "glucksmann",
+      "trajectory": "Stabilisation de la dette en 2032.",
+      "savings": "Non précisé dans les sources consultées.",
+      "taxes": "Contribution exceptionnelle d'un an sur les plus hauts patrimoines : 50 Md€ selon le candidat ; fin de l'exonération du kérosène sur les vols intérieurs.",
+      "spending": "200 Md€ d'investissement public sur le quinquennat pour la transition écologique.",
+      "rule": "Non précisé dans les sources consultées.",
+      "costing": "Chiffrage du candidat, limité au volet écologique. Programme complet non publié.",
+      "sources": [
+        "SRC-0037"
+      ]
+    },
+    {
+      "candidate": "le-pen",
+      "trajectory": "Pas de trajectoire de déficit dans les sources consultées.",
+      "savings": "Baisse de la contribution française au budget européen : environ 8,9 Md€, plus 2,2 Md€ de droits de douane conservés (contre-budget du RN, cité par Toute l'Europe).",
+      "taxes": "TVA sur l'énergie ramenée à 5,5 % ; coût non précisé dans les sources consultées.",
+      "spending": "Réforme des retraites : coût brut de 18,6 Md€ en 2032 et solde net de +4,7 Md€ selon le RN.",
+      "rule": "Non précisé dans les sources consultées.",
+      "costing": "Chiffrage du parti, par mesure. Pas de programme complet publié.",
+      "sources": [
+        "SRC-0021",
+        "SRC-0039",
+        "SRC-0038"
+      ]
+    },
+    {
+      "candidate": "lisnard",
+      "trajectory": "« Réduction drastique des dépenses publiques », sans cible de déficit sur les pages consultées.",
+      "savings": "Montant global non précisé sur les pages consultées.",
+      "taxes": "Suppression de la C3S et, « le cas échéant », de la CVAE : 11,5 Md€ ; impôts de production ramenés de 2 % à 1 % du PIB.",
+      "spending": "Transition vers la capitalisation : 116 Md€ selon le mouvement.",
+      "rule": "Non précisé dans les sources consultées.",
+      "costing": "Chiffrage du mouvement, par mesure.",
+      "sources": [
+        "SRC-0035",
+        "SRC-0034"
+      ]
+    },
+    {
+      "candidate": "melenchon",
+      "trajectory": "Suspension de la règle européenne des 3 % ; gel de la part de la dette publique détenue par la BCE.",
+      "savings": "Non précisé dans les sources consultées.",
+      "taxes": "ISF avec volet climatique, impôt sur le revenu à 14 tranches, fin de la « flat tax », taxe sur les très hauts patrimoines, héritage plafonné à 12 M€.",
+      "spending": "Smic à 1 700 € net, point d'indice et APL relevés de 10 %, retraite à 60 ans. Coûts non précisés dans les sources consultées.",
+      "rule": "Opposé aux règles budgétaires européennes actuelles.",
+      "costing": "Aucun chiffrage dans les sources consultées (le livre-programme n'a pas été lu en entier).",
+      "sources": [
+        "SRC-0024",
+        "SRC-0016"
+      ]
+    },
+    {
+      "candidate": "philippe",
+      "trajectory": "Déficit sous 2,5 % du PIB à la fin du quinquennat.",
+      "savings": "« Près de 150 milliards d'économies » : moitié sur la dépense sociale, un quart sur l'État et les collectivités, un quart attendu de la croissance ; environ 250 000 postes publics en moins.",
+      "taxes": "« Ne créer aucun nouvel impôt pendant cinq ans » ; 50 Md€ d'impôts de production en moins.",
+      "spending": "Hausse de 20 % des salaires des enseignants, allocation de 350 € dès le premier enfant. Coûts non précisés sur les pages consultées.",
+      "rule": "Règle d'or inscrite dans la Constitution par référendum dès le début du quinquennat.",
+      "costing": "Chiffrage du candidat, global ; pas de détail par mesure sur les pages consultées.",
+      "sources": [
+        "SRC-0027",
+        "SRC-0025"
+      ]
+    },
+    {
+      "candidate": "retailleau",
+      "trajectory": "« 197 Md€, dont 146 Md€ pour réduire le déficit ».",
+      "savings": "Fonctionnement de l'État et agences supprimées : 56 Md€ ; périmètre de l'action publique : 32 Md€ ; fraude : 8 Md€. Ces sous-totaux (96 Md€) n'expliquent pas le total affiché.",
+      "taxes": "« Rendre 500 euros par an à tous les salariés » ; heures supplémentaires exonérées de cotisations.",
+      "spending": "Contrôle migratoire : de 1,6 à environ 4 Md€ par an (cité par Toute l'Europe).",
+      "rule": "Règle d'or.",
+      "costing": "Chiffrage du candidat ; programme en cours d'élaboration.",
+      "sources": [
+        "SRC-0032",
+        "SRC-0033",
+        "SRC-0019"
+      ]
+    },
+    {
+      "candidate": "villepin",
+      "trajectory": "« Une trajectoire réaliste pour passer sous les 3 % de déficits ».",
+      "savings": "Non précisé dans les parties lues.",
+      "taxes": "Rétablissement d'un impôt sur la fortune « suivant un barème proche de celui de 2016 » ; passage de « plus de 400 taxes à seulement neuf impôts ».",
+      "spending": "Revalorisation d'au moins 10 % des métiers pédagogiques. Coûts non précisés.",
+      "rule": "Non précisé dans les parties lues.",
+      "costing": "Pas de chiffrage global dans les parties lues.",
+      "sources": [
+        "SRC-0040"
+      ]
+    }
+  ]
+}

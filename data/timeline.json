@@ -1,0 +1,283 @@
+{
+  "types": {
+    "candidature": "Candidature",
+    "investiture": "Investiture",
+    "retrait": "Retrait",
+    "programme": "Programme",
+    "justice": "Justice",
+    "calendrier": "Calendrier",
+    "sondage": "Sondage"
+  },
+  "events": [
+    {
+      "id": "EVT-0001",
+      "date": "2024-09-03",
+      "type": "candidature",
+      "text": "Édouard Philippe annonce sa candidature.",
+      "candidates": [
+        "philippe"
+      ],
+      "sources": [
+        "SRC-0008",
+        "SRC-0010"
+      ],
+      "note": "Les sources donnent le 3 ou le 4 septembre 2024."
+    },
+    {
+      "id": "EVT-0002",
+      "date": "2025-03-31",
+      "type": "justice",
+      "text": "Marine Le Pen est condamnée en première instance à quatre ans de prison dont deux ferme et cinq ans d'inéligibilité avec exécution provisoire.",
+      "candidates": [
+        "le-pen"
+      ],
+      "sources": [
+        "SRC-0011"
+      ],
+      "note": null
+    },
+    {
+      "id": "EVT-0003",
+      "date": "2025-12-08",
+      "type": "candidature",
+      "text": "Nathalie Arthaud annonce sa candidature. Le même jour, Marine Tondelier est désignée par Les Écologistes.",
+      "candidates": [
+        "arthaud",
+        "tondelier"
+      ],
+      "sources": [
+        "SRC-0008",
+        "SRC-0010"
+      ],
+      "note": null
+    },
+    {
+      "id": "EVT-0004",
+      "date": "2026-03-31",
+      "type": "candidature",
+      "text": "David Lisnard quitte Les Républicains et se déclare candidat.",
+      "candidates": [
+        "lisnard"
+      ],
+      "sources": [
+        "SRC-0008"
+      ],
+      "note": null
+    },
+    {
+      "id": "EVT-0005",
+      "date": "2026-04-19",
+      "type": "investiture",
+      "text": "Bruno Retailleau est désigné par les adhérents des Républicains (73,8 %).",
+      "candidates": [
+        "retailleau"
+      ],
+      "sources": [
+        "SRC-0008"
+      ],
+      "note": null
+    },
+    {
+      "id": "EVT-0006",
+      "date": "2026-05-03",
+      "type": "candidature",
+      "text": "Jean-Luc Mélenchon annonce sa candidature.",
+      "candidates": [
+        "melenchon"
+      ],
+      "sources": [
+        "SRC-0008"
+      ],
+      "note": null
+    },
+    {
+      "id": "EVT-0007",
+      "date": "2026-05-22",
+      "type": "candidature",
+      "text": "Gabriel Attal officialise sa candidature.",
+      "candidates": [
+        "attal"
+      ],
+      "sources": [
+        "SRC-0008"
+      ],
+      "note": null
+    },
+    {
+      "id": "EVT-0008",
+      "date": "2026-07-01",
+      "type": "calendrier",
+      "text": "Le Conseil des ministres fixe le scrutin aux 18 avril et 2 mai 2027. Laurent Wauquiez renonce et soutient Édouard Philippe.",
+      "candidates": [
+        "wauquiez"
+      ],
+      "sources": [
+        "SRC-0001",
+        "SRC-0010"
+      ],
+      "note": null
+    },
+    {
+      "id": "EVT-0009",
+      "date": "2026-07-07",
+      "type": "justice",
+      "text": "En appel, Marine Le Pen est condamnée à 45 mois d'inéligibilité dont 30 avec sursis, sans exécution provisoire. Elle annonce sa candidature le jour même.",
+      "candidates": [
+        "le-pen"
+      ],
+      "sources": [
+        "SRC-0011",
+        "SRC-0012"
+      ],
+      "note": null
+    },
+    {
+      "id": "EVT-0010",
+      "date": "2026-09-06",
+      "type": "investiture",
+      "text": "Fabien Roussel est désigné par les adhérents du PCF.",
+      "candidates": [
+        "roussel"
+      ],
+      "sources": [
+        "SRC-0008"
+      ],
+      "note": null
+    },
+    {
+      "id": "EVT-0011",
+      "date": "2026-10-11",
+      "type": "investiture",
+      "text": "Raphaël Glucksmann remporte la primaire « Choisir 2027 » avec environ 66 % des voix.",
+      "candidates": [
+        "glucksmann"
+      ],
+      "sources": [
+        "SRC-0008",
+        "SRC-0010"
+      ],
+      "note": "66,13 % ou 66,17 % selon les sources."
+    },
+    {
+      "id": "EVT-0012",
+      "date": "2026-11-06",
+      "type": "programme",
+      "text": "Jean-Luc Mélenchon publie « L'Avenir en commun, le programme de la Nouvelle France ».",
+      "candidates": [
+        "melenchon"
+      ],
+      "sources": [
+        "SRC-0024",
+        "SRC-0023"
+      ],
+      "note": null
+    },
+    {
+      "id": "EVT-0013",
+      "date": "2026-11-09",
+      "type": "programme",
+      "text": "Raphaël Glucksmann présente son plan d'investissement écologique de 200 Md€.",
+      "candidates": [
+        "glucksmann"
+      ],
+      "sources": [
+        "SRC-0037"
+      ],
+      "note": null
+    },
+    {
+      "id": "EVT-0014",
+      "date": "2026-11-10",
+      "type": "candidature",
+      "text": "Éric Zemmour officialise sa candidature.",
+      "candidates": [
+        "zemmour"
+      ],
+      "sources": [
+        "SRC-0008"
+      ],
+      "note": "Wikipédia donne le 17 septembre 2026."
+    },
+    {
+      "id": "EVT-0015",
+      "date": "2026-11-17",
+      "type": "programme",
+      "text": "Marine Le Pen présente sa réforme des retraites. Le même jour, les équipes Attal, Retailleau et Lisnard discutent d'une primaire en janvier 2027, sans accord.",
+      "candidates": [
+        "le-pen",
+        "attal",
+        "retailleau",
+        "lisnard"
+      ],
+      "sources": [
+        "SRC-0039",
+        "SRC-0013",
+        "SRC-0014"
+      ],
+      "note": null
+    },
+    {
+      "id": "EVT-0016",
+      "date": "2026-11-20",
+      "type": "candidature",
+      "text": "Dominique de Villepin se déclare et publie « Réussir à nouveau » (258 propositions).",
+      "candidates": [
+        "villepin"
+      ],
+      "sources": [
+        "SRC-0008",
+        "SRC-0040"
+      ],
+      "note": null
+    },
+    {
+      "id": "EVT-0017",
+      "date": "2026-11-21",
+      "type": "retrait",
+      "text": "François Ruffin retire sa candidature.",
+      "candidates": [
+        "ruffin"
+      ],
+      "sources": [
+        "SRC-0008"
+      ],
+      "note": null
+    },
+    {
+      "id": "EVT-0018",
+      "date": "2026-11-25",
+      "type": "calendrier",
+      "text": "Le gouvernement indique qu'aucun changement des dates du scrutin n'est prévu, malgré des demandes d'avancement d'une semaine.",
+      "candidates": [],
+      "sources": [
+        "SRC-0005"
+      ],
+      "note": null
+    },
+    {
+      "id": "EVT-0019",
+      "date": "2026-12-06",
+      "type": "sondage",
+      "text": "Publication de la vague 4 de l'Enquête électorale française (Ipsos bva, 12 490 inscrits).",
+      "candidates": [],
+      "sources": [
+        "SRC-0041"
+      ],
+      "note": null
+    },
+    {
+      "id": "EVT-0020",
+      "date": "2026-12-13",
+      "type": "retrait",
+      "text": "Marine Tondelier retire sa candidature après le vote des adhérents écologistes en faveur d'un soutien à Jean-Luc Mélenchon.",
+      "candidates": [
+        "tondelier",
+        "melenchon"
+      ],
+      "sources": [
+        "SRC-0008"
+      ],
+      "note": null
+    }
+  ]
+}

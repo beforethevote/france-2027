@@ -1,0 +1,62 @@
+# Mise à jour hebdomadaire
+
+Rythme : chaque lundi matin. Du 1er mars 2027 au second tour (2 mai 2027), aussi le jeudi.
+
+Personne ne publie sans relecture : la mise à jour est proposée sous forme de *pull request* ; la publication a lieu à la fusion dans `main`.
+
+## Déroulé
+
+1. Lundi 05:00 UTC : GitHub Actions contrôle les liens du registre et met à jour le ticket « Liens des sources à revoir ».
+2. Lundi matin : la mise à jour est préparée sur une branche `maj/AAAA-MM-JJ` (voir la liste ci-dessous), avec `npm run refresh` pour savoir quoi revérifier.
+3. `npm run validate && npm test && npm run build` doivent passer.
+4. Une *pull request* est ouverte avec le compte rendu (modèle plus bas).
+5. Relecture humaine, puis fusion : le site est republié automatiquement.
+6. Une semaine sautée ne casse rien : le site continue d'afficher la date de l'état des données.
+
+## Quoi revérifier, et quand
+
+| Fichier | Rythme | À vérifier |
+|---|---|---|
+| `polling.json` | Chaque semaine | Nouvelles enquêtes d'intentions de vote : institut, commanditaire, dates de terrain, échantillon, méthode, hypothèses, notice de la Commission des sondages |
+| `candidates.json`, `parties.json` | Chaque semaine | Déclarations, investitures, retraits (statut `retiree` + date, jamais supprimés), soutiens, publication de programme |
+| `timeline.json` | Chaque semaine | Événements de campagne datés et sourcés |
+| `programmes.json` | Chaque semaine | Programme publié, complété ou modifié |
+| `proposals.json`, `questions.json` | Chaque semaine pour les candidats qui ont du nouveau, sinon chaque mois | Positions nouvelles ou modifiées : ajout dans `evolutions`, historique conservé |
+| `sources.json` | Sources utilisées dans la semaine : chaque semaine. Liens : contrôle automatique chaque lundi. Relecture complète : chaque mois | Pages disparues ou modifiées, corrections datées (`--stamp`, `--correct`) |
+| `changelog.json` | À chaque mise à jour | Une entrée par mise à jour ; les corrections restent visibles |
+| `election.json` | Chaque mois, puis chaque semaine à partir de mars | Dates officielles, parrainages, décisions du Conseil constitutionnel, liste officielle (attendue le 16 mars 2027) |
+| `france-indicators.json` | Chaque mois, selon les calendriers de publication INSEE et Eurostat | Inflation (mensuelle), chômage, croissance, dette (trimestriels) |
+| `public-finances.json` | Chaque mois, et après chaque loi de finances ou rapport de la Cour des comptes | Déficit, dette, budget |
+| `fact-checks.json` | Quand une affirmation le demande | Nouvelle entrée `FC-…` seulement avec des sources lues |
+| `institutions.json`, `themes.json` | Chaque trimestre | Contenus stables |
+| `research/coverage-report.md`, `research/unresolved-questions.md`, `research/research-log.jsonl` | À chaque mise à jour | Ce qui reste à documenter, une ligne de journal par question traitée |
+
+## Règles qui ne se discutent pas
+
+- Rien d'inventé : aucun chiffre, aucune citation, aucune source, aucune adresse. Une source n'entre au registre que si elle a été ouverte et lue.
+- Une position manquante s'affiche exactement « Aucune position documentée à ce jour. » Elle n'est jamais déduite du parti.
+- Pas de note, de classement, de score, de pronostic ni de total des chiffrages. Ordre alphabétique partout.
+- Ne jamais écrire que le site se met à jour tout seul. La date affichée est celle de la dernière mise à jour relue.
+- L'historique se conserve : un retrait ou un changement de position s'ajoute, il n'écrase rien.
+- Une source inaccessible se signale dans le compte rendu ; la donnée reste telle quelle.
+
+## Modèle de compte rendu (description de la pull request)
+
+```
+## Mise à jour du AAAA-MM-JJ
+
+### Ce qui change
+- <fichier> : <changement> — <SRC-xxxx> <lien>
+
+### Corrections
+- <SRC-xxxx> : <ancien> → <nouveau> — <lien>
+
+### Non vérifié cette semaine
+- <ce qui n'a pas pu être relu, et pourquoi>
+
+### Positions toujours non documentées
+- <candidat> : <question>
+
+### Contrôles
+- validate : ok · tests : ok · build : ok
+```

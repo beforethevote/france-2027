@@ -1,0 +1,2433 @@
+[
+  {
+    "id": "deficit",
+    "theme": "finances-publiques",
+    "label": "Solde public",
+    "unit": "% du PIB",
+    "decimals": 1,
+    "definition": "Capacité (+) ou besoin (−) de financement de l'ensemble des administrations publiques (État, sécurité sociale, collectivités), au sens du traité de Maastricht.",
+    "latest": {
+      "v": -5.1,
+      "period": "2025",
+      "note": "Soit 152,5 Md€ selon la Cour des comptes."
+    },
+    "series": [
+      {
+        "x": "2005",
+        "y": -3.5
+      },
+      {
+        "x": "2006",
+        "y": -2.7
+      },
+      {
+        "x": "2007",
+        "y": -3
+      },
+      {
+        "x": "2008",
+        "y": -3.5
+      },
+      {
+        "x": "2009",
+        "y": -7.4
+      },
+      {
+        "x": "2010",
+        "y": -7.2
+      },
+      {
+        "x": "2011",
+        "y": -5.3
+      },
+      {
+        "x": "2012",
+        "y": -5.2
+      },
+      {
+        "x": "2013",
+        "y": -4.9
+      },
+      {
+        "x": "2014",
+        "y": -4.6
+      },
+      {
+        "x": "2015",
+        "y": -3.9
+      },
+      {
+        "x": "2016",
+        "y": -3.8
+      },
+      {
+        "x": "2017",
+        "y": -3.4
+      },
+      {
+        "x": "2018",
+        "y": -2.3
+      },
+      {
+        "x": "2019",
+        "y": -2.4
+      },
+      {
+        "x": "2020",
+        "y": -8.9
+      },
+      {
+        "x": "2021",
+        "y": -6.6
+      },
+      {
+        "x": "2022",
+        "y": -4.7
+      },
+      {
+        "x": "2023",
+        "y": -5.4
+      },
+      {
+        "x": "2024",
+        "y": -5.8
+      },
+      {
+        "x": "2025",
+        "y": -5.1
+      }
+    ],
+    "seriesPeriod": "2005–2025, données annuelles",
+    "chart": "line",
+    "reference": {
+      "y": -3,
+      "label": "Seuil européen de 3 %"
+    },
+    "comparison": {
+      "period": "2025",
+      "note": null,
+      "values": [
+        {
+          "geo": "FR",
+          "v": -5.1
+        },
+        {
+          "geo": "DE",
+          "v": -2.9
+        },
+        {
+          "geo": "IT",
+          "v": -3.1
+        },
+        {
+          "geo": "ES",
+          "v": -2.4
+        },
+        {
+          "geo": "BE",
+          "v": -5.2
+        },
+        {
+          "geo": "EU27",
+          "v": -3.1
+        },
+        {
+          "geo": "EA20",
+          "v": -3
+        }
+      ],
+      "unit": "% du PIB",
+      "sources": [
+        "SRC-0059"
+      ]
+    },
+    "facts": [
+      {
+        "label": "Déficit 2025 en euros",
+        "value": "152,5 Md€",
+        "sources": [
+          "SRC-0074"
+        ]
+      },
+      {
+        "label": "Objectif 2026 du gouvernement",
+        "value": "5,0 % du PIB, « loin d'être acquise » selon la Cour des comptes",
+        "sources": [
+          "SRC-0074"
+        ]
+      },
+      {
+        "label": "Écart à combler pour stabiliser la dette (2025)",
+        "value": "89,6 Md€, soit 3,0 points de PIB",
+        "sources": [
+          "SRC-0074"
+        ]
+      }
+    ],
+    "sources": [
+      "SRC-0059",
+      "SRC-0047",
+      "SRC-0052",
+      "SRC-0074"
+    ],
+    "limits": "Les chiffres sont révisés à chaque notification (avril et octobre). Série extraite le 14 décembre 2026 (mise à jour Eurostat du 21 octobre 2026).",
+    "verified": "2026-12-14",
+    "irregular": false,
+    "projection": false,
+    "extraSeries": null,
+    "breakdown": null
+  },
+  {
+    "id": "dette",
+    "theme": "finances-publiques",
+    "label": "Dette publique",
+    "unit": "% du PIB",
+    "decimals": 1,
+    "definition": "Dette brute consolidée des administrations publiques au sens de Maastricht, en valeur nominale.",
+    "latest": {
+      "v": 119,
+      "period": "fin juin 2026",
+      "note": "Soit 3 595,5 Md€."
+    },
+    "series": [
+      {
+        "x": "2005",
+        "y": 68.2
+      },
+      {
+        "x": "2006",
+        "y": 65.4
+      },
+      {
+        "x": "2007",
+        "y": 65.5
+      },
+      {
+        "x": "2008",
+        "y": 69.8
+      },
+      {
+        "x": "2009",
+        "y": 84.1
+      },
+      {
+        "x": "2010",
+        "y": 86.3
+      },
+      {
+        "x": "2011",
+        "y": 88.7
+      },
+      {
+        "x": "2012",
+        "y": 91.7
+      },
+      {
+        "x": "2013",
+        "y": 94.6
+      },
+      {
+        "x": "2014",
+        "y": 96.2
+      },
+      {
+        "x": "2015",
+        "y": 97
+      },
+      {
+        "x": "2016",
+        "y": 98.1
+      },
+      {
+        "x": "2017",
+        "y": 98.8
+      },
+      {
+        "x": "2018",
+        "y": 98.5
+      },
+      {
+        "x": "2019",
+        "y": 98.2
+      },
+      {
+        "x": "2020",
+        "y": 114.9
+      },
+      {
+        "x": "2021",
+        "y": 112.8
+      },
+      {
+        "x": "2022",
+        "y": 111.4
+      },
+      {
+        "x": "2023",
+        "y": 109.5
+      },
+      {
+        "x": "2024",
+        "y": 112.6
+      },
+      {
+        "x": "2025",
+        "y": 115.7
+      }
+    ],
+    "seriesPeriod": "2005–2025, fin d'année",
+    "chart": "line",
+    "reference": {
+      "y": 60,
+      "label": "Référence européenne de 60 %"
+    },
+    "extraSeries": {
+      "label": "Série trimestrielle Insee, % du PIB",
+      "period": "T3 2023 – T2 2026",
+      "points": [
+        {
+          "x": "2023 T3",
+          "y": 110.8
+        },
+        {
+          "x": "2023 T4",
+          "y": 109.5
+        },
+        {
+          "x": "2024 T1",
+          "y": 110
+        },
+        {
+          "x": "2024 T2",
+          "y": 111.6
+        },
+        {
+          "x": "2024 T3",
+          "y": 113.1
+        },
+        {
+          "x": "2024 T4",
+          "y": 112.6
+        },
+        {
+          "x": "2025 T1",
+          "y": 113.4
+        },
+        {
+          "x": "2025 T2",
+          "y": 115.2
+        },
+        {
+          "x": "2025 T3",
+          "y": 117
+        },
+        {
+          "x": "2025 T4",
+          "y": 115.7
+        },
+        {
+          "x": "2026 T1",
+          "y": 117.5
+        },
+        {
+          "x": "2026 T2",
+          "y": 119
+        }
+      ],
+      "sources": [
+        "SRC-0046"
+      ]
+    },
+    "comparison": {
+      "period": "2025",
+      "note": "Notification d'avril 2026.",
+      "values": [
+        {
+          "geo": "FR",
+          "v": 115.6
+        },
+        {
+          "geo": "DE",
+          "v": 63.5
+        },
+        {
+          "geo": "IT",
+          "v": 137.1
+        },
+        {
+          "geo": "ES",
+          "v": 100.7
+        },
+        {
+          "geo": "BE",
+          "v": 107.9
+        },
+        {
+          "geo": "EU27",
+          "v": 81.7
+        },
+        {
+          "geo": "EA20",
+          "v": 87.8
+        }
+      ],
+      "unit": "% du PIB",
+      "sources": [
+        "SRC-0060"
+      ]
+    },
+    "facts": [
+      {
+        "label": "Dette fin juin 2026",
+        "value": "3 595,5 Md€",
+        "sources": [
+          "SRC-0045"
+        ]
+      },
+      {
+        "label": "Dont État",
+        "value": "2 942,1 Md€",
+        "sources": [
+          "SRC-0045"
+        ]
+      },
+      {
+        "label": "Dont administrations de sécurité sociale",
+        "value": "309,4 Md€",
+        "sources": [
+          "SRC-0045"
+        ]
+      },
+      {
+        "label": "Dont administrations publiques locales",
+        "value": "274,9 Md€",
+        "sources": [
+          "SRC-0045"
+        ]
+      },
+      {
+        "label": "Dette nette",
+        "value": "3 366,8 Md€, soit 111,4 % du PIB",
+        "sources": [
+          "SRC-0045"
+        ]
+      },
+      {
+        "label": "Prévision 2026 de la Cour des comptes",
+        "value": "plus de 3 620 Md€, 118,5 points de PIB",
+        "sources": [
+          "SRC-0074"
+        ]
+      }
+    ],
+    "sources": [
+      "SRC-0060",
+      "SRC-0045",
+      "SRC-0046",
+      "SRC-0074"
+    ],
+    "limits": "La dette 2025 vaut 115,6 % dans la notification d'avril 2026 et 115,7 % dans celle d'octobre : l'écart tient aux révisions. Le ratio trimestriel fluctue avec le calendrier des émissions. Prochaine publication Insee annoncée pour le 18 décembre 2026.",
+    "verified": "2026-12-14",
+    "irregular": false,
+    "projection": false,
+    "breakdown": null
+  },
+  {
+    "id": "depenses",
+    "theme": "finances-publiques",
+    "label": "Dépenses publiques",
+    "unit": "% du PIB",
+    "decimals": 1,
+    "definition": "Dépenses totales de l'ensemble des administrations publiques.",
+    "latest": {
+      "v": 57.3,
+      "period": "2025",
+      "note": "Extraction d'octobre 2026 ; 57,2 % dans l'extraction de juillet."
+    },
+    "series": [
+      {
+        "x": "2005",
+        "y": 54.3
+      },
+      {
+        "x": "2006",
+        "y": 53.8
+      },
+      {
+        "x": "2007",
+        "y": 53.6
+      },
+      {
+        "x": "2008",
+        "y": 54.3
+      },
+      {
+        "x": "2009",
+        "y": 58
+      },
+      {
+        "x": "2010",
+        "y": 57.7
+      },
+      {
+        "x": "2011",
+        "y": 57
+      },
+      {
+        "x": "2012",
+        "y": 57.9
+      },
+      {
+        "x": "2013",
+        "y": 58.6
+      },
+      {
+        "x": "2014",
+        "y": 58.4
+      },
+      {
+        "x": "2015",
+        "y": 57.6
+      },
+      {
+        "x": "2016",
+        "y": 57.4
+      },
+      {
+        "x": "2017",
+        "y": 57.7
+      },
+      {
+        "x": "2018",
+        "y": 56.4
+      },
+      {
+        "x": "2019",
+        "y": 55.3
+      },
+      {
+        "x": "2020",
+        "y": 61.7
+      },
+      {
+        "x": "2021",
+        "y": 59.5
+      },
+      {
+        "x": "2022",
+        "y": 58.4
+      },
+      {
+        "x": "2023",
+        "y": 56.8
+      },
+      {
+        "x": "2024",
+        "y": 57
+      },
+      {
+        "x": "2025",
+        "y": 57.2
+      }
+    ],
+    "seriesPeriod": "2005–2025, données annuelles (extraction de juillet 2026)",
+    "chart": "line",
+    "comparison": {
+      "period": "2025",
+      "note": "Belgique : valeur provisoire.",
+      "values": [
+        {
+          "geo": "FR",
+          "v": 57.3
+        },
+        {
+          "geo": "DE",
+          "v": 50.1
+        },
+        {
+          "geo": "IT",
+          "v": 51.1
+        },
+        {
+          "geo": "ES",
+          "v": 45.3
+        },
+        {
+          "geo": "BE",
+          "v": 54.4
+        },
+        {
+          "geo": "EU27",
+          "v": 49.4
+        }
+      ],
+      "unit": "% du PIB",
+      "sources": [
+        "SRC-0061"
+      ]
+    },
+    "facts": [
+      {
+        "label": "Dépenses 2025 selon la Cour des comptes",
+        "value": "1 694,0 Md€, soit 56,6 points de PIB",
+        "sources": [
+          "SRC-0074"
+        ]
+      }
+    ],
+    "sources": [
+      "SRC-0061",
+      "SRC-0074"
+    ],
+    "limits": "Eurostat (57,2–57,3 %) et la Cour des comptes (56,6 %) ne retiennent pas le même périmètre : les deux chiffres ne se comparent pas directement. La répartition par fonction (retraites, santé, éducation, défense…) n'a pas pu être extraite dans cette version.",
+    "verified": "2026-12-14",
+    "reference": null,
+    "irregular": false,
+    "projection": false,
+    "extraSeries": null,
+    "breakdown": null
+  },
+  {
+    "id": "recettes",
+    "theme": "fiscalite",
+    "label": "Recettes publiques",
+    "unit": "% du PIB",
+    "decimals": 1,
+    "definition": "Recettes totales des administrations publiques (impôts, cotisations sociales et autres recettes).",
+    "latest": {
+      "v": 52.2,
+      "period": "2025",
+      "note": "Extraction d'octobre 2026 ; 52,1 % dans l'extraction de juillet."
+    },
+    "series": [
+      {
+        "x": "2005",
+        "y": 50.8
+      },
+      {
+        "x": "2006",
+        "y": 51.1
+      },
+      {
+        "x": "2007",
+        "y": 50.6
+      },
+      {
+        "x": "2008",
+        "y": 50.8
+      },
+      {
+        "x": "2009",
+        "y": 50.6
+      },
+      {
+        "x": "2010",
+        "y": 50.6
+      },
+      {
+        "x": "2011",
+        "y": 51.7
+      },
+      {
+        "x": "2012",
+        "y": 52.7
+      },
+      {
+        "x": "2013",
+        "y": 53.7
+      },
+      {
+        "x": "2014",
+        "y": 53.8
+      },
+      {
+        "x": "2015",
+        "y": 53.7
+      },
+      {
+        "x": "2016",
+        "y": 53.6
+      },
+      {
+        "x": "2017",
+        "y": 54.3
+      },
+      {
+        "x": "2018",
+        "y": 54
+      },
+      {
+        "x": "2019",
+        "y": 53
+      },
+      {
+        "x": "2020",
+        "y": 52.8
+      },
+      {
+        "x": "2021",
+        "y": 52.9
+      },
+      {
+        "x": "2022",
+        "y": 53.7
+      },
+      {
+        "x": "2023",
+        "y": 51.4
+      },
+      {
+        "x": "2024",
+        "y": 51.2
+      },
+      {
+        "x": "2025",
+        "y": 52.1
+      }
+    ],
+    "seriesPeriod": "2005–2025, données annuelles (extraction de juillet 2026)",
+    "chart": "line",
+    "comparison": {
+      "period": "2025",
+      "note": "Belgique : valeur provisoire.",
+      "values": [
+        {
+          "geo": "FR",
+          "v": 52.2
+        },
+        {
+          "geo": "DE",
+          "v": 47.2
+        },
+        {
+          "geo": "IT",
+          "v": 48
+        },
+        {
+          "geo": "ES",
+          "v": 42.9
+        },
+        {
+          "geo": "BE",
+          "v": 49.2
+        },
+        {
+          "geo": "EU27",
+          "v": 46.3
+        }
+      ],
+      "unit": "% du PIB",
+      "sources": [
+        "SRC-0062"
+      ]
+    },
+    "facts": [],
+    "sources": [
+      "SRC-0062"
+    ],
+    "limits": "Les recettes totales sont plus larges que les seuls prélèvements obligatoires. Le détail par impôt n'a pas été relevé dans cette version.",
+    "verified": "2026-12-14",
+    "reference": null,
+    "irregular": false,
+    "projection": false,
+    "extraSeries": null,
+    "breakdown": null
+  },
+  {
+    "id": "interets",
+    "theme": "finances-publiques",
+    "label": "Charge d'intérêts de la dette",
+    "unit": "% du PIB",
+    "decimals": 1,
+    "definition": "Intérêts versés par les administrations publiques, rapportés au PIB.",
+    "latest": {
+      "v": 2.2,
+      "period": "2025",
+      "note": "65,7 Md€ en 2025, 77,4 Md€ prévus en 2026 (2,5 points de PIB) selon la Cour des comptes."
+    },
+    "series": [
+      {
+        "x": "2005",
+        "y": 2.7
+      },
+      {
+        "x": "2006",
+        "y": 2.6
+      },
+      {
+        "x": "2007",
+        "y": 2.7
+      },
+      {
+        "x": "2008",
+        "y": 2.9
+      },
+      {
+        "x": "2009",
+        "y": 2.5
+      },
+      {
+        "x": "2010",
+        "y": 2.5
+      },
+      {
+        "x": "2011",
+        "y": 2.7
+      },
+      {
+        "x": "2012",
+        "y": 2.6
+      },
+      {
+        "x": "2013",
+        "y": 2.3
+      },
+      {
+        "x": "2014",
+        "y": 2.2
+      },
+      {
+        "x": "2015",
+        "y": 2
+      },
+      {
+        "x": "2016",
+        "y": 1.9
+      },
+      {
+        "x": "2017",
+        "y": 1.8
+      },
+      {
+        "x": "2018",
+        "y": 1.8
+      },
+      {
+        "x": "2019",
+        "y": 1.5
+      },
+      {
+        "x": "2020",
+        "y": 1.3
+      },
+      {
+        "x": "2021",
+        "y": 1.4
+      },
+      {
+        "x": "2022",
+        "y": 1.9
+      },
+      {
+        "x": "2023",
+        "y": 1.9
+      },
+      {
+        "x": "2024",
+        "y": 2
+      },
+      {
+        "x": "2025",
+        "y": 2.2
+      }
+    ],
+    "seriesPeriod": "2005–2025, données annuelles",
+    "chart": "line",
+    "comparison": null,
+    "facts": [
+      {
+        "label": "Charge d'intérêts 2025",
+        "value": "65,7 Md€",
+        "sources": [
+          "SRC-0074"
+        ]
+      },
+      {
+        "label": "Charge d'intérêts prévue en 2026",
+        "value": "77,4 Md€",
+        "sources": [
+          "SRC-0074"
+        ]
+      }
+    ],
+    "sources": [
+      "SRC-0063",
+      "SRC-0074"
+    ],
+    "limits": "La Cour des comptes parle d'« effet boule de neige » quand le taux d'intérêt dépasse la croissance. Comparaison européenne non relevée dans cette version.",
+    "verified": "2026-12-14",
+    "reference": null,
+    "irregular": false,
+    "projection": false,
+    "extraSeries": null,
+    "breakdown": null
+  },
+  {
+    "id": "croissance",
+    "theme": "industrie",
+    "label": "Croissance du PIB",
+    "unit": "% par an",
+    "decimals": 1,
+    "definition": "Évolution annuelle du produit intérieur brut en volume (hors effet des prix).",
+    "latest": {
+      "v": -0.2,
+      "period": "T3 2026 (sur un trimestre)",
+      "note": "Acquis de croissance pour 2026 : +0,1 %."
+    },
+    "series": [
+      {
+        "x": "2005",
+        "y": 1.9
+      },
+      {
+        "x": "2006",
+        "y": 2.7
+      },
+      {
+        "x": "2007",
+        "y": 2.5
+      },
+      {
+        "x": "2008",
+        "y": 0.4
+      },
+      {
+        "x": "2009",
+        "y": -2.8
+      },
+      {
+        "x": "2010",
+        "y": 2
+      },
+      {
+        "x": "2011",
+        "y": 2.4
+      },
+      {
+        "x": "2012",
+        "y": 0.2
+      },
+      {
+        "x": "2013",
+        "y": 0.8
+      },
+      {
+        "x": "2014",
+        "y": 1
+      },
+      {
+        "x": "2015",
+        "y": 1.1
+      },
+      {
+        "x": "2016",
+        "y": 0.9
+      },
+      {
+        "x": "2017",
+        "y": 2.1
+      },
+      {
+        "x": "2018",
+        "y": 1.6
+      },
+      {
+        "x": "2019",
+        "y": 2
+      },
+      {
+        "x": "2020",
+        "y": -7.4
+      },
+      {
+        "x": "2021",
+        "y": 6.9
+      },
+      {
+        "x": "2022",
+        "y": 2.7
+      },
+      {
+        "x": "2023",
+        "y": 1.6
+      },
+      {
+        "x": "2024",
+        "y": 1.5
+      },
+      {
+        "x": "2025",
+        "y": 0.8
+      }
+    ],
+    "seriesPeriod": "2005–2025, données annuelles (2024 et 2025 provisoires)",
+    "chart": "bar",
+    "comparison": {
+      "period": "2025",
+      "note": null,
+      "values": [
+        {
+          "geo": "FR",
+          "v": 0.8
+        },
+        {
+          "geo": "DE",
+          "v": 0.2
+        },
+        {
+          "geo": "IT",
+          "v": 0.6
+        },
+        {
+          "geo": "ES",
+          "v": 2.6
+        },
+        {
+          "geo": "BE",
+          "v": 0.9
+        },
+        {
+          "geo": "EU27",
+          "v": 1.4
+        }
+      ],
+      "unit": "% par an",
+      "sources": [
+        "SRC-0065"
+      ]
+    },
+    "facts": [
+      {
+        "label": "PIB au T3 2026",
+        "value": "−0,2 % (après 0,0 % au T2 et −0,2 % au T1)",
+        "sources": [
+          "SRC-0048"
+        ]
+      },
+      {
+        "label": "Taux d'épargne des ménages (T3 2026)",
+        "value": "17,4 %",
+        "sources": [
+          "SRC-0048"
+        ]
+      },
+      {
+        "label": "Taux de marge des sociétés non financières",
+        "value": "31,6 %",
+        "sources": [
+          "SRC-0048"
+        ]
+      }
+    ],
+    "sources": [
+      "SRC-0065",
+      "SRC-0048"
+    ],
+    "limits": "La valeur la plus récente est trimestrielle et ne se compare pas aux taux annuels du graphique. Les comptes trimestriels sont révisés.",
+    "verified": "2026-12-14",
+    "reference": null,
+    "irregular": false,
+    "projection": false,
+    "extraSeries": null,
+    "breakdown": null
+  },
+  {
+    "id": "chomage",
+    "theme": "travail",
+    "label": "Taux de chômage",
+    "unit": "% de la population active",
+    "decimals": 1,
+    "definition": "Chômeurs au sens du Bureau international du travail, rapportés à la population active. Série annuelle Eurostat : 15-74 ans.",
+    "latest": {
+      "v": 8.2,
+      "period": "T3 2026",
+      "note": "+0,4 point sur un an (Insee)."
+    },
+    "series": [
+      {
+        "x": "2005",
+        "y": 8.9
+      },
+      {
+        "x": "2006",
+        "y": 8.9
+      },
+      {
+        "x": "2007",
+        "y": 8
+      },
+      {
+        "x": "2008",
+        "y": 7.4
+      },
+      {
+        "x": "2009",
+        "y": 9.1
+      },
+      {
+        "x": "2010",
+        "y": 9.3
+      },
+      {
+        "x": "2011",
+        "y": 9.2
+      },
+      {
+        "x": "2012",
+        "y": 9.8
+      },
+      {
+        "x": "2013",
+        "y": 10.3
+      },
+      {
+        "x": "2014",
+        "y": 10.3
+      },
+      {
+        "x": "2015",
+        "y": 10.4
+      },
+      {
+        "x": "2016",
+        "y": 10.1
+      },
+      {
+        "x": "2017",
+        "y": 9.4
+      },
+      {
+        "x": "2018",
+        "y": 9.1
+      },
+      {
+        "x": "2019",
+        "y": 8.5
+      },
+      {
+        "x": "2020",
+        "y": 8.1
+      },
+      {
+        "x": "2021",
+        "y": 7.9
+      },
+      {
+        "x": "2022",
+        "y": 7.3
+      },
+      {
+        "x": "2023",
+        "y": 7.4
+      },
+      {
+        "x": "2024",
+        "y": 7.4
+      },
+      {
+        "x": "2025",
+        "y": 7.7
+      }
+    ],
+    "seriesPeriod": "2005–2025, moyennes annuelles",
+    "chart": "line",
+    "comparison": {
+      "period": "2025",
+      "note": null,
+      "values": [
+        {
+          "geo": "FR",
+          "v": 7.7
+        },
+        {
+          "geo": "DE",
+          "v": 3.8
+        },
+        {
+          "geo": "IT",
+          "v": 6.1
+        },
+        {
+          "geo": "ES",
+          "v": 10.5
+        },
+        {
+          "geo": "BE",
+          "v": 6.2
+        },
+        {
+          "geo": "EU27",
+          "v": 6
+        }
+      ],
+      "unit": "% de la population active",
+      "sources": [
+        "SRC-0064"
+      ]
+    },
+    "facts": [
+      {
+        "label": "Taux d'emploi des 15-64 ans (2025)",
+        "value": "69 %, plus haut depuis 1975",
+        "sources": [
+          "SRC-0054"
+        ]
+      },
+      {
+        "label": "Chômage des 15-29 ans (2024)",
+        "value": "14 % en France, 11 % dans l'Union",
+        "sources": [
+          "SRC-0054"
+        ]
+      },
+      {
+        "label": "Taux d'emploi des 55-64 ans (2025)",
+        "value": "62 % en France, 66 % dans l'Union",
+        "sources": [
+          "SRC-0054"
+        ]
+      },
+      {
+        "label": "Chômeurs BIT et inscrits en catégorie A (T2 2026)",
+        "value": "2,7 millions contre 3,3 millions",
+        "sources": [
+          "SRC-0054"
+        ]
+      }
+    ],
+    "sources": [
+      "SRC-0064",
+      "SRC-0049",
+      "SRC-0054"
+    ],
+    "limits": "Rupture de définition dans la série à partir de 2021. La valeur trimestrielle Insee et la série annuelle Eurostat ne portent pas exactement sur le même champ. Pour le T3 2026, seul le titre de la publication a pu être lu.",
+    "verified": "2026-12-14",
+    "reference": null,
+    "irregular": false,
+    "projection": false,
+    "extraSeries": null,
+    "breakdown": null
+  },
+  {
+    "id": "inflation",
+    "theme": "pouvoir-achat",
+    "label": "Inflation",
+    "unit": "% sur un an",
+    "decimals": 1,
+    "definition": "Série annuelle : indice des prix à la consommation harmonisé (IPCH), moyenne annuelle. Valeur récente : indice des prix à la consommation (IPC) de l'Insee, glissement sur douze mois.",
+    "latest": {
+      "v": 2.8,
+      "period": "novembre 2026",
+      "note": "Énergie : +18,6 % ; alimentation : +1,3 % ; services : +2,3 %."
+    },
+    "series": [
+      {
+        "x": "2005",
+        "y": 1.9
+      },
+      {
+        "x": "2006",
+        "y": 1.9
+      },
+      {
+        "x": "2007",
+        "y": 1.6
+      },
+      {
+        "x": "2008",
+        "y": 3.2
+      },
+      {
+        "x": "2009",
+        "y": 0.1
+      },
+      {
+        "x": "2010",
+        "y": 1.7
+      },
+      {
+        "x": "2011",
+        "y": 2.3
+      },
+      {
+        "x": "2012",
+        "y": 2.2
+      },
+      {
+        "x": "2013",
+        "y": 1
+      },
+      {
+        "x": "2014",
+        "y": 0.6
+      },
+      {
+        "x": "2015",
+        "y": 0.1
+      },
+      {
+        "x": "2016",
+        "y": 0.3
+      },
+      {
+        "x": "2017",
+        "y": 1.2
+      },
+      {
+        "x": "2018",
+        "y": 2.1
+      },
+      {
+        "x": "2019",
+        "y": 1.3
+      },
+      {
+        "x": "2020",
+        "y": 0.5
+      },
+      {
+        "x": "2021",
+        "y": 2.1
+      },
+      {
+        "x": "2022",
+        "y": 5.9
+      },
+      {
+        "x": "2023",
+        "y": 5.7
+      },
+      {
+        "x": "2024",
+        "y": 2.3
+      },
+      {
+        "x": "2025",
+        "y": 0.9
+      }
+    ],
+    "seriesPeriod": "2005–2025, moyennes annuelles (IPCH)",
+    "chart": "bar",
+    "extraSeries": {
+      "label": "IPC mensuel en 2026, glissement annuel en %",
+      "period": "janvier – novembre 2026",
+      "points": [
+        {
+          "x": "janv.",
+          "y": 0.3
+        },
+        {
+          "x": "févr.",
+          "y": 0.9
+        },
+        {
+          "x": "mars",
+          "y": 1.7
+        },
+        {
+          "x": "avr.",
+          "y": 2.2
+        },
+        {
+          "x": "mai",
+          "y": 2.4
+        },
+        {
+          "x": "juin",
+          "y": 1.8
+        },
+        {
+          "x": "juil.",
+          "y": 2.1
+        },
+        {
+          "x": "août",
+          "y": 2.4
+        },
+        {
+          "x": "sept.",
+          "y": 3.1
+        },
+        {
+          "x": "oct.",
+          "y": 3.4
+        },
+        {
+          "x": "nov.",
+          "y": 2.8
+        }
+      ],
+      "sources": [
+        "SRC-0050"
+      ]
+    },
+    "comparison": null,
+    "facts": [
+      {
+        "label": "Inflation sous-jacente (novembre 2026)",
+        "value": "+1,5 %",
+        "sources": [
+          "SRC-0050"
+        ]
+      },
+      {
+        "label": "IPCH (novembre 2026)",
+        "value": "+3,1 %",
+        "sources": [
+          "SRC-0050"
+        ]
+      },
+      {
+        "label": "Hausse cumulée des prix, 2015 – 1er semestre 2026",
+        "value": "+23 % (énergie : plus de 60 % ; alimentation : +35 %)",
+        "sources": [
+          "SRC-0053"
+        ]
+      }
+    ],
+    "sources": [
+      "SRC-0066",
+      "SRC-0050",
+      "SRC-0053"
+    ],
+    "limits": "IPC et IPCH diffèrent par leur champ (santé, énergie). Comparaison européenne non relevée dans cette version.",
+    "verified": "2026-12-14",
+    "reference": null,
+    "irregular": false,
+    "projection": false,
+    "breakdown": null
+  },
+  {
+    "id": "pouvoir-achat",
+    "theme": "pouvoir-achat",
+    "label": "Pouvoir d'achat",
+    "unit": "% d'évolution",
+    "decimals": 1,
+    "definition": "Pouvoir d'achat du revenu disponible brut des ménages par unité de consommation : revenu après impôts et prestations, corrigé des prix et de la taille des ménages.",
+    "latest": {
+      "v": 0.2,
+      "period": "T3 2026 (sur un trimestre)",
+      "note": "Après −0,5 % au trimestre précédent."
+    },
+    "series": null,
+    "comparison": null,
+    "facts": [
+      {
+        "label": "Évolution 2005–2025 par unité de consommation",
+        "value": "+13,4 %, soit +0,6 % par an",
+        "sources": [
+          "SRC-0053"
+        ]
+      },
+      {
+        "label": "Salaire moyen réel",
+        "value": "−1,2 % en 2022, −0,4 % en 2023, +0,2 % en 2024, +0,7 % en 2025",
+        "sources": [
+          "SRC-0054"
+        ]
+      }
+    ],
+    "sources": [
+      "SRC-0048",
+      "SRC-0053",
+      "SRC-0054"
+    ],
+    "limits": "Moyenne nationale : elle ne décrit pas la situation d'un ménage en particulier. Série longue non relevée dans cette version.",
+    "verified": "2026-12-14",
+    "seriesPeriod": null,
+    "chart": null,
+    "reference": null,
+    "irregular": false,
+    "projection": false,
+    "extraSeries": null,
+    "breakdown": null
+  },
+  {
+    "id": "smic",
+    "theme": "pouvoir-achat",
+    "label": "Smic mensuel net",
+    "unit": "€ par mois",
+    "decimals": 2,
+    "definition": "Salaire minimum interprofessionnel de croissance, pour un temps plein (35 heures), net de cotisations.",
+    "latest": {
+      "v": 1477.93,
+      "period": "depuis le 1er juin 2026",
+      "note": "Brut mensuel : 1 867,02 € ; horaire brut : 12,31 €."
+    },
+    "series": null,
+    "comparison": null,
+    "facts": [
+      {
+        "label": "Revalorisation du 1er juin 2026",
+        "value": "+2,41 %, automatique, liée à l'inflation",
+        "sources": [
+          "SRC-0076"
+        ]
+      },
+      {
+        "label": "Évolution fin 2019 – fin 2025",
+        "value": "+17,7 % en dix revalorisations",
+        "sources": [
+          "SRC-0054"
+        ]
+      }
+    ],
+    "sources": [
+      "SRC-0076",
+      "SRC-0054"
+    ],
+    "limits": "Montant net indicatif pour un temps plein ; il varie selon la situation du salarié. Série historique et comparaison européenne non relevées.",
+    "verified": "2026-12-14",
+    "seriesPeriod": null,
+    "chart": null,
+    "reference": null,
+    "irregular": false,
+    "projection": false,
+    "extraSeries": null,
+    "breakdown": null
+  },
+  {
+    "id": "pauvrete",
+    "theme": "protection-sociale",
+    "label": "Taux de pauvreté",
+    "unit": "% de la population",
+    "decimals": 1,
+    "definition": "Part des personnes dont le niveau de vie est inférieur à 60 % du niveau de vie médian (1 337 € par mois pour une personne seule en 2024).",
+    "latest": {
+      "v": 15.4,
+      "period": "2024",
+      "note": "9,8 millions de personnes ; plus haut niveau depuis 1996 selon l'Insee."
+    },
+    "series": null,
+    "comparison": null,
+    "breakdown": {
+      "label": "Taux de pauvreté par situation, 2024 (%)",
+      "items": [
+        {
+          "label": "Chômeurs",
+          "v": 36.1
+        },
+        {
+          "label": "Familles monoparentales",
+          "v": 34
+        },
+        {
+          "label": "Immigrés",
+          "v": 32.8
+        },
+        {
+          "label": "Moins de 18 ans",
+          "v": 22.4
+        },
+        {
+          "label": "Ensemble",
+          "v": 15.4
+        },
+        {
+          "label": "Retraités",
+          "v": 10.4
+        },
+        {
+          "label": "Personnes en emploi",
+          "v": 8.4
+        }
+      ]
+    },
+    "facts": [
+      {
+        "label": "Seuil de pauvreté (2024)",
+        "value": "1 337 € par mois et par unité de consommation",
+        "sources": [
+          "SRC-0053"
+        ]
+      },
+      {
+        "label": "Privation matérielle et sociale (début 2025)",
+        "value": "13,5 %",
+        "sources": [
+          "SRC-0053"
+        ]
+      }
+    ],
+    "sources": [
+      "SRC-0053"
+    ],
+    "limits": "Mesure relative : elle dépend du niveau de vie médian. Ménages en logement ordinaire de France métropolitaine. Série longue non relevée.",
+    "verified": "2026-12-14",
+    "seriesPeriod": null,
+    "chart": null,
+    "reference": null,
+    "irregular": false,
+    "projection": false,
+    "extraSeries": null
+  },
+  {
+    "id": "gini",
+    "theme": "protection-sociale",
+    "label": "Inégalités de niveau de vie (Gini)",
+    "unit": "indice de 0 à 1",
+    "decimals": 3,
+    "definition": "Indice de Gini des niveaux de vie après redistribution : 0 correspond à l'égalité parfaite, 1 à l'inégalité maximale.",
+    "latest": {
+      "v": 0.302,
+      "period": "2024",
+      "note": "0,274 en 1996. Avant redistribution : 0,378 en 2024 (0,347 en 1996)."
+    },
+    "series": null,
+    "comparison": {
+      "period": "2025",
+      "note": "Indice Eurostat sur une échelle de 0 à 100, enquête EU-SILC : non comparable terme à terme avec l'indice Insee.",
+      "values": [
+        {
+          "geo": "FR",
+          "v": 30.4
+        },
+        {
+          "geo": "DE",
+          "v": 30.1
+        },
+        {
+          "geo": "IT",
+          "v": 31
+        },
+        {
+          "geo": "ES",
+          "v": 30.8
+        },
+        {
+          "geo": "BE",
+          "v": 23.4
+        },
+        {
+          "geo": "EU27",
+          "v": 29.2
+        }
+      ],
+      "unit": "indice de 0 à 100",
+      "sources": [
+        "SRC-0067"
+      ]
+    },
+    "facts": [
+      {
+        "label": "Rapport entre les 20 % les plus aisés et les 20 % les plus modestes",
+        "value": "4,6 en 2024 après redistribution (4,1 en 1996)",
+        "sources": [
+          "SRC-0053"
+        ]
+      },
+      {
+        "label": "Rapport interdécile D9/D1 (2024)",
+        "value": "5,9 avant redistribution, 3,5 après",
+        "sources": [
+          "SRC-0053"
+        ]
+      }
+    ],
+    "sources": [
+      "SRC-0053",
+      "SRC-0067"
+    ],
+    "limits": "Deux sources, deux méthodes : l'indice Insee (0,302) et l'indice Eurostat (30,4) ne se lisent pas sur la même échelle ni la même enquête.",
+    "verified": "2026-12-14",
+    "seriesPeriod": null,
+    "chart": null,
+    "reference": null,
+    "irregular": false,
+    "projection": false,
+    "extraSeries": null,
+    "breakdown": null
+  },
+  {
+    "id": "commerce",
+    "theme": "industrie",
+    "label": "Solde commercial (biens)",
+    "unit": "Md€",
+    "decimals": 1,
+    "definition": "Exportations moins importations de biens, mesurées FAB/FAB (hors coûts de transport et d'assurance).",
+    "latest": {
+      "v": -65.2,
+      "period": "2025 (chiffre révisé)",
+      "note": "Première estimation des Douanes en février 2026 : −69,2 Md€."
+    },
+    "series": null,
+    "comparison": {
+      "period": "2025",
+      "note": "Solde des biens et services, en % du PIB : un autre périmètre que le solde des seuls biens.",
+      "values": [
+        {
+          "geo": "FR",
+          "v": -0.5
+        },
+        {
+          "geo": "DE",
+          "v": 2.4
+        },
+        {
+          "geo": "IT",
+          "v": 1.9
+        },
+        {
+          "geo": "ES",
+          "v": 3.8
+        },
+        {
+          "geo": "EA20",
+          "v": 3.9
+        }
+      ],
+      "unit": "% du PIB",
+      "sources": [
+        "SRC-0058"
+      ]
+    },
+    "facts": [
+      {
+        "label": "Point bas de 2022",
+        "value": "−160,3 Md€ (révisé) ; −161,7 Md€ en première publication",
+        "sources": [
+          "SRC-0058"
+        ]
+      },
+      {
+        "label": "Exportations et importations 2025 (révisé)",
+        "value": "616,4 Md€ et 681,5 Md€",
+        "sources": [
+          "SRC-0058"
+        ]
+      },
+      {
+        "label": "Part de la France dans les exportations mondiales de biens",
+        "value": "2,6 % en 2025, 5,1 % en 2000",
+        "sources": [
+          "SRC-0058"
+        ]
+      },
+      {
+        "label": "Premier semestre 2026",
+        "value": "−33,9 Md€",
+        "sources": [
+          "SRC-0058"
+        ]
+      },
+      {
+        "label": "Coût horaire du travail (2025)",
+        "value": "44,7 € en France, 45,7 € en Allemagne, 34,7 € dans l'Union",
+        "sources": [
+          "SRC-0058"
+        ]
+      }
+    ],
+    "sources": [
+      "SRC-0058",
+      "SRC-0070"
+    ],
+    "limits": "Deux chiffres coexistent pour 2025 : −69,2 Md€ (première estimation, février 2026) et −65,2 Md€ (révisé). Série annuelle non relevée.",
+    "verified": "2026-12-14",
+    "seriesPeriod": null,
+    "chart": null,
+    "reference": null,
+    "irregular": false,
+    "projection": false,
+    "extraSeries": null,
+    "breakdown": null
+  },
+  {
+    "id": "immigres",
+    "theme": "immigration",
+    "label": "Part des immigrés dans la population",
+    "unit": "% de la population",
+    "decimals": 1,
+    "definition": "Immigré : personne née étrangère à l'étranger et résidant en France, qu'elle ait ou non acquis la nationalité française.",
+    "latest": {
+      "v": 11.6,
+      "period": "2025 (provisoire)",
+      "note": "8,0 millions de personnes, dont 33 % devenues françaises."
+    },
+    "series": [
+      {
+        "x": "1946",
+        "y": 5
+      },
+      {
+        "x": "1968",
+        "y": 6.5
+      },
+      {
+        "x": "1975",
+        "y": 7.4
+      },
+      {
+        "x": "1999",
+        "y": 7.3
+      },
+      {
+        "x": "2010",
+        "y": 8.5
+      },
+      {
+        "x": "2020",
+        "y": 10.2
+      },
+      {
+        "x": "2025",
+        "y": 11.6
+      }
+    ],
+    "seriesPeriod": "1946–2025, sept points de repère (intervalles irréguliers)",
+    "chart": "line",
+    "irregular": true,
+    "comparison": {
+      "period": "2025",
+      "note": "Part des étrangers (et non des immigrés) dans la population.",
+      "values": [
+        {
+          "geo": "FR",
+          "v": 9.1
+        },
+        {
+          "geo": "EU27",
+          "v": 9.5
+        }
+      ],
+      "unit": "% d'étrangers",
+      "sources": [
+        "SRC-0055"
+      ]
+    },
+    "facts": [
+      {
+        "label": "Origine des immigrés (2025)",
+        "value": "Afrique 49 %, Europe 30 %, Asie 14 %",
+        "sources": [
+          "SRC-0055"
+        ]
+      },
+      {
+        "label": "Entrées d'immigrés en 2024",
+        "value": "313 000 (234 000 en 2006)",
+        "sources": [
+          "SRC-0055"
+        ]
+      },
+      {
+        "label": "Taux de chômage (2025)",
+        "value": "12 % pour les immigrés, 7 % pour les non-immigrés",
+        "sources": [
+          "SRC-0055"
+        ]
+      }
+    ],
+    "sources": [
+      "SRC-0055"
+    ],
+    "limits": "Immigré et étranger sont deux notions différentes. Chiffre 2025 provisoire.",
+    "verified": "2026-12-14",
+    "reference": null,
+    "projection": false,
+    "extraSeries": null,
+    "breakdown": null
+  },
+  {
+    "id": "titres",
+    "theme": "immigration",
+    "label": "Premiers titres de séjour",
+    "unit": "titres délivrés",
+    "decimals": 0,
+    "definition": "Premiers titres de séjour délivrés dans l'année à des ressortissants de pays tiers majeurs.",
+    "latest": {
+      "v": 377000,
+      "period": "2025",
+      "note": "Chiffre de juin 2026 ; l'estimation provisoire de janvier 2026 était de 384 230."
+    },
+    "series": null,
+    "comparison": null,
+    "breakdown": {
+      "label": "Premiers titres par motif, 2025",
+      "items": [
+        {
+          "label": "Études",
+          "v": 117000
+        },
+        {
+          "label": "Familial",
+          "v": 91000
+        },
+        {
+          "label": "Humanitaire",
+          "v": 88000
+        },
+        {
+          "label": "Économique",
+          "v": 51000
+        }
+      ]
+    },
+    "facts": [
+      {
+        "label": "Demandes d'asile (2025)",
+        "value": "152 904 selon la fiche Insee ; 151 665 dans le bilan provisoire de janvier",
+        "sources": [
+          "SRC-0055"
+        ]
+      },
+      {
+        "label": "Taux de protection",
+        "value": "52 %",
+        "sources": [
+          "SRC-0055"
+        ]
+      },
+      {
+        "label": "Éloignements (2025, provisoire)",
+        "value": "24 985, dont 15 569 forcés",
+        "sources": [
+          "SRC-0069"
+        ]
+      },
+      {
+        "label": "Rang de la France dans l'Union, par habitant",
+        "value": "22e (5,48 titres pour 1 000 habitants)",
+        "sources": [
+          "SRC-0055"
+        ]
+      }
+    ],
+    "sources": [
+      "SRC-0055",
+      "SRC-0069"
+    ],
+    "limits": "Les chiffres de janvier (provisoires) et de juin (consolidés) diffèrent ; les deux sont indiqués. La somme des motifs n'égale pas le total (autres motifs).",
+    "verified": "2026-12-14",
+    "seriesPeriod": null,
+    "chart": null,
+    "reference": null,
+    "irregular": false,
+    "projection": false,
+    "extraSeries": null
+  },
+  {
+    "id": "homicides",
+    "theme": "securite",
+    "label": "Homicides enregistrés",
+    "unit": "victimes",
+    "decimals": 0,
+    "definition": "Victimes d'homicides enregistrées par la police et la gendarmerie nationales dans l'année.",
+    "latest": {
+      "v": 975,
+      "period": "2025",
+      "note": "Niveau stable par rapport à 2024 selon le SSMSI."
+    },
+    "series": null,
+    "comparison": null,
+    "breakdown": {
+      "label": "Délinquance enregistrée en 2025 (victimes ou mis en cause)",
+      "items": [
+        {
+          "label": "Violences physiques",
+          "v": 472400
+        },
+        {
+          "label": "Escroqueries",
+          "v": 448300
+        },
+        {
+          "label": "Usage de stupéfiants (mis en cause)",
+          "v": 309800
+        },
+        {
+          "label": "Cambriolages de logements",
+          "v": 211600
+        },
+        {
+          "label": "Violences sexuelles",
+          "v": 132100
+        },
+        {
+          "label": "Vols de véhicules",
+          "v": 124800
+        },
+        {
+          "label": "Trafic de stupéfiants (mis en cause)",
+          "v": 57100
+        }
+      ]
+    },
+    "facts": [
+      {
+        "label": "Violences physiques",
+        "value": "+5 % sur un an",
+        "sources": [
+          "SRC-0072"
+        ]
+      },
+      {
+        "label": "Violences sexuelles",
+        "value": "+8 %",
+        "sources": [
+          "SRC-0072"
+        ]
+      },
+      {
+        "label": "Cambriolages de logements",
+        "value": "−3 %",
+        "sources": [
+          "SRC-0072"
+        ]
+      },
+      {
+        "label": "Vols de véhicules",
+        "value": "−9 %",
+        "sources": [
+          "SRC-0072"
+        ]
+      }
+    ],
+    "sources": [
+      "SRC-0072"
+    ],
+    "limits": "Délinquance enregistrée : elle dépend aussi de la propension à porter plainte et de l'activité des services. Elle ne mesure pas toute la délinquance subie. Série longue non relevée.",
+    "verified": "2026-12-14",
+    "seriesPeriod": null,
+    "chart": null,
+    "reference": null,
+    "irregular": false,
+    "projection": false,
+    "extraSeries": null
+  },
+  {
+    "id": "medecins",
+    "theme": "sante",
+    "label": "Médecins en activité",
+    "unit": "médecins",
+    "decimals": 0,
+    "definition": "Médecins en activité au 1er janvier, toutes spécialités et tous modes d'exercice.",
+    "latest": {
+      "v": 242200,
+      "period": "1er janvier 2026",
+      "note": "Dont 101 000 généralistes."
+    },
+    "series": null,
+    "comparison": null,
+    "facts": [
+      {
+        "label": "Dépense courante de santé (2025)",
+        "value": "353 Md€, soit 11,8 % du PIB",
+        "sources": [
+          "SRC-0056"
+        ]
+      },
+      {
+        "label": "Reste à charge des ménages",
+        "value": "9,7 %",
+        "sources": [
+          "SRC-0056"
+        ]
+      },
+      {
+        "label": "Accès aux généralistes (2024)",
+        "value": "3,3 consultations accessibles par habitant ; écart de 1 à 4,3 entre territoires",
+        "sources": [
+          "SRC-0056"
+        ]
+      },
+      {
+        "label": "Généralistes refusant de nouveaux patients comme médecin traitant",
+        "value": "2 sur 3 en 2022 (54 % en 2019)",
+        "sources": [
+          "SRC-0056"
+        ]
+      },
+      {
+        "label": "Espérance de vie sans incapacité à 65 ans (2024)",
+        "value": "11,8 ans pour les femmes, 10,5 ans pour les hommes",
+        "sources": [
+          "SRC-0056"
+        ]
+      }
+    ],
+    "sources": [
+      "SRC-0056"
+    ],
+    "limits": "Le nombre de médecins ne dit rien de leur répartition ni du temps médical disponible. Comparaison européenne non relevée.",
+    "verified": "2026-12-14",
+    "seriesPeriod": null,
+    "chart": null,
+    "reference": null,
+    "irregular": false,
+    "projection": false,
+    "extraSeries": null,
+    "breakdown": null
+  },
+  {
+    "id": "proprietaires",
+    "theme": "logement",
+    "label": "Ménages propriétaires",
+    "unit": "% des ménages",
+    "decimals": 1,
+    "definition": "Part des ménages propriétaires de leur résidence principale.",
+    "latest": {
+      "v": 57.3,
+      "period": "2026",
+      "note": "50,6 % en 1982."
+    },
+    "series": null,
+    "comparison": null,
+    "facts": [
+      {
+        "label": "Parc de logements au 1er janvier 2026",
+        "value": "38,6 millions, dont 7,6 % vacants",
+        "sources": [
+          "SRC-0057"
+        ]
+      },
+      {
+        "label": "Logements classés F ou G (1er janvier 2025)",
+        "value": "3,9 millions, soit 12,7 %",
+        "sources": [
+          "SRC-0057"
+        ]
+      },
+      {
+        "label": "Ménages en vulnérabilité énergétique (2021)",
+        "value": "4,8 millions, soit 17,4 %",
+        "sources": [
+          "SRC-0057"
+        ]
+      },
+      {
+        "label": "Suroccupation (2023)",
+        "value": "environ 10 %",
+        "sources": [
+          "SRC-0057"
+        ]
+      }
+    ],
+    "sources": [
+      "SRC-0057"
+    ],
+    "limits": "Prix, loyers et construction neuve n'ont pas été relevés dans cette version.",
+    "verified": "2026-12-14",
+    "seriesPeriod": null,
+    "chart": null,
+    "reference": null,
+    "irregular": false,
+    "projection": false,
+    "extraSeries": null,
+    "breakdown": null
+  },
+  {
+    "id": "fecondite",
+    "theme": "famille",
+    "label": "Fécondité",
+    "unit": "enfants par femme",
+    "decimals": 2,
+    "definition": "Indicateur conjoncturel de fécondité : nombre moyen d'enfants qu'aurait une femme si les taux de fécondité de l'année restaient inchangés.",
+    "latest": {
+      "v": 1.56,
+      "period": "2025",
+      "note": "1,61 en 2024."
+    },
+    "series": null,
+    "comparison": null,
+    "facts": [
+      {
+        "label": "Population au 1er janvier 2026",
+        "value": "69,1 millions",
+        "sources": [
+          "SRC-0051"
+        ]
+      },
+      {
+        "label": "Naissances et décès en 2025",
+        "value": "645 000 et 651 000",
+        "sources": [
+          "SRC-0051"
+        ]
+      },
+      {
+        "label": "Solde naturel 2025",
+        "value": "−6 000, premier solde négatif depuis la fin de la Seconde Guerre mondiale",
+        "sources": [
+          "SRC-0051"
+        ]
+      },
+      {
+        "label": "Solde migratoire 2025 (provisoire)",
+        "value": "+176 000",
+        "sources": [
+          "SRC-0051"
+        ]
+      },
+      {
+        "label": "Part des 65 ans et plus",
+        "value": "22,2 % (16,4 % en 2006)",
+        "sources": [
+          "SRC-0051"
+        ]
+      },
+      {
+        "label": "Espérance de vie à la naissance",
+        "value": "85,9 ans pour les femmes, 80,3 ans pour les hommes",
+        "sources": [
+          "SRC-0051"
+        ]
+      }
+    ],
+    "sources": [
+      "SRC-0051"
+    ],
+    "limits": "Bilan provisoire publié en janvier 2026. Le COR retient 1,45 enfant par femme dans ses projections à partir de 2028.",
+    "verified": "2026-12-14",
+    "seriesPeriod": null,
+    "chart": null,
+    "reference": null,
+    "irregular": false,
+    "projection": false,
+    "extraSeries": null,
+    "breakdown": null
+  },
+  {
+    "id": "retraites-solde",
+    "theme": "retraites",
+    "label": "Solde du système de retraite",
+    "unit": "% du PIB",
+    "decimals": 1,
+    "definition": "Solde de l'ensemble des régimes de retraite, projeté par le Conseil d'orientation des retraites.",
+    "latest": {
+      "v": -0.2,
+      "period": "2025",
+      "note": "Soit 5,1 Md€ de déficit."
+    },
+    "series": [
+      {
+        "x": "2025",
+        "y": -0.2
+      },
+      {
+        "x": "2030",
+        "y": -0.2
+      },
+      {
+        "x": "2045",
+        "y": -0.9
+      },
+      {
+        "x": "2070",
+        "y": -2.4
+      }
+    ],
+    "seriesPeriod": "2025–2070, projection du COR (quatre points)",
+    "chart": "line",
+    "irregular": true,
+    "projection": true,
+    "comparison": null,
+    "facts": [
+      {
+        "label": "Âge moyen de départ",
+        "value": "63,1 ans en 2025, 64,6 ans en 2070",
+        "sources": [
+          "SRC-0073"
+        ]
+      },
+      {
+        "label": "Niveau de vie des retraités rapporté à l'ensemble de la population",
+        "value": "100,2 % en 2023, 90,3 % en 2070",
+        "sources": [
+          "SRC-0073"
+        ]
+      }
+    ],
+    "sources": [
+      "SRC-0073"
+    ],
+    "limits": "Projection conventionnelle, pas une prévision : elle dépend des hypothèses de fécondité (1,45), de solde migratoire (+150 000 par an) et de productivité.",
+    "verified": "2026-12-14",
+    "reference": null,
+    "extraSeries": null,
+    "breakdown": null
+  },
+  {
+    "id": "retraites-depenses",
+    "theme": "retraites",
+    "label": "Dépenses de retraite",
+    "unit": "% du PIB",
+    "decimals": 1,
+    "definition": "Dépenses de l'ensemble des régimes de retraite rapportées au PIB.",
+    "latest": {
+      "v": 14.1,
+      "period": "2025",
+      "note": "422 Md€, soit 24,3 % de la dépense publique."
+    },
+    "series": [
+      {
+        "x": "2025",
+        "y": 14.1
+      },
+      {
+        "x": "2070",
+        "y": 15.3
+      }
+    ],
+    "seriesPeriod": "2025 et 2070, projection du COR",
+    "chart": "line",
+    "irregular": true,
+    "projection": true,
+    "comparison": null,
+    "facts": [
+      {
+        "label": "Rapport entre les 20-64 ans et les 65 ans et plus",
+        "value": "3,6 en 2009, 2,5 en 2025, 1,62 en 2070",
+        "sources": [
+          "SRC-0073"
+        ]
+      }
+    ],
+    "sources": [
+      "SRC-0073"
+    ],
+    "limits": "Projection conventionnelle sensible aux hypothèses retenues.",
+    "verified": "2026-12-14",
+    "reference": null,
+    "extraSeries": null,
+    "breakdown": null
+  },
+  {
+    "id": "ges",
+    "theme": "ecologie",
+    "label": "Émissions de gaz à effet de serre",
+    "unit": "Mt CO2e",
+    "decimals": 1,
+    "definition": "Émissions territoriales de gaz à effet de serre, hors puits de carbone (UTCATF), en millions de tonnes équivalent CO2.",
+    "latest": {
+      "v": 363.7,
+      "period": "2025 (estimation provisoire)",
+      "note": "369,2 Mt en 2024, soit −1,5 %."
+    },
+    "series": null,
+    "comparison": null,
+    "breakdown": {
+      "label": "Émissions par secteur, 2025 (Mt CO2e)",
+      "items": [
+        {
+          "label": "Transports",
+          "v": 123.2
+        },
+        {
+          "label": "Agriculture",
+          "v": 75
+        },
+        {
+          "label": "Industrie manufacturière et construction",
+          "v": 60.2
+        },
+        {
+          "label": "Bâtiments",
+          "v": 56.2
+        },
+        {
+          "label": "Énergie",
+          "v": 33.4
+        }
+      ]
+    },
+    "facts": [
+      {
+        "label": "Budget carbone 2024-2028 (SNBC-3)",
+        "value": "347 Mt par an en moyenne",
+        "sources": [
+          "SRC-0068"
+        ]
+      },
+      {
+        "label": "Cible 2030",
+        "value": "279 Mt",
+        "sources": [
+          "SRC-0068"
+        ]
+      }
+    ],
+    "sources": [
+      "SRC-0068"
+    ],
+    "limits": "Estimation provisoire d'avril 2026. La somme des secteurs cités n'égale pas le total (déchets et autres non repris). Série longue non relevée.",
+    "verified": "2026-12-14",
+    "seriesPeriod": null,
+    "chart": null,
+    "reference": null,
+    "irregular": false,
+    "projection": false,
+    "extraSeries": null
+  },
+  {
+    "id": "electricite",
+    "theme": "energie",
+    "label": "Production d'électricité",
+    "unit": "TWh",
+    "decimals": 1,
+    "definition": "Production d'électricité en France métropolitaine, par filière.",
+    "latest": {
+      "v": 547.5,
+      "period": "2025",
+      "note": "+1,5 % ; 95,2 % d'origine bas carbone."
+    },
+    "series": null,
+    "comparison": null,
+    "breakdown": {
+      "label": "Production par filière, 2025 (TWh)",
+      "items": [
+        {
+          "label": "Nucléaire",
+          "v": 373
+        },
+        {
+          "label": "Hydraulique",
+          "v": 62.4
+        },
+        {
+          "label": "Éolien",
+          "v": 49.6
+        },
+        {
+          "label": "Solaire",
+          "v": 32.9
+        },
+        {
+          "label": "Gaz",
+          "v": 16.4
+        },
+        {
+          "label": "Thermique renouvelable",
+          "v": 10.9
+        }
+      ]
+    },
+    "facts": [
+      {
+        "label": "Part du nucléaire",
+        "value": "68,1 %",
+        "sources": [
+          "SRC-0071"
+        ]
+      },
+      {
+        "label": "Intensité carbone",
+        "value": "19,6 g CO2e par kWh",
+        "sources": [
+          "SRC-0071"
+        ]
+      }
+    ],
+    "sources": [
+      "SRC-0071"
+    ],
+    "limits": "Chiffres de RTE repris par un média spécialisé ; le bilan original n'a pas été ouvert. Prix de l'électricité et consommation non relevés.",
+    "verified": "2026-12-14",
+    "seriesPeriod": null,
+    "chart": null,
+    "reference": null,
+    "irregular": false,
+    "projection": false,
+    "extraSeries": null
+  }
+]

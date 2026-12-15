@@ -1,0 +1,21 @@
+[
+  {
+    "date": "2026-12-14",
+    "type": "creation",
+    "title": "Première version de l'observatoire",
+    "details": [
+      "Recherche réalisée le 14 décembre 2026 : calendrier, candidatures, programmes des huit candidats les plus documentés, sondages de décembre, indicateurs publics.",
+      "Registre initial des sources, des candidatures, des propositions phares, des questions thématiques et des indicateurs.",
+      "Aucune correction à signaler : c'est la première publication."
+    ],
+    "affected": [
+      "sources",
+      "candidates",
+      "proposals",
+      "questions",
+      "france-indicators",
+      "polling",
+      "fact-checks"
+    ]
+  }
+]

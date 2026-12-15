@@ -1,0 +1,381 @@
+[
+  {
+    "candidate": "arthaud",
+    "status": "non_documente",
+    "title": null,
+    "date": null,
+    "note": "Aucun programme présidentiel analysé dans cette version.",
+    "website": null,
+    "sources": [],
+    "verified": "2026-12-14"
+  },
+  {
+    "candidate": "asselineau",
+    "status": "non_documente",
+    "title": null,
+    "date": null,
+    "note": "Aucun programme présidentiel analysé dans cette version.",
+    "website": null,
+    "sources": [],
+    "verified": "2026-12-14"
+  },
+  {
+    "candidate": "attal",
+    "status": "publie",
+    "title": "Prenons un temps d'avance – Ma vision pour la France",
+    "date": null,
+    "note": "PDF de 72 pages ; le site annonce 218 mesures.",
+    "website": "https://attalpresident.fr/",
+    "sources": [
+      "SRC-0028"
+    ],
+    "verified": "2026-12-14"
+  },
+  {
+    "candidate": "batho",
+    "status": "non_documente",
+    "title": null,
+    "date": null,
+    "note": "Aucun programme présidentiel analysé dans cette version.",
+    "website": null,
+    "sources": [],
+    "verified": "2026-12-14"
+  },
+  {
+    "candidate": "becht",
+    "status": "non_documente",
+    "title": null,
+    "date": null,
+    "note": "Aucun programme présidentiel analysé dans cette version.",
+    "website": null,
+    "sources": [],
+    "verified": "2026-12-14"
+  },
+  {
+    "candidate": "billetdoux",
+    "status": "non_documente",
+    "title": null,
+    "date": null,
+    "note": "Aucun programme présidentiel analysé dans cette version.",
+    "website": null,
+    "sources": [],
+    "verified": "2026-12-14"
+  },
+  {
+    "candidate": "branco",
+    "status": "publie",
+    "title": "La Voie – Pour sauver le peuple Français",
+    "date": null,
+    "note": "Programme recensé par le jeu de données data.gouv.fr ; non consulté dans cette version.",
+    "website": null,
+    "sources": [
+      "SRC-0015"
+    ],
+    "verified": "2026-12-14"
+  },
+  {
+    "candidate": "cazeneuve",
+    "status": "non_documente",
+    "title": null,
+    "date": null,
+    "note": "Aucun programme présidentiel analysé dans cette version.",
+    "website": null,
+    "sources": [],
+    "verified": "2026-12-14"
+  },
+  {
+    "candidate": "cheve",
+    "status": "non_documente",
+    "title": null,
+    "date": null,
+    "note": "Aucun programme présidentiel analysé dans cette version.",
+    "website": null,
+    "sources": [],
+    "verified": "2026-12-14"
+  },
+  {
+    "candidate": "collovati",
+    "status": "non_documente",
+    "title": null,
+    "date": null,
+    "note": "Aucun programme présidentiel analysé dans cette version.",
+    "website": null,
+    "sources": [],
+    "verified": "2026-12-14"
+  },
+  {
+    "candidate": "dupont-aignan",
+    "status": "non_documente",
+    "title": null,
+    "date": null,
+    "note": "Aucun programme présidentiel analysé dans cette version.",
+    "website": null,
+    "sources": [],
+    "verified": "2026-12-14"
+  },
+  {
+    "candidate": "durif",
+    "status": "non_documente",
+    "title": null,
+    "date": null,
+    "note": "Aucun programme présidentiel analysé dans cette version.",
+    "website": null,
+    "sources": [],
+    "verified": "2026-12-14"
+  },
+  {
+    "candidate": "egger",
+    "status": "publie",
+    "title": "Programme de Solution démocratique à l'élection présidentielle 2027",
+    "date": "2026-11-05",
+    "note": "Recensé par le jeu de données data.gouv.fr ; non consulté dans cette version.",
+    "website": null,
+    "sources": [
+      "SRC-0015"
+    ],
+    "verified": "2026-12-14"
+  },
+  {
+    "candidate": "fauvergue",
+    "status": "non_documente",
+    "title": null,
+    "date": null,
+    "note": "Aucun programme présidentiel analysé dans cette version.",
+    "website": null,
+    "sources": [],
+    "verified": "2026-12-14"
+  },
+  {
+    "candidate": "glucksmann",
+    "status": "partiel",
+    "title": "Révolution écologique (livret) et premières propositions",
+    "date": "2026-11-09",
+    "note": "Programme complet non publié au 10 décembre 2026 ; les volets social et immigration ne sont pas encore dévoilés.",
+    "website": "https://glucks2027.fr/",
+    "sources": [
+      "SRC-0036",
+      "SRC-0015",
+      "SRC-0020"
+    ],
+    "verified": "2026-12-14"
+  },
+  {
+    "candidate": "kazib",
+    "status": "non_documente",
+    "title": null,
+    "date": null,
+    "note": "Aucun programme présidentiel analysé dans cette version.",
+    "website": null,
+    "sources": [],
+    "verified": "2026-12-14"
+  },
+  {
+    "candidate": "labib",
+    "status": "non_documente",
+    "title": null,
+    "date": null,
+    "note": "Aucun programme présidentiel analysé dans cette version.",
+    "website": null,
+    "sources": [],
+    "verified": "2026-12-14"
+  },
+  {
+    "candidate": "lalanne",
+    "status": "non_documente",
+    "title": null,
+    "date": null,
+    "note": "Aucun programme présidentiel analysé dans cette version.",
+    "website": null,
+    "sources": [],
+    "verified": "2026-12-14"
+  },
+  {
+    "candidate": "le-pen",
+    "status": "non_publie",
+    "title": null,
+    "date": null,
+    "note": "Pas de programme complet publié ; orientations européennes (14 octobre 2026), réforme des retraites (17 novembre 2026), contre-budget du RN.",
+    "website": "https://marinelepen.com/",
+    "sources": [
+      "SRC-0021",
+      "SRC-0038",
+      "SRC-0039"
+    ],
+    "verified": "2026-12-14"
+  },
+  {
+    "candidate": "legendre",
+    "status": "non_documente",
+    "title": null,
+    "date": null,
+    "note": "Aucun programme présidentiel analysé dans cette version.",
+    "website": null,
+    "sources": [],
+    "verified": "2026-12-14"
+  },
+  {
+    "candidate": "lisnard",
+    "status": "publie",
+    "title": "Le programme de Nouvelle Énergie pour 2027",
+    "date": null,
+    "note": "Publié sur le site du mouvement ; le site de campagne n'était pas en ligne début décembre 2026.",
+    "website": "https://www.unenouvelleenergie.fr/notre-programme/",
+    "sources": [
+      "SRC-0034",
+      "SRC-0015",
+      "SRC-0022"
+    ],
+    "verified": "2026-12-14"
+  },
+  {
+    "candidate": "markovic",
+    "status": "non_documente",
+    "title": null,
+    "date": null,
+    "note": "Aucun programme présidentiel analysé dans cette version.",
+    "website": null,
+    "sources": [],
+    "verified": "2026-12-14"
+  },
+  {
+    "candidate": "mathieu",
+    "status": "non_documente",
+    "title": null,
+    "date": null,
+    "note": "Aucun programme présidentiel analysé dans cette version.",
+    "website": null,
+    "sources": [],
+    "verified": "2026-12-14"
+  },
+  {
+    "candidate": "melenchon",
+    "status": "publie",
+    "title": "L'Avenir en commun, le programme de la Nouvelle France",
+    "date": "2026-11-06",
+    "note": "212 pages, 1 069 mesures dont 238 nouvelles selon LFI.",
+    "website": "https://melenchon2027.fr/",
+    "sources": [
+      "SRC-0023",
+      "SRC-0024"
+    ],
+    "verified": "2026-12-14"
+  },
+  {
+    "candidate": "mikolajczak",
+    "status": "non_documente",
+    "title": null,
+    "date": null,
+    "note": "Aucun programme présidentiel analysé dans cette version.",
+    "website": null,
+    "sources": [],
+    "verified": "2026-12-14"
+  },
+  {
+    "candidate": "mlekuz",
+    "status": "non_documente",
+    "title": null,
+    "date": null,
+    "note": "Aucun programme présidentiel analysé dans cette version.",
+    "website": null,
+    "sources": [],
+    "verified": "2026-12-14"
+  },
+  {
+    "candidate": "philippe",
+    "status": "publie",
+    "title": "Le programme (18 thèmes, 264 questions-réponses)",
+    "date": "2026-11-30",
+    "note": "Publié par thèmes sur le site ; livre « Le Pari de la vérité » paru le 9 décembre 2026.",
+    "website": "https://www.edouardphilippe.fr/",
+    "sources": [
+      "SRC-0025"
+    ],
+    "verified": "2026-12-14"
+  },
+  {
+    "candidate": "philippot",
+    "status": "non_documente",
+    "title": null,
+    "date": null,
+    "note": "Aucun programme présidentiel analysé dans cette version.",
+    "website": null,
+    "sources": [],
+    "verified": "2026-12-14"
+  },
+  {
+    "candidate": "polony",
+    "status": "non_documente",
+    "title": null,
+    "date": null,
+    "note": "Aucun programme présidentiel analysé dans cette version.",
+    "website": null,
+    "sources": [],
+    "verified": "2026-12-14"
+  },
+  {
+    "candidate": "retailleau",
+    "status": "en_cours",
+    "title": "Le projet (3 ambitions, 19 thèmes, 144 mesures)",
+    "date": null,
+    "note": "Six thèmes sont encore marqués « À venir » : Justice, Sécurité, Culture, Santé, Tourisme, Écologie.",
+    "website": "https://www.avecretailleau.fr/projet",
+    "sources": [
+      "SRC-0030",
+      "SRC-0019"
+    ],
+    "verified": "2026-12-14"
+  },
+  {
+    "candidate": "riner",
+    "status": "non_documente",
+    "title": null,
+    "date": null,
+    "note": "Aucun programme présidentiel analysé dans cette version.",
+    "website": null,
+    "sources": [],
+    "verified": "2026-12-14"
+  },
+  {
+    "candidate": "rohou",
+    "status": "non_documente",
+    "title": null,
+    "date": null,
+    "note": "Aucun programme présidentiel analysé dans cette version.",
+    "website": null,
+    "sources": [],
+    "verified": "2026-12-14"
+  },
+  {
+    "candidate": "roussel",
+    "status": "non_documente",
+    "title": null,
+    "date": null,
+    "note": "Aucun programme présidentiel analysé dans cette version.",
+    "website": null,
+    "sources": [],
+    "verified": "2026-12-14"
+  },
+  {
+    "candidate": "villepin",
+    "status": "publie",
+    "title": "Réussir à nouveau",
+    "date": "2026-11-20",
+    "note": "258 propositions en 25 chapitres ; pas de chiffrage global sur la page consultée.",
+    "website": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+    "sources": [
+      "SRC-0040",
+      "SRC-0015"
+    ],
+    "verified": "2026-12-14"
+  },
+  {
+    "candidate": "zemmour",
+    "status": "non_documente",
+    "title": null,
+    "date": null,
+    "note": "Aucun programme présidentiel analysé dans cette version.",
+    "website": null,
+    "sources": [],
+    "verified": "2026-12-14"
+  }
+]

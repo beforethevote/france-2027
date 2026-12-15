@@ -1,0 +1,1952 @@
+[
+  {
+    "id": "q-age-retraite",
+    "theme": "retraites",
+    "text": "À quel âge pourra-t-on partir à la retraite ?",
+    "context": "La réforme de 2023, qui portait l'âge légal à 64 ans, est suspendue jusqu'en 2028 par la loi de financement de la sécurité sociale pour 2026. L'âge légal va de 62 ans 9 mois (personnes nées en 1964) à 63 ans 9 mois (nées en 1968), puis 64 ans à partir de la génération 1969. Le COR projette un déficit du système de 0,2 % du PIB en 2030 et de 2,4 % en 2070.",
+    "contextSources": [
+      "SRC-0075",
+      "SRC-0073"
+    ],
+    "indicators": [
+      "retraites-solde",
+      "retraites-depenses"
+    ],
+    "positions": [
+      {
+        "candidate": "attal",
+        "summary": "Supprimer l'âge légal : le départ dépendrait de la seule durée de cotisation.",
+        "measures": [
+          "Suppression de l'âge légal (programme, p. 50)",
+          "Durée de cotisation requise : non précisée dans la partie lue"
+        ],
+        "sources": [
+          "SRC-0028"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "le-pen",
+        "summary": "Départ entre 60 et 62 ans selon l'âge d'entrée dans la vie active ; abrogation de la réforme de 2023 au 1er janvier 2028.",
+        "measures": [
+          "40 annuités pour un début avant 20 ans, 42 après 23 ans",
+          "Taux plein maintenu à 67 ans",
+          "Décote portée à 5 % par trimestre manquant"
+        ],
+        "sources": [
+          "SRC-0039"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "lisnard",
+        "summary": "Porter l'âge légal à 65 ans, présenté comme « un impératif national urgent ».",
+        "measures": [
+          "Âge légal à 65 ans (calendrier non précisé)",
+          "Minimum vieillesse de 1 000 € par mois"
+        ],
+        "sources": [
+          "SRC-0035"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "melenchon",
+        "summary": "Revenir à 60 ans à taux plein avec 40 annuités.",
+        "measures": [
+          "« droit à la retraite à 60 ans à taux plein pour 40 annuités de cotisations »",
+          "Rétablissement progressif, calendrier non précisé"
+        ],
+        "sources": [
+          "SRC-0024"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "philippe",
+        "summary": "65 ans et 45 ans de cotisation, atteints progressivement en moins de dix ans.",
+        "measures": [
+          "Âges de 55, 60 et 62 ans maintenus pour handicap, incapacité et invalidité",
+          "« Un Français sur trois pourra partir avant 65 ans »"
+        ],
+        "sources": [
+          "SRC-0026"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "retailleau",
+        "summary": "Départ possible dès 63 ans ; taux plein garanti à 65 ans au lieu de 67.",
+        "measures": [
+          "14.01 « Pouvoir partir dès 63 ans, à 65 ans pour un taux plein garanti. »",
+          "14.02 « Supprimer le couperet des 67 ans »"
+        ],
+        "sources": [
+          "SRC-0031"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "villepin",
+        "summary": "Un système « à trois étages obligatoires » ; aucun âge indiqué sur la page consultée.",
+        "measures": [
+          "Prop. 162"
+        ],
+        "sources": [
+          "SRC-0040"
+        ],
+        "verified": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "q-capitalisation",
+    "theme": "retraites",
+    "text": "Faut-il introduire une part de capitalisation ?",
+    "context": "Le système français repose principalement sur la répartition : les cotisations des actifs financent les pensions versées la même année. Les dépenses de retraite représentaient 422 Md€ en 2025 (14,1 % du PIB).",
+    "contextSources": [
+      "SRC-0073"
+    ],
+    "indicators": [
+      "retraites-depenses"
+    ],
+    "positions": [
+      {
+        "candidate": "attal",
+        "summary": "Oui : un compte de capitalisation ouvert à la naissance, abondé de 1 000 € par l'État.",
+        "measures": [
+          "Projection du candidat : 173 000 € à 65 ans avec 50 € par mois dès 23 ans à 6 % par an",
+          "La moitié de l'intéressement et de la participation orientée vers l'épargne retraite"
+        ],
+        "sources": [
+          "SRC-0028",
+          "SRC-0029"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "le-pen",
+        "summary": "Oui : un second pilier obligatoire et universel, d'abord pour les 52 ans et moins.",
+        "measures": [
+          "Objectif d'un fonds de « quasi 900 milliards d'euros en une génération »",
+          "Mécanisme non détaillé"
+        ],
+        "sources": [
+          "SRC-0039"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "lisnard",
+        "summary": "Oui : bascule progressive jusqu'à « environ 40% » des pensions.",
+        "measures": [
+          "Environ huit tranches, 116 Md€ d'actifs",
+          "Agence publique unique"
+        ],
+        "sources": [
+          "SRC-0035"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "melenchon",
+        "summary": "Non : supprimer les avantages fiscaux de la capitalisation pour financer la répartition.",
+        "measures": [],
+        "sources": [
+          "SRC-0024"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "philippe",
+        "summary": "Oui, en complément : capitalisation collective pour tous les salariés, sans remplacer la répartition.",
+        "measures": [
+          "« 500 € par l'État dès le premier emploi »",
+          "Plan d'épargne retraite ouvert à chaque Français"
+        ],
+        "sources": [
+          "SRC-0026"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "retailleau",
+        "summary": "Oui : « Donner à chaque salarié un capital pour sa retraite. »",
+        "measures": [
+          "14.06 capital retraite",
+          "14.07 épargne retraite volontaire préservée"
+        ],
+        "sources": [
+          "SRC-0031"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "villepin",
+        "summary": "Trois étages obligatoires, sans précision sur la part de capitalisation.",
+        "measures": [
+          "Prop. 162"
+        ],
+        "sources": [
+          "SRC-0040"
+        ],
+        "verified": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "q-salaires",
+    "theme": "pouvoir-achat",
+    "text": "Que proposent-ils pour les salaires et le Smic ?",
+    "context": "Le Smic net est de 1 477,93 € par mois depuis le 1er juin 2026. Les prix ont augmenté de 2,8 % sur un an en novembre 2026, tirés par l'énergie (+18,6 %). Le pouvoir d'achat par unité de consommation a progressé de 13,4 % entre 2005 et 2025.",
+    "contextSources": [
+      "SRC-0076",
+      "SRC-0050",
+      "SRC-0053"
+    ],
+    "indicators": [
+      "smic",
+      "inflation",
+      "pouvoir-achat"
+    ],
+    "positions": [
+      {
+        "candidate": "attal",
+        "summary": "Supprimer la CSG sur les revenus d'activité, jusqu'à 270 € nets de plus par mois.",
+        "measures": [
+          "Exemple : +270 € par mois pour 2 200 € net",
+          "Coût annoncé : 40 à 50 Md€, financé par des économies sociales",
+          "Objectif : +50 % de salaires en dix ans"
+        ],
+        "sources": [
+          "SRC-0029",
+          "SRC-0028"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "melenchon",
+        "summary": "Porter immédiatement le Smic à 1 700 € net.",
+        "measures": [
+          "Point d'indice et APL : +10 %",
+          "Écart maximal de salaires de 1 à 20"
+        ],
+        "sources": [
+          "SRC-0024"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "philippe",
+        "summary": "« Augmenter le salaire net des actifs en baissant la dépense sociale », sans montant chiffré.",
+        "measures": [],
+        "sources": [
+          "SRC-0026"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "retailleau",
+        "summary": "« Rendre 500 euros par an à tous les salariés » et exonérer les heures supplémentaires de cotisations.",
+        "measures": [
+          "03.01 et 03.02",
+          "03.03 revenu d'incitation à la reprise d'emploi"
+        ],
+        "sources": [
+          "SRC-0033"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "villepin",
+        "summary": "« Redistribuer des actionnaires vers les salariés », sans chiffre.",
+        "measures": [
+          "Prop. 105"
+        ],
+        "sources": [
+          "SRC-0040"
+        ],
+        "verified": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "q-prix-energie",
+    "theme": "energie",
+    "text": "Comment faire baisser la facture d'énergie ?",
+    "context": "Les prix de l'énergie ont augmenté de 18,6 % sur un an en novembre 2026. En 2021, 4,8 millions de ménages (17,4 %) étaient en situation de vulnérabilité énergétique.",
+    "contextSources": [
+      "SRC-0050",
+      "SRC-0057"
+    ],
+    "indicators": [
+      "inflation"
+    ],
+    "positions": [
+      {
+        "candidate": "attal",
+        "summary": "Un mégawattheure à 75 € pour les ménages, soit environ 200 € d'économies par an pour une famille de quatre selon le candidat.",
+        "measures": [],
+        "sources": [
+          "SRC-0028"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "le-pen",
+        "summary": "TVA à 5,5 % sur l'énergie et prix de l'électricité fixé au niveau national.",
+        "measures": [
+          "Renégociation des règles européennes de formation des prix"
+        ],
+        "sources": [
+          "SRC-0038",
+          "SRC-0021"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "lisnard",
+        "summary": "Sortir le nucléaire des règles européennes pour stabiliser les prix.",
+        "measures": [],
+        "sources": [
+          "SRC-0022"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "melenchon",
+        "summary": "« Sortie coordonnée » du marché européen de l'électricité.",
+        "measures": [],
+        "sources": [
+          "SRC-0016"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "philippe",
+        "summary": "Baisse du prix de l'électricité pour l'industrie ; soutien aux véhicules électriques d'occasion.",
+        "measures": [],
+        "sources": [
+          "SRC-0025"
+        ],
+        "verified": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "q-patrimoine",
+    "theme": "fiscalite",
+    "text": "Faut-il taxer davantage les hauts patrimoines et les successions ?",
+    "context": "L'indice de Gini des niveaux de vie après redistribution est passé de 0,274 en 1996 à 0,302 en 2024. Début 2024, la moitié la mieux dotée des ménages détenait 93 % du patrimoine brut.",
+    "contextSources": [
+      "SRC-0053"
+    ],
+    "indicators": [
+      "gini"
+    ],
+    "positions": [
+      {
+        "candidate": "attal",
+        "summary": "Non : aucune hausse d'impôt sur l'héritage ; donations facilitées.",
+        "measures": [
+          "Jusqu'à 100 000 € de donation par grand-parent sans impôt",
+          "Fiscalité des petits-enfants alignée sur celle des enfants"
+        ],
+        "sources": [
+          "SRC-0028"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "glucksmann",
+        "summary": "Oui : contribution exceptionnelle d'un an sur les plus hauts patrimoines.",
+        "measures": [
+          "Recette attendue par le candidat : 50 Md€",
+          "Seuil et taux non précisés"
+        ],
+        "sources": [
+          "SRC-0037"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "melenchon",
+        "summary": "Oui : ISF avec volet climatique, héritage plafonné à 12 M€, taxe Zucman.",
+        "measures": [
+          "Impôt sur le revenu à 14 tranches",
+          "Fin de la flat tax"
+        ],
+        "sources": [
+          "SRC-0024"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "philippe",
+        "summary": "« Ne créer aucun nouvel impôt pendant cinq ans. »",
+        "measures": [],
+        "sources": [
+          "SRC-0027"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "villepin",
+        "summary": "Oui : rétablir l'impôt sur la fortune « suivant un barème proche de celui de 2016 ».",
+        "measures": [
+          "Prop. 010"
+        ],
+        "sources": [
+          "SRC-0040"
+        ],
+        "verified": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "q-impots-entreprises",
+    "theme": "fiscalite",
+    "text": "Quelle fiscalité pour les entreprises ?",
+    "context": "Les recettes publiques représentaient 52,2 % du PIB en France en 2025, contre 46,3 % dans l'Union européenne.",
+    "contextSources": [
+      "SRC-0062"
+    ],
+    "indicators": [
+      "recettes"
+    ],
+    "positions": [
+      {
+        "candidate": "attal",
+        "summary": "Une « loi de paix fiscale et normative » sur cinq ans.",
+        "measures": [],
+        "sources": [
+          "SRC-0028"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "le-pen",
+        "summary": "Au niveau européen : taux unique d'impôt sur les sociétés de 20 à 25 % pour les grandes entreprises.",
+        "measures": [],
+        "sources": [
+          "SRC-0038"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "lisnard",
+        "summary": "Suppression de la C3S et, le cas échéant, de la CVAE (11,5 Md€).",
+        "measures": [
+          "Impôts de production ramenés de 2 % à 1 % du PIB"
+        ],
+        "sources": [
+          "SRC-0035"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "melenchon",
+        "summary": "Une « cotisation sociale » élargie aux revenus du capital.",
+        "measures": [],
+        "sources": [
+          "SRC-0024"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "philippe",
+        "summary": "50 Md€ d'impôts de production en moins.",
+        "measures": [],
+        "sources": [
+          "SRC-0025"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "villepin",
+        "summary": "Passer de « plus de 400 taxes à seulement neuf impôts ».",
+        "measures": [
+          "Prop. 048"
+        ],
+        "sources": [
+          "SRC-0040"
+        ],
+        "verified": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "q-deficit",
+    "theme": "finances-publiques",
+    "text": "Quelle trajectoire pour le déficit et la dette ?",
+    "context": "Le déficit public a atteint 5,1 % du PIB en 2025 (152,5 Md€) et la dette 119,0 % du PIB fin juin 2026. La charge d'intérêts passe de 65,7 Md€ en 2025 à 77,4 Md€ en 2026. Selon la Cour des comptes, il manquait 89,6 Md€ en 2025 pour simplement stabiliser la dette.",
+    "contextSources": [
+      "SRC-0074",
+      "SRC-0045"
+    ],
+    "indicators": [
+      "deficit",
+      "dette",
+      "interets"
+    ],
+    "positions": [
+      {
+        "candidate": "attal",
+        "summary": "Sous 3 % avant 2032, équilibre en 2037 ; 150 Md€ d'économies sur le quinquennat.",
+        "measures": [
+          "Deux tiers de l'effort sur les dépenses sociales",
+          "Règle d'or par référendum, effective en 2037",
+          "100 000 postes de fonctionnaires en moins"
+        ],
+        "sources": [
+          "SRC-0028",
+          "SRC-0018"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "glucksmann",
+        "summary": "Stabiliser la dette en 2032, tout en investissant 200 Md€ sur cinq ans.",
+        "measures": [],
+        "sources": [
+          "SRC-0037"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "le-pen",
+        "summary": "Le contre-budget du RN met en avant plus de 11 Md€ d'économies sur la contribution européenne ; pas de trajectoire complète dans les sources consultées.",
+        "measures": [],
+        "sources": [
+          "SRC-0021"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "lisnard",
+        "summary": "« Réduction drastique des dépenses publiques », sans montant sur les pages consultées.",
+        "measures": [],
+        "sources": [
+          "SRC-0034"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "melenchon",
+        "summary": "Geler la part de la dette publique française détenue par la BCE ; suspendre la règle des 3 %.",
+        "measures": [
+          "Financement direct par la BCE : interdit par l'article 123 du TFUE, selon Toute l'Europe"
+        ],
+        "sources": [
+          "SRC-0024",
+          "SRC-0016"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "philippe",
+        "summary": "Sous 2,5 % du PIB en fin de quinquennat, « près de 150 milliards d'économies ».",
+        "measures": [
+          "Règle d'or par référendum",
+          "250 000 postes en moins",
+          "Moitié de l'effort sur la dépense sociale"
+        ],
+        "sources": [
+          "SRC-0027"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "retailleau",
+        "summary": "Trajectoire de 197 Md€, dont 146 Md€ pour réduire le déficit ; règle d'or.",
+        "measures": [
+          "Les sous-totaux affichés ne se recoupent pas"
+        ],
+        "sources": [
+          "SRC-0032"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "villepin",
+        "summary": "« Une trajectoire réaliste pour passer sous les 3 % de déficits ».",
+        "measures": [
+          "Prop. 001 et 002"
+        ],
+        "sources": [
+          "SRC-0040"
+        ],
+        "verified": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "q-chomage",
+    "theme": "travail",
+    "text": "Que deviennent l'assurance chômage et les aides sociales ?",
+    "context": "Le taux de chômage est de 8,2 % au troisième trimestre 2026 (+0,4 point sur un an). Le taux d'emploi des 15-64 ans a atteint 69 % en 2025, un niveau inédit depuis 1975.",
+    "contextSources": [
+      "SRC-0049",
+      "SRC-0054"
+    ],
+    "indicators": [
+      "chomage"
+    ],
+    "positions": [
+      {
+        "candidate": "attal",
+        "summary": "Indemnisation limitée à 15 mois ; 8 mois de cotisation pour ouvrir des droits.",
+        "measures": [
+          "Travail le dimanche et le 1er mai sur la base du volontariat"
+        ],
+        "sources": [
+          "SRC-0028"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "lisnard",
+        "summary": "Contrat de travail unique fusionnant CDI et CDD ; charges négatives pour l'embauche d'allocataires du RSA de longue durée.",
+        "measures": [],
+        "sources": [
+          "SRC-0035"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "melenchon",
+        "summary": "« Garantie d'autonomie » au niveau du seuil de pauvreté (1 337 €).",
+        "measures": [],
+        "sources": [
+          "SRC-0024"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "philippe",
+        "summary": "Chômage plafonné à 12 mois pour les moins de 50 ans ; trois jours de carence pour tous ; 30 % d'allocataires du RSA en moins.",
+        "measures": [],
+        "sources": [
+          "SRC-0027"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "retailleau",
+        "summary": "« Plafonner les aides sociales à 70 % du SMIC » ; réduire les durées et plafonner les allocations chômage.",
+        "measures": [
+          "03.05 et 03.06"
+        ],
+        "sources": [
+          "SRC-0033"
+        ],
+        "verified": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "q-normes",
+    "theme": "entrepreneuriat",
+    "text": "Comment alléger les normes et les charges des entreprises ?",
+    "context": "Le coût horaire du travail était de 44,7 € en France en 2025, contre 45,7 € en Allemagne et 34,7 € en moyenne dans l'Union.",
+    "contextSources": [
+      "SRC-0058"
+    ],
+    "indicators": [],
+    "positions": [
+      {
+        "candidate": "attal",
+        "summary": "Statut « Auto-TPE » pour la première embauche ; réponse de l'administration en deux mois au plus.",
+        "measures": [],
+        "sources": [
+          "SRC-0029",
+          "SRC-0028"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "le-pen",
+        "summary": "Supprimer « des milliers de sur-normes ».",
+        "measures": [],
+        "sources": [
+          "SRC-0021"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "lisnard",
+        "summary": "« Choc massif de dérégulation » ; fin des surtranspositions.",
+        "measures": [],
+        "sources": [
+          "SRC-0034",
+          "SRC-0022"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "philippe",
+        "summary": "Zéro nouvelle norme et zéro surtransposition ; suppression du code de la commande publique.",
+        "measures": [],
+        "sources": [
+          "SRC-0025",
+          "SRC-0017"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "retailleau",
+        "summary": "Autorité indépendante d'évaluation des normes dotée d'un droit de veto ; loi organique contre la surtransposition.",
+        "measures": [],
+        "sources": [
+          "SRC-0019"
+        ],
+        "verified": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "q-industrie",
+    "theme": "industrie",
+    "text": "Comment protéger et relancer l'industrie ?",
+    "context": "Le déficit commercial s'établit à 65,2 Md€ en 2025. La part de la France dans les exportations mondiales de biens est passée de 5,1 % en 2000 à 2,6 % en 2025.",
+    "contextSources": [
+      "SRC-0058"
+    ],
+    "indicators": [
+      "commerce"
+    ],
+    "positions": [
+      {
+        "candidate": "attal",
+        "summary": "Droits de douane européens sur les produits chinois vendus à perte ; opposition à l'accord UE-Mercosur.",
+        "measures": [],
+        "sources": [
+          "SRC-0018"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "glucksmann",
+        "summary": "« Buy European Act » pour la défense, le vert et le numérique.",
+        "measures": [],
+        "sources": [
+          "SRC-0020"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "le-pen",
+        "summary": "« Préférence territoriale » dans la commande publique.",
+        "measures": [
+          "Contraire au principe européen de non-discrimination, selon Toute l'Europe"
+        ],
+        "sources": [
+          "SRC-0021"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "lisnard",
+        "summary": "Loi européenne inspirée du « Buy American » ; clauses miroirs obligatoires.",
+        "measures": [],
+        "sources": [
+          "SRC-0022"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "melenchon",
+        "summary": "Moratoire sur la libre circulation illimitée des marchandises et des capitaux ; taxe kilométrique aux frontières.",
+        "measures": [],
+        "sources": [
+          "SRC-0024",
+          "SRC-0016"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "philippe",
+        "summary": "Protéger le marché européen de la concurrence chinoise ; « Buy European Tech Act ».",
+        "measures": [],
+        "sources": [
+          "SRC-0017"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "villepin",
+        "summary": "« Buy European Act ».",
+        "measures": [
+          "Prop. 091"
+        ],
+        "sources": [
+          "SRC-0040"
+        ],
+        "verified": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "q-immigration",
+    "theme": "immigration",
+    "text": "Quel niveau d'immigration légale et quelles règles ?",
+    "context": "La France compte 8,0 millions d'immigrés en 2025, soit 11,6 % de la population. 377 000 premiers titres de séjour ont été délivrés en 2025 (études : 117 000 ; famille : 91 000 ; humanitaire : 88 000 ; économique : 51 000) et 152 904 demandes d'asile déposées. Rapportée à sa population, la France est au 22e rang de l'Union pour les premiers titres.",
+    "contextSources": [
+      "SRC-0055"
+    ],
+    "indicators": [
+      "immigres",
+      "titres"
+    ],
+    "positions": [
+      {
+        "candidate": "attal",
+        "summary": "Quotas votés par le Parlement et système à points.",
+        "measures": [
+          "Regroupement familial après 24 mois de présence au lieu de 18",
+          "3 000 places de rétention en plus d'ici 2030",
+          "Opposé aux centres de retour dans des pays tiers"
+        ],
+        "sources": [
+          "SRC-0028",
+          "SRC-0018"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "glucksmann",
+        "summary": "Force européenne de sauvetage en mer, fin de l'externalisation de l'asile ; volet national non dévoilé.",
+        "measures": [],
+        "sources": [
+          "SRC-0020"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "le-pen",
+        "summary": "Frontières extérieures de l'Union renforcées ; volet national non documenté dans les sources consultées.",
+        "measures": [],
+        "sources": [
+          "SRC-0021",
+          "SRC-0038"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "lisnard",
+        "summary": "Primauté du droit national en matière migratoire dans la Constitution ; rétention portée à 24 mois.",
+        "measures": [
+          "Asile traité dans les consulats",
+          "Dérogation européenne de type danois"
+        ],
+        "sources": [
+          "SRC-0022"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "melenchon",
+        "summary": "Refus du Pacte européen sur la migration et l'asile et du règlement retour.",
+        "measures": [],
+        "sources": [
+          "SRC-0016"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "philippe",
+        "summary": "Diviser par deux l'immigration légale ; moratoire sur le regroupement familial.",
+        "measures": [
+          "Dénonciation de l'accord de 1968 avec l'Algérie",
+          "« Verrou Schengen »"
+        ],
+        "sources": [
+          "SRC-0025",
+          "SRC-0017"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "retailleau",
+        "summary": "Quotas fixés par la loi ; suppression du droit du sol ; prestations sociales après cinq ans de séjour et de travail.",
+        "measures": [
+          "Entrées d'étudiants divisées par deux",
+          "Dépenses de contrôle portées de 1,6 à environ 4 Md€ par an"
+        ],
+        "sources": [
+          "SRC-0030",
+          "SRC-0019"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "villepin",
+        "summary": "Spécialiser la moitié des centres de rétention ; autorité indépendante d'information sur les migrations.",
+        "measures": [
+          "Prop. 054 et 057"
+        ],
+        "sources": [
+          "SRC-0040"
+        ],
+        "verified": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "q-justice",
+    "theme": "securite",
+    "text": "Quelles réponses pénales et quels moyens pour la sécurité ?",
+    "context": "En 2025, les services ont enregistré 975 victimes d'homicide (stable), 472 400 victimes de violences physiques (+5 %) et 211 600 cambriolages de logement (-3 %). Ces chiffres mesurent la délinquance enregistrée, pas l'ensemble des faits subis.",
+    "contextSources": [
+      "SRC-0072"
+    ],
+    "indicators": [
+      "homicides"
+    ],
+    "positions": [
+      {
+        "candidate": "attal",
+        "summary": "Travaux d'intérêt général exécutés en trois mois ; 3 000 magistrats et greffiers recrutés ; suppression du juge d'application des peines.",
+        "measures": [
+          "47 000 réservistes sur la voie publique"
+        ],
+        "sources": [
+          "SRC-0028"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "lisnard",
+        "summary": "« Plan massif » pour la police sur dix ans, sans montant.",
+        "measures": [],
+        "sources": [
+          "SRC-0035"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "philippe",
+        "summary": "Peines planchers rétablies ; courtes peines dès la première infraction ; 30 000 places de prison.",
+        "measures": [
+          "État d'urgence contre le narcotrafic",
+          "Amendes prélevées sur les prestations sociales"
+        ],
+        "sources": [
+          "SRC-0025"
+        ],
+        "verified": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "q-soins",
+    "theme": "sante",
+    "text": "Comment améliorer l'accès aux soins ?",
+    "context": "La France compte 242 200 médecins en activité au 1er janvier 2026. L'accessibilité aux généralistes varie de 1 à 4,3 entre les territoires les moins et les mieux dotés. La dépense courante de santé atteint 353 Md€ en 2025 (11,8 % du PIB).",
+    "contextSources": [
+      "SRC-0056"
+    ],
+    "indicators": [
+      "medecins"
+    ],
+    "positions": [
+      {
+        "candidate": "attal",
+        "summary": "20 000 assistants médicaux de plus et 3 000 docteurs juniors dans les territoires sous-dotés.",
+        "measures": [
+          "Vaccination contre les papillomavirus obligatoire de 11 à 14 ans"
+        ],
+        "sources": [
+          "SRC-0028"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "philippe",
+        "summary": "Chaque médecin exerce une semaine par an dans une zone sous-dotée ; pas de baisse des dépenses de santé.",
+        "measures": [],
+        "sources": [
+          "SRC-0025",
+          "SRC-0027"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "villepin",
+        "summary": "Plafonner le reste à charge annuel selon le revenu.",
+        "measures": [
+          "Prop. 126"
+        ],
+        "sources": [
+          "SRC-0040"
+        ],
+        "verified": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "q-ecole",
+    "theme": "education",
+    "text": "Que proposent-ils pour l'école et les enseignants ?",
+    "context": "Aucune statistique officielle sur l'éducation n'a encore été relevée dans cette version (voir le rapport de couverture).",
+    "contextSources": [],
+    "indicators": [],
+    "positions": [
+      {
+        "candidate": "attal",
+        "summary": "Moins de 20 élèves par classe en primaire ; +200 € nets par mois pour tous les professeurs.",
+        "measures": [
+          "Coût annoncé : 2,5 Md€ par an"
+        ],
+        "sources": [
+          "SRC-0028"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "lisnard",
+        "summary": "Suppression de la carte scolaire.",
+        "measures": [],
+        "sources": [
+          "SRC-0034"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "philippe",
+        "summary": "+20 % sur les salaires des enseignants ; statut d'école publique autonome.",
+        "measures": [],
+        "sources": [
+          "SRC-0025"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "villepin",
+        "summary": "« Revaloriser les métiers pédagogiques d'au moins 10 % ».",
+        "measures": [
+          "Prop. 189"
+        ],
+        "sources": [
+          "SRC-0040"
+        ],
+        "verified": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "q-logement",
+    "theme": "logement",
+    "text": "Comment faciliter l'accès au logement ?",
+    "context": "57,3 % des ménages sont propriétaires de leur résidence principale en 2026. La France compte 38,6 millions de logements, dont 7,6 % vacants ; 3,9 millions de résidences principales sont classées F ou G.",
+    "contextSources": [
+      "SRC-0057"
+    ],
+    "indicators": [
+      "proprietaires"
+    ],
+    "positions": [
+      {
+        "candidate": "attal",
+        "summary": "Banque nationale pour le logement (l'État achète une partie du bien avec l'acquéreur) ; État caution de tous les locataires.",
+        "measures": [
+          "Deux ans sans impôt sur la plus-value pour les vendeurs"
+        ],
+        "sources": [
+          "SRC-0028"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "lisnard",
+        "summary": "Abroger l'article 55 de la loi SRU sur les quotas de logements sociaux.",
+        "measures": [],
+        "sources": [
+          "SRC-0035"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "philippe",
+        "summary": "Zéro frais de notaire pour les primo-accédants de moins de 35 ans ; moratoire de cinq ans sur les normes.",
+        "measures": [],
+        "sources": [
+          "SRC-0025"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "retailleau",
+        "summary": "Gel des nouvelles normes de logement pendant dix ans ; abandon des renforcements de la RE2020.",
+        "measures": [],
+        "sources": [
+          "SRC-0019"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "villepin",
+        "summary": "« Banque publique du logement » et « Garantie Locative Universelle ».",
+        "measures": [
+          "Prop. 110, 111, 133"
+        ],
+        "sources": [
+          "SRC-0040"
+        ],
+        "verified": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "q-famille",
+    "theme": "famille",
+    "text": "Quelle politique familiale face à la baisse des naissances ?",
+    "context": "645 000 bébés sont nés en 2025 (-2,1 %). Le solde naturel est devenu négatif (-6 000) pour la première fois depuis la fin de la Seconde Guerre mondiale ; la fécondité est de 1,56 enfant par femme.",
+    "contextSources": [
+      "SRC-0051"
+    ],
+    "indicators": [
+      "fecondite"
+    ],
+    "positions": [
+      {
+        "candidate": "attal",
+        "summary": "90 000 places en crèche en cinq ans ; pension alimentaire défiscalisée et versée automatiquement.",
+        "measures": [],
+        "sources": [
+          "SRC-0028"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "le-pen",
+        "summary": "Majoration de pension portée à 12 % pour les mères de trois enfants ou plus.",
+        "measures": [],
+        "sources": [
+          "SRC-0039"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "philippe",
+        "summary": "Allocation de 350 € dès le premier enfant ; zéro impôt sur le revenu pour les ménages à revenus moyens pendant les trois premières années de l'enfant.",
+        "measures": [
+          "Prêt à taux zéro à chaque naissance"
+        ],
+        "sources": [
+          "SRC-0025"
+        ],
+        "verified": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "q-climat",
+    "theme": "ecologie",
+    "text": "Quels objectifs climatiques et quels moyens ?",
+    "context": "La France a émis 363,7 Mt CO2e en 2025 (-1,5 %), au-dessus du budget carbone de 347 Mt par an prévu pour 2024-2028. Les transports restent le premier poste (123,2 Mt).",
+    "contextSources": [
+      "SRC-0068"
+    ],
+    "indicators": [
+      "ges"
+    ],
+    "positions": [
+      {
+        "candidate": "attal",
+        "summary": "Neutralité carbone en 2050 ; plan eau.",
+        "measures": [],
+        "sources": [
+          "SRC-0028"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "glucksmann",
+        "summary": "200 Md€ d'argent public en cinq ans ; état d'urgence écologique dans la Constitution.",
+        "measures": [
+          "Doublement de la production renouvelable d'ici 2035"
+        ],
+        "sources": [
+          "SRC-0037"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "le-pen",
+        "summary": "Taxe carbone aux frontières visant les importations polluantes ; contribution au budget européen liée à l'intensité carbone.",
+        "measures": [],
+        "sources": [
+          "SRC-0038"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "melenchon",
+        "summary": "-65 % d'émissions d'ici 2033 ; « règle verte ».",
+        "measures": [],
+        "sources": [
+          "SRC-0024"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "philippe",
+        "summary": "Plan de « sécurité climatique » : adaptation, rénovation des bâtiments publics, stockage de l'eau.",
+        "measures": [],
+        "sources": [
+          "SRC-0025"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "retailleau",
+        "summary": "« Supprimer le principe de précaution par référendum » ; volet écologie du projet « à venir ».",
+        "measures": [],
+        "sources": [
+          "SRC-0030"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "villepin",
+        "summary": "Fixer un prix du carbone.",
+        "measures": [
+          "Prop. 004"
+        ],
+        "sources": [
+          "SRC-0040"
+        ],
+        "verified": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "q-nucleaire",
+    "theme": "energie",
+    "text": "Quelle place pour le nucléaire et les renouvelables ?",
+    "context": "En 2025, la France métropolitaine a produit 547,5 TWh d'électricité, dont 68,1 % d'origine nucléaire, 11,4 % hydraulique, 9,1 % éolienne et 6 % solaire ; 95,2 % de cette production est bas carbone.",
+    "contextSources": [
+      "SRC-0071"
+    ],
+    "indicators": [
+      "electricite"
+    ],
+    "positions": [
+      {
+        "candidate": "attal",
+        "summary": "« Plan Messmer II » : confirmation de la commande de 14 EPR 2.",
+        "measures": [
+          "Géothermie multipliée par cinq d'ici 2035"
+        ],
+        "sources": [
+          "SRC-0028"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "glucksmann",
+        "summary": "Doubler la production d'énergies renouvelables d'ici 2035.",
+        "measures": [],
+        "sources": [
+          "SRC-0037"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "le-pen",
+        "summary": "Relancer le traité Euratom pour faire construire des réacteurs français en Europe.",
+        "measures": [],
+        "sources": [
+          "SRC-0038"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "melenchon",
+        "summary": "Sortie progressive du nucléaire ; 100 % renouvelables « au plus tard en 2060 ».",
+        "measures": [],
+        "sources": [
+          "SRC-0024"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "philippe",
+        "summary": "Huit EPR en plus des six déjà prévus.",
+        "measures": [],
+        "sources": [
+          "SRC-0017"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "villepin",
+        "summary": "« Une électricité abondante, bon marché, souveraine et décarbonée ».",
+        "measures": [
+          "Prop. 006"
+        ],
+        "sources": [
+          "SRC-0040"
+        ],
+        "verified": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "q-agriculture",
+    "theme": "agriculture",
+    "text": "Que proposent-ils pour l'agriculture ?",
+    "context": "L'excédent agroalimentaire français est tombé à 0,2 Md€ en 2025, son plus bas niveau depuis au moins 2000.",
+    "contextSources": [
+      "SRC-0058"
+    ],
+    "indicators": [],
+    "positions": [
+      {
+        "candidate": "attal",
+        "summary": "Opposition à l'accord UE-Mercosur ; clauses miroirs.",
+        "measures": [],
+        "sources": [
+          "SRC-0018"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "glucksmann",
+        "summary": "PAC plafonnée par exploitation, en faveur des petites fermes et des jeunes agriculteurs.",
+        "measures": [],
+        "sources": [
+          "SRC-0020"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "le-pen",
+        "summary": "Prix rémunérateurs garantis ; priorité à l'installation des jeunes.",
+        "measures": [],
+        "sources": [
+          "SRC-0038"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "lisnard",
+        "summary": "PAC recentrée sur la souveraineté alimentaire ; fin des surtranspositions.",
+        "measures": [],
+        "sources": [
+          "SRC-0022"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "melenchon",
+        "summary": "Blocage des accords commerciaux (Mercosur, Inde).",
+        "measures": [],
+        "sources": [
+          "SRC-0016"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "philippe",
+        "summary": "« Zéro surtransposition agricole ».",
+        "measures": [],
+        "sources": [
+          "SRC-0017"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "retailleau",
+        "summary": "Autoriser l'acétamipride ; ne pas aller au-delà des exigences des voisins européens.",
+        "measures": [],
+        "sources": [
+          "SRC-0019"
+        ],
+        "verified": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "q-transports",
+    "theme": "transports",
+    "text": "Quelles mesures pour les transports ?",
+    "context": "Les transports ont émis 123,2 Mt CO2e en 2025, pour un budget de 117 Mt par an sur 2024-2028.",
+    "contextSources": [
+      "SRC-0068"
+    ],
+    "indicators": [
+      "ges"
+    ],
+    "positions": [
+      {
+        "candidate": "glucksmann",
+        "summary": "Fin des exonérations de taxe sur le kérosène des vols intérieurs dans les cent jours ; aides à l'achat de véhicules électriques.",
+        "measures": [],
+        "sources": [
+          "SRC-0037"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "melenchon",
+        "summary": "Interdiction des vols de nuit de 23 h à 6 h.",
+        "measures": [],
+        "sources": [
+          "SRC-0024"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "philippe",
+        "summary": "Soutien aux véhicules électriques d'occasion.",
+        "measures": [],
+        "sources": [
+          "SRC-0025"
+        ],
+        "verified": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "q-europe",
+    "theme": "europe",
+    "text": "Quelle relation avec l'Union européenne ?",
+    "context": "Aucun des candidats dont le programme a été analysé ne propose de quitter l'Union européenne ou l'euro. Les désaccords portent sur le degré d'intégration et sur le respect des règles communes.",
+    "contextSources": [
+      "SRC-0016",
+      "SRC-0021",
+      "SRC-0018"
+    ],
+    "indicators": [],
+    "positions": [
+      {
+        "candidate": "attal",
+        "summary": "Fédéralisme assumé : « États-Unis d'Europe » entre pays volontaires.",
+        "measures": [],
+        "sources": [
+          "SRC-0018"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "glucksmann",
+        "summary": "Plus d'intégration : majorité qualifiée étendue, ressources propres, emprunts communs.",
+        "measures": [],
+        "sources": [
+          "SRC-0020"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "le-pen",
+        "summary": "« Europe des nations » : moins de pouvoir à la Commission, contribution française réduite, pas d'élargissement.",
+        "measures": [],
+        "sources": [
+          "SRC-0021",
+          "SRC-0038"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "lisnard",
+        "summary": "Europe intergouvernementale « des projets » ; nouveau traité de « démocratisation ».",
+        "measures": [],
+        "sources": [
+          "SRC-0022"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "melenchon",
+        "summary": "Rester dans l'Union et l'euro, mais appliquer le programme même contre les traités ; nouveaux traités soumis à référendum.",
+        "measures": [
+          "« Avec nous, la France ne sortira ni de l'Union, ni de la zone euro »"
+        ],
+        "sources": [
+          "SRC-0016"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "philippe",
+        "summary": "L'Union comme levier de puissance : marché unique achevé, protection commerciale.",
+        "measures": [],
+        "sources": [
+          "SRC-0017"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "retailleau",
+        "summary": "« Europe des États » : la Constitution prime sur le droit européen ; pas de sortie.",
+        "measures": [],
+        "sources": [
+          "SRC-0019"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "villepin",
+        "summary": "« Pacte de souveraineté européen ».",
+        "measures": [
+          "Prop. 087"
+        ],
+        "sources": [
+          "SRC-0040"
+        ],
+        "verified": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "q-defense",
+    "theme": "defense",
+    "text": "Quel effort de défense et quelle place dans l'OTAN ?",
+    "context": "Aucune statistique officielle sur le budget de la défense n'a encore été relevée dans cette version (voir le rapport de couverture).",
+    "contextSources": [],
+    "indicators": [],
+    "positions": [
+      {
+        "candidate": "attal",
+        "summary": "Budget de la défense à 3 % du PIB en 2032, 3,5 % en 2035 ; « dôme de fer européen ».",
+        "measures": [],
+        "sources": [
+          "SRC-0028"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "glucksmann",
+        "summary": "Emprunt commun européen pour la défense ; extension de la dissuasion française aux partenaires.",
+        "measures": [
+          "Montant de 500 Md€ évoqué en 2025, non confirmé"
+        ],
+        "sources": [
+          "SRC-0020"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "le-pen",
+        "summary": "Coopérations industrielles et de défense « librement consenties ».",
+        "measures": [],
+        "sources": [
+          "SRC-0038"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "lisnard",
+        "summary": "Rester dans l'OTAN en réduisant la dépendance aux États-Unis.",
+        "measures": [],
+        "sources": [
+          "SRC-0022"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "melenchon",
+        "summary": "Sortie immédiate du commandement intégré de l'OTAN, puis progressive de l'alliance.",
+        "measures": [
+          "Refus de l'objectif de 5 % du PIB"
+        ],
+        "sources": [
+          "SRC-0016",
+          "SRC-0024"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "philippe",
+        "summary": "Service national universel obligatoire ; 1 % du PIB en équipements militaires européens.",
+        "measures": [],
+        "sources": [
+          "SRC-0025",
+          "SRC-0017"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "villepin",
+        "summary": "« Pérenniser l'effort de la Loi de Programmation Militaire ».",
+        "measures": [
+          "Prop. 050"
+        ],
+        "sources": [
+          "SRC-0040"
+        ],
+        "verified": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "q-ukraine",
+    "theme": "politique-etrangere",
+    "text": "Quel soutien à l'Ukraine ?",
+    "context": "Selon Toute l'Europe, la France est au 13e rang pour l'aide bilatérale à l'Ukraine rapportée au PIB (0,3 %).",
+    "contextSources": [
+      "SRC-0021"
+    ],
+    "indicators": [],
+    "positions": [
+      {
+        "candidate": "attal",
+        "summary": "Poursuite de l'aide, utilisation des avoirs russes gelés, frappes en profondeur autorisées.",
+        "measures": [],
+        "sources": [
+          "SRC-0018"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "glucksmann",
+        "summary": "Aide militaire et financière accrue ; bouclier antiaérien ; avoirs russes gelés.",
+        "measures": [],
+        "sources": [
+          "SRC-0020"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "le-pen",
+        "summary": "Arrêt de l'aide financière bilatérale dans les six mois ; maintien de l'aide défensive et humanitaire.",
+        "measures": [],
+        "sources": [
+          "SRC-0021"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "lisnard",
+        "summary": "Poursuite du soutien militaire à Kiev.",
+        "measures": [],
+        "sources": [
+          "SRC-0022"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "melenchon",
+        "summary": "Cessez-le-feu et retrait russe ; tout changement de frontière soumis au vote des populations.",
+        "measures": [],
+        "sources": [
+          "SRC-0016"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "philippe",
+        "summary": "Soutien « jusqu'à ce que les conditions de la paix soient réunies » ; adhésion à l'OTAN à terme.",
+        "measures": [],
+        "sources": [
+          "SRC-0017"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "retailleau",
+        "summary": "Maintien de l'aide militaire et financière au niveau actuel.",
+        "measures": [],
+        "sources": [
+          "SRC-0019"
+        ],
+        "verified": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "q-institutions",
+    "theme": "institutions",
+    "text": "Quelles réformes des institutions ?",
+    "context": "La Constitution de 1958 se révise selon son article 89 : vote identique des deux assemblées, puis référendum ou Congrès. L'article 11 permet au président de soumettre certains projets de loi au référendum.",
+    "contextSources": [
+      "SRC-0006"
+    ],
+    "indicators": [],
+    "positions": [
+      {
+        "candidate": "attal",
+        "summary": "Un référendum par an ; 227 députés et 148 sénateurs en moins ; une strate de collectivité supprimée.",
+        "measures": [],
+        "sources": [
+          "SRC-0028"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "le-pen",
+        "summary": "Recours au référendum pour la réforme des retraites faute de majorité absolue ; pas de projet institutionnel documenté.",
+        "measures": [],
+        "sources": [
+          "SRC-0039"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "lisnard",
+        "summary": "Référendum pour trancher face aux juridictions supranationales ; « décentralisation radicale ».",
+        "measures": [],
+        "sources": [
+          "SRC-0034",
+          "SRC-0022"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "melenchon",
+        "summary": "6e République par référendum ; proportionnelle ; abolition du 49.3.",
+        "measures": [],
+        "sources": [
+          "SRC-0024"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "philippe",
+        "summary": "Règle d'or budgétaire par référendum ; pas de thème « institutions » dans le programme.",
+        "measures": [],
+        "sources": [
+          "SRC-0027",
+          "SRC-0025"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "retailleau",
+        "summary": "« Ouvrir le référendum à toute la matière législative. »",
+        "measures": [],
+        "sources": [
+          "SRC-0030"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "villepin",
+        "summary": "Référendums réguliers ; rétablissement de l'ENA.",
+        "measures": [
+          "Prop. 017 et 060"
+        ],
+        "sources": [
+          "SRC-0040"
+        ],
+        "verified": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "q-libertes",
+    "theme": "libertes",
+    "text": "Quelles évolutions pour les droits et libertés ?",
+    "context": "Le Conseil constitutionnel contrôle la conformité des lois aux droits et libertés garantis par la Constitution, avant leur promulgation ou à l'occasion d'un procès.",
+    "contextSources": [
+      "SRC-0006"
+    ],
+    "indicators": [],
+    "positions": [
+      {
+        "candidate": "glucksmann",
+        "summary": "Inscrire le droit à l'avortement et à la contraception dans la Charte des droits fondamentaux de l'Union.",
+        "measures": [],
+        "sources": [
+          "SRC-0020"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "lisnard",
+        "summary": "Retrait partiel de la Convention européenne des droits de l'homme « en dernier recours ».",
+        "measures": [],
+        "sources": [
+          "SRC-0022"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "melenchon",
+        "summary": "Garantie du droit à l'avortement dans toute l'Union.",
+        "measures": [],
+        "sources": [
+          "SRC-0016"
+        ],
+        "verified": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "q-ia",
+    "theme": "numerique",
+    "text": "Quelle stratégie pour le numérique et l'intelligence artificielle ?",
+    "context": "Aucune statistique officielle sur le numérique n'a encore été relevée dans cette version.",
+    "contextSources": [],
+    "indicators": [],
+    "positions": [
+      {
+        "candidate": "attal",
+        "summary": "Former 20 millions de salariés à l'IA ; réseaux sociaux interdits aux moins de 15 ans, par référendum.",
+        "measures": [],
+        "sources": [
+          "SRC-0028"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "glucksmann",
+        "summary": "Plan européen pour l'IA ; réseau social européen ; interdiction de la marchandisation des données personnelles.",
+        "measures": [],
+        "sources": [
+          "SRC-0020"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "lisnard",
+        "summary": "Capacités européennes en IA, quantique et semi-conducteurs ; critique du règlement européen sur l'IA.",
+        "measures": [],
+        "sources": [
+          "SRC-0022"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "melenchon",
+        "summary": "Interdire les systèmes d'IA simulant une relation affective avec l'utilisateur.",
+        "measures": [],
+        "sources": [
+          "SRC-0024"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "philippe",
+        "summary": "100 000 ingénieurs formés par an ; pacte européen de puissance numérique.",
+        "measures": [],
+        "sources": [
+          "SRC-0025"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "retailleau",
+        "summary": "Dérogation expérimentale de trois ans au RGPD et au règlement sur l'IA pour les projets stratégiques.",
+        "measures": [
+          "Suppose de modifier le droit de l'Union, selon Toute l'Europe"
+        ],
+        "sources": [
+          "SRC-0019"
+        ],
+        "verified": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "q-prestations",
+    "theme": "protection-sociale",
+    "text": "Qui aurait droit à quelles prestations ?",
+    "context": "Le taux de pauvreté atteint 15,4 % en 2024, au plus haut depuis 1996, soit 9,8 millions de personnes sous le seuil de 1 337 € par mois.",
+    "contextSources": [
+      "SRC-0053"
+    ],
+    "indicators": [
+      "pauvrete"
+    ],
+    "positions": [
+      {
+        "candidate": "le-pen",
+        "summary": "Suspension de l'APA et de l'Aspa pour les pensions supérieures à 3 000 €.",
+        "measures": [],
+        "sources": [
+          "SRC-0039"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "lisnard",
+        "summary": "Minimum vieillesse de 1 000 € par mois.",
+        "measures": [],
+        "sources": [
+          "SRC-0035"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "melenchon",
+        "summary": "« Garantie d'autonomie » de 1 337 € ; APL revalorisées de 10 %.",
+        "measures": [],
+        "sources": [
+          "SRC-0024"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "philippe",
+        "summary": "Amendes prélevées directement sur les prestations ; 30 % d'allocataires du RSA en moins.",
+        "measures": [],
+        "sources": [
+          "SRC-0025",
+          "SRC-0027"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "retailleau",
+        "summary": "Prestations conditionnées à cinq ans de séjour et de travail ; aides plafonnées à 70 % du Smic.",
+        "measures": [],
+        "sources": [
+          "SRC-0030",
+          "SRC-0033"
+        ],
+        "verified": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "q-territoires",
+    "theme": "territoires",
+    "text": "Quelle organisation des territoires et quel avenir pour l'outre-mer ?",
+    "context": "Les communes rurales représentent 88 % des communes et environ un tiers de la population.",
+    "contextSources": [
+      "SRC-0057"
+    ],
+    "indicators": [],
+    "positions": [
+      {
+        "candidate": "attal",
+        "summary": "Supprimer une strate de collectivité.",
+        "measures": [],
+        "sources": [
+          "SRC-0028"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "lisnard",
+        "summary": "« Décentralisation radicale ».",
+        "measures": [],
+        "sources": [
+          "SRC-0034"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "melenchon",
+        "summary": "Indépendance de la Kanaky-Nouvelle-Calédonie au 1er janvier 2028, par référendum national.",
+        "measures": [],
+        "sources": [
+          "SRC-0024"
+        ],
+        "verified": "2026-12-14"
+      },
+      {
+        "candidate": "philippe",
+        "summary": "Moratoire total sur l'immigration à Mayotte ; lutte contre le narcotrafic outre-mer.",
+        "measures": [],
+        "sources": [
+          "SRC-0025"
+        ],
+        "verified": "2026-12-14"
+      }
+    ]
+  }
+]

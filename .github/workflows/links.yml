@@ -1,0 +1,55 @@
+name: Liens des sources
+
+# Chaque lundi à 05:00 UTC, avant la mise à jour hebdomadaire. Ouvre (ou met à jour) un ticket si des liens sont à revoir.
+on:
+  schedule:
+    - cron: "0 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Contrôle des liens
+        id: check
+        continue-on-error: true
+        run: npm run check-sources
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: link-report
+          path: research/link-report.json
+      - name: Ticket
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          node -e '
+            const r = require("./research/link-report.json");
+            const bad = r.results.filter((x) => x.state !== "ok");
+            const lines = bad.map((x) => `- [ ] ${x.state === "introuvable" ? "**introuvable**" : "à vérifier"} · ${x.id} · ${x.status ?? "réseau"} · ${x.url}`);
+            const body = [`Contrôle du ${r.checkedAt.slice(0, 10)} : ${r.total} liens, ${r.ok} ok, ${r.aVerifier} à vérifier à la main, ${r.introuvable} introuvables.`, "", "Un refus (403) ou un délai dépassé ne prouve pas que la page a disparu : ouvrir le lien avant de corriger. Pour une page disparue, chercher une version archivée et noter la correction (npm run refresh -- --correct).", "", ...lines].join("\n");
+            require("fs").writeFileSync("issue.md", body);
+            require("fs").writeFileSync("count.txt", String(bad.length));
+          '
+          existing=$(gh issue list --repo "$GITHUB_REPOSITORY" --label liens --state open --json number --jq '.[0].number')
+          if [ "$(cat count.txt)" = "0" ]; then
+            [ -n "$existing" ] && gh issue close "$existing" --repo "$GITHUB_REPOSITORY" --comment "Tous les liens répondent."
+            exit 0
+          fi
+          gh label create liens --repo "$GITHUB_REPOSITORY" --color C2B280 --description "Liens des sources à revoir" 2>/dev/null || true
+          if [ -n "$existing" ]; then
+            gh issue edit "$existing" --repo "$GITHUB_REPOSITORY" --body-file issue.md
+          else
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "Liens des sources à revoir" --label liens --body-file issue.md
+          fi

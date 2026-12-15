@@ -1,0 +1,277 @@
+{
+  "intro": "Un président ne décide pas seul. La plupart des promesses de campagne passent par le Parlement, certaines exigent de réviser la Constitution, d'autres dépendent de l'Union européenne.",
+  "verified": "2026-12-14",
+  "actors": [
+    {
+      "id": "president",
+      "label": "Président de la République",
+      "role": "Il nomme le Premier ministre, préside le Conseil des ministres, promulgue les lois, peut dissoudre l'Assemblée nationale, négocie et ratifie les traités. Il est le chef des armées.",
+      "quotes": [
+        "Art. 5 : « Le Président de la République veille au respect de la Constitution. »",
+        "Art. 8 : « Le Président de la République nomme le Premier ministre. »",
+        "Art. 15 : « Le Président de la République est le chef des armées. »",
+        "Art. 52 : « Le Président de la République négocie et ratifie les traités. »"
+      ],
+      "limits": "Il ne vote pas la loi et ne conduit pas seul la politique du pays : sans majorité à l'Assemblée nationale, sa marge d'action intérieure se réduit fortement.",
+      "sources": [
+        "SRC-0006"
+      ]
+    },
+    {
+      "id": "gouvernement",
+      "label": "Premier ministre et Gouvernement",
+      "role": "Le Gouvernement détermine et conduit la politique de la Nation. Le Premier ministre partage l'initiative des lois avec les parlementaires et peut engager la responsabilité du Gouvernement sur un texte.",
+      "quotes": [
+        "Art. 20 : « Le Gouvernement détermine et conduit la politique de la Nation. »",
+        "Art. 39 : « L'initiative des lois appartient concurremment au Premier ministre et aux membres du Parlement. »"
+      ],
+      "limits": "Il doit conserver la confiance de l'Assemblée nationale.",
+      "sources": [
+        "SRC-0006"
+      ]
+    },
+    {
+      "id": "parlement",
+      "label": "Parlement",
+      "role": "L'Assemblée nationale et le Sénat votent la loi, dont le budget, contrôlent le Gouvernement et évaluent les politiques publiques. L'impôt relève de la loi.",
+      "quotes": [
+        "Art. 24 : « Le Parlement vote la loi. Il contrôle l'action du Gouvernement. Il évalue les politiques publiques. »",
+        "Art. 34 : la loi fixe « l'assiette, le taux et les modalités de recouvrement des impositions de toutes natures »."
+      ],
+      "limits": "Les élections législatives ne sont pas liées à la présidentielle : la composition de l'Assemblée après mai 2027 n'est pas connue.",
+      "sources": [
+        "SRC-0006"
+      ]
+    },
+    {
+      "id": "conseil-constitutionnel",
+      "label": "Conseil constitutionnel",
+      "role": "Il peut être saisi d'une loi avant sa promulgation et la censurer si elle est contraire à la Constitution. Il arrête la liste des candidats et proclame les résultats de l'élection.",
+      "quotes": [
+        "Art. 61 : « les lois peuvent être déférées au Conseil constitutionnel, avant leur promulgation »."
+      ],
+      "limits": "Il ne juge pas de l'opportunité politique d'une mesure.",
+      "sources": [
+        "SRC-0006",
+        "SRC-0003"
+      ]
+    },
+    {
+      "id": "union-europeenne",
+      "label": "Union européenne et traités",
+      "role": "Les traités ratifiés ont une autorité supérieure à celle des lois. Plusieurs promesses (commerce, règles budgétaires, marché de l'électricité, asile) relèvent en tout ou partie du droit européen.",
+      "quotes": [
+        "Art. 55 : les traités ratifiés « ont, dès leur publication, une autorité supérieure à celle des lois »."
+      ],
+      "limits": "Modifier un traité européen exige l'accord unanime des États membres, rappelle Toute l'Europe dans ses analyses des programmes.",
+      "sources": [
+        "SRC-0006",
+        "SRC-0018",
+        "SRC-0022"
+      ]
+    },
+    {
+      "id": "collectivites",
+      "label": "Collectivités territoriales",
+      "role": "Communes, départements et régions s'administrent librement par des conseils élus, dans le cadre fixé par la loi.",
+      "quotes": [
+        "Art. 72 : « Aucune collectivité territoriale ne peut exercer une tutelle sur une autre. »"
+      ],
+      "limits": "Leurs compétences et leurs ressources sont définies par la loi.",
+      "sources": [
+        "SRC-0006"
+      ]
+    }
+  ],
+  "pathways": [
+    {
+      "id": "loi_ordinaire",
+      "label": "Loi ordinaire",
+      "summary": "La voie de la plupart des réformes : retraites, immigration, justice, logement.",
+      "steps": [
+        {
+          "title": "Projet ou proposition de loi",
+          "text": "Le texte est déposé par le Gouvernement ou par des parlementaires (art. 39)."
+        },
+        {
+          "title": "Examen par les deux chambres",
+          "text": "Assemblée nationale et Sénat l'examinent successivement en vue d'un texte identique (art. 45)."
+        },
+        {
+          "title": "Contrôle éventuel",
+          "text": "Le Conseil constitutionnel peut être saisi avant la promulgation (art. 61)."
+        },
+        {
+          "title": "Promulgation",
+          "text": "Le président promulgue la loi dans les quinze jours (art. 10)."
+        },
+        {
+          "title": "Textes d'application",
+          "text": "Des décrets précisent la mise en œuvre ; leur délai varie."
+        }
+      ],
+      "depends": "Une majorité à l'Assemblée nationale.",
+      "verified": "complet",
+      "sources": [
+        "SRC-0006"
+      ],
+      "verifiedNote": null
+    },
+    {
+      "id": "loi_finances",
+      "label": "Loi de finances ou de financement de la sécurité sociale",
+      "summary": "La voie des impôts, des cotisations et des dépenses de l'État.",
+      "steps": [
+        {
+          "title": "Projet de loi de finances",
+          "text": "Préparé par le Gouvernement, présenté à l'automne pour l'année suivante. Une loi rectificative peut intervenir en cours d'année."
+        },
+        {
+          "title": "Vote du Parlement",
+          "text": "Le Parlement vote les lois de finances dans les conditions prévues par une loi organique (art. 47)."
+        },
+        {
+          "title": "Responsabilité du Gouvernement",
+          "text": "Le Premier ministre peut engager la responsabilité du Gouvernement sur ces textes (art. 49, al. 3)."
+        },
+        {
+          "title": "Contrôle et promulgation",
+          "text": "Saisine possible du Conseil constitutionnel, puis promulgation."
+        }
+      ],
+      "depends": "Une majorité, ou l'absence de majorité pour censurer le Gouvernement.",
+      "verified": "complet",
+      "sources": [
+        "SRC-0006"
+      ],
+      "verifiedNote": null
+    },
+    {
+      "id": "revision_constitutionnelle",
+      "label": "Révision de la Constitution",
+      "summary": "Nécessaire pour une « règle d'or » budgétaire, la primauté du droit national ou la réduction du nombre de parlementaires si elle touche au texte constitutionnel.",
+      "steps": [
+        {
+          "title": "Initiative",
+          "text": "Elle appartient au président, sur proposition du Premier ministre, et aux parlementaires."
+        },
+        {
+          "title": "Vote dans les mêmes termes",
+          "text": "L'Assemblée nationale et le Sénat doivent adopter le même texte."
+        },
+        {
+          "title": "Approbation",
+          "text": "Par référendum, ou par le Parlement réuni en Congrès à la majorité des trois cinquièmes pour un projet de révision."
+        }
+      ],
+      "depends": "L'accord du Sénat, puis un référendum ou trois cinquièmes du Congrès.",
+      "verified": "partiel",
+      "verifiedNote": "Procédure de l'article 89, décrite ici de mémoire de l'état du droit : le texte de l'article n'a pas pu être relu sur Légifrance pendant cette session.",
+      "sources": [
+        "SRC-0006"
+      ]
+    },
+    {
+      "id": "referendum_art11",
+      "label": "Référendum (article 11)",
+      "summary": "Le président peut soumettre certains projets de loi directement au vote des électeurs.",
+      "steps": [
+        {
+          "title": "Proposition",
+          "text": "Sur proposition du Gouvernement ou des deux assemblées."
+        },
+        {
+          "title": "Champ limité",
+          "text": "Organisation des pouvoirs publics, réformes économiques, sociales ou environnementales, ratification de certains traités."
+        },
+        {
+          "title": "Vote des électeurs",
+          "text": "Le texte est adopté s'il recueille la majorité des suffrages exprimés."
+        }
+      ],
+      "depends": "Le champ de l'article 11. Son usage pour réviser la Constitution est contesté par une partie des juristes.",
+      "verified": "partiel",
+      "verifiedNote": "Seul l'alinéa sur le référendum d'initiative partagée (« un cinquième des membres du Parlement, soutenue par un dixième des électeurs inscrits ») a été relu dans le texte. Le reste est un rappel de l'observatoire.",
+      "sources": [
+        "SRC-0006"
+      ]
+    },
+    {
+      "id": "union_europeenne",
+      "label": "Négociation européenne",
+      "summary": "Pour les mesures qui touchent aux traités, au budget ou aux règlements de l'Union.",
+      "steps": [
+        {
+          "title": "Position française",
+          "text": "Le président et le Gouvernement défendent la mesure auprès des partenaires."
+        },
+        {
+          "title": "Accord des États membres",
+          "text": "À l'unanimité pour une révision des traités ; à la majorité qualifiée pour de nombreux règlements."
+        },
+        {
+          "title": "Parlement européen",
+          "text": "Il co-décide dans la plupart des domaines législatifs."
+        },
+        {
+          "title": "Application en France",
+          "text": "Transposition ou application directe selon le type de texte."
+        }
+      ],
+      "depends": "L'accord des autres États membres : la France ne décide pas seule.",
+      "verified": "partiel",
+      "verifiedNote": "Règles de vote rapportées d'après les analyses de Toute l'Europe ; les traités n'ont pas été relus.",
+      "sources": [
+        "SRC-0018",
+        "SRC-0022",
+        "SRC-0021"
+      ]
+    },
+    {
+      "id": "decret",
+      "label": "Décret",
+      "summary": "Pour les mesures qui relèvent du pouvoir réglementaire, sans passer par le Parlement.",
+      "steps": [
+        {
+          "title": "Préparation",
+          "text": "Par le Gouvernement."
+        },
+        {
+          "title": "Signature",
+          "text": "Le président signe les décrets délibérés en Conseil des ministres (art. 13)."
+        },
+        {
+          "title": "Contrôle",
+          "text": "Un décret peut être contesté devant le juge administratif."
+        }
+      ],
+      "depends": "Que la mesure ne relève pas du domaine de la loi.",
+      "verified": "partiel",
+      "verifiedNote": "Le partage entre loi et règlement dépend de chaque mesure ; il n'a pas été analysé au cas par cas.",
+      "sources": [
+        "SRC-0006"
+      ]
+    },
+    {
+      "id": "decision_executif",
+      "label": "Décision de l'exécutif",
+      "summary": "Diplomatie, défense, aide à un pays tiers : le président et le Gouvernement décident, dans la limite du budget voté.",
+      "steps": [
+        {
+          "title": "Décision",
+          "text": "Le président négocie les traités (art. 52) et commande les armées (art. 15)."
+        },
+        {
+          "title": "Budget",
+          "text": "Les crédits correspondants sont votés par le Parlement."
+        }
+      ],
+      "depends": "Les engagements internationaux déjà pris et le budget voté.",
+      "verified": "partiel",
+      "verifiedNote": "Rappel général ; la base juridique exacte dépend de chaque décision.",
+      "sources": [
+        "SRC-0006"
+      ]
+    }
+  ]
+}

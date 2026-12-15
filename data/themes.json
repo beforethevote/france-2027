@@ -1,0 +1,203 @@
+{
+  "themes": [
+    {
+      "id": "pouvoir-achat",
+      "label": "Pouvoir d'achat",
+      "scope": "Salaires, inflation, Smic, prix"
+    },
+    {
+      "id": "fiscalite",
+      "label": "Fiscalité",
+      "scope": "Revenu, patrimoine, entreprises, TVA"
+    },
+    {
+      "id": "finances-publiques",
+      "label": "Finances publiques",
+      "scope": "Dette, déficit, dépenses, recettes"
+    },
+    {
+      "id": "retraites",
+      "label": "Retraites",
+      "scope": "Âge légal, durée de cotisation, financement"
+    },
+    {
+      "id": "travail",
+      "label": "Travail",
+      "scope": "Emploi, chômage, temps de travail"
+    },
+    {
+      "id": "entrepreneuriat",
+      "label": "Entrepreneuriat",
+      "scope": "PME, indépendants, normes"
+    },
+    {
+      "id": "industrie",
+      "label": "Industrie",
+      "scope": "Réindustrialisation, commerce, innovation"
+    },
+    {
+      "id": "immigration",
+      "label": "Immigration",
+      "scope": "Asile, titres de séjour, frontières"
+    },
+    {
+      "id": "securite",
+      "label": "Sécurité",
+      "scope": "Police, justice, délinquance"
+    },
+    {
+      "id": "sante",
+      "label": "Santé",
+      "scope": "Hôpital, médecins, accès aux soins"
+    },
+    {
+      "id": "education",
+      "label": "Éducation",
+      "scope": "École, enseignants, universités"
+    },
+    {
+      "id": "logement",
+      "label": "Logement",
+      "scope": "Construction, loyers, propriété"
+    },
+    {
+      "id": "famille",
+      "label": "Famille",
+      "scope": "Allocations, garde d'enfants, natalité"
+    },
+    {
+      "id": "ecologie",
+      "label": "Écologie",
+      "scope": "Climat, biodiversité, transition"
+    },
+    {
+      "id": "energie",
+      "label": "Énergie",
+      "scope": "Nucléaire, renouvelables, prix"
+    },
+    {
+      "id": "agriculture",
+      "label": "Agriculture",
+      "scope": "Revenus, normes, souveraineté alimentaire"
+    },
+    {
+      "id": "transports",
+      "label": "Transports",
+      "scope": "Automobile, train, avion"
+    },
+    {
+      "id": "europe",
+      "label": "Europe",
+      "scope": "Union européenne, traités, souveraineté"
+    },
+    {
+      "id": "defense",
+      "label": "Défense",
+      "scope": "Armées, OTAN, budget militaire"
+    },
+    {
+      "id": "politique-etrangere",
+      "label": "Politique étrangère",
+      "scope": "Diplomatie, Ukraine, conflits"
+    },
+    {
+      "id": "institutions",
+      "label": "Institutions",
+      "scope": "Constitution, référendum, Parlement"
+    },
+    {
+      "id": "libertes",
+      "label": "Libertés publiques",
+      "scope": "Droits fondamentaux, vie privée"
+    },
+    {
+      "id": "numerique",
+      "label": "Numérique et IA",
+      "scope": "Intelligence artificielle, régulation"
+    },
+    {
+      "id": "protection-sociale",
+      "label": "Protection sociale",
+      "scope": "Prestations, solidarité"
+    },
+    {
+      "id": "territoires",
+      "label": "Territoires",
+      "scope": "Ruralité, outre-mer, décentralisation"
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "economie",
+      "label": "Économie",
+      "poleA": "Intervention publique",
+      "poleB": "Libéralisme économique",
+      "questions": [
+        "q-industrie",
+        "q-normes",
+        "q-deficit"
+      ]
+    },
+    {
+      "id": "redistribution",
+      "label": "Redistribution",
+      "poleA": "Redistribution accrue",
+      "poleB": "Baisse des prélèvements",
+      "questions": [
+        "q-patrimoine",
+        "q-impots-entreprises",
+        "q-salaires"
+      ]
+    },
+    {
+      "id": "europe",
+      "label": "Europe",
+      "poleA": "Intégration européenne",
+      "poleB": "Souveraineté nationale",
+      "questions": [
+        "q-europe"
+      ]
+    },
+    {
+      "id": "environnement",
+      "label": "Environnement",
+      "poleA": "Régulation environnementale",
+      "poleB": "Allègement des contraintes",
+      "questions": [
+        "q-climat",
+        "q-nucleaire"
+      ]
+    },
+    {
+      "id": "societe",
+      "label": "Société",
+      "poleA": "Orientation progressiste",
+      "poleB": "Orientation conservatrice",
+      "questions": [
+        "q-libertes",
+        "q-immigration",
+        "q-famille"
+      ]
+    },
+    {
+      "id": "territoire",
+      "label": "Organisation du pouvoir",
+      "poleA": "Centralisation",
+      "poleB": "Décentralisation",
+      "questions": [
+        "q-territoires",
+        "q-institutions"
+      ]
+    }
+  ],
+  "geoLabels": {
+    "FR": "France",
+    "DE": "Allemagne",
+    "IT": "Italie",
+    "ES": "Espagne",
+    "BE": "Belgique",
+    "EU27": "Union européenne (27)",
+    "EA20": "Zone euro (20)"
+  },
+  "ukNote": "Royaume-Uni : non couvert par les séries Eurostat consultées depuis sa sortie de l'Union ; aucune source comparable n'a été vérifiée dans cette version."
+}

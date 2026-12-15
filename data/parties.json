@@ -1,0 +1,428 @@
+[
+  {
+    "id": "a-nous-maintenant",
+    "name": "À nous maintenant",
+    "candidates": [
+      "legendre"
+    ],
+    "sources": [
+      "SRC-0007"
+    ]
+  },
+  {
+    "id": "debout",
+    "name": "Debout !",
+    "candidates": [
+      "ruffin"
+    ],
+    "sources": [
+      "SRC-0008"
+    ]
+  },
+  {
+    "id": "debout-la-france",
+    "name": "Debout la France",
+    "candidates": [
+      "dupont-aignan"
+    ],
+    "sources": [
+      "SRC-0008",
+      "SRC-0007"
+    ]
+  },
+  {
+    "id": "equinoxe",
+    "name": "Équinoxe",
+    "candidates": [
+      "mikolajczak"
+    ],
+    "sources": [
+      "SRC-0008",
+      "SRC-0007"
+    ]
+  },
+  {
+    "id": "ex-les-republicains",
+    "name": "Ex-Les Républicains",
+    "candidates": [
+      "platret"
+    ],
+    "sources": [
+      "SRC-0007"
+    ]
+  },
+  {
+    "id": "france-libre",
+    "name": "France Libre",
+    "candidates": [
+      "lalanne"
+    ],
+    "sources": [
+      "SRC-0008",
+      "SRC-0007"
+    ]
+  },
+  {
+    "id": "generation-ecologie",
+    "name": "Génération écologie",
+    "candidates": [
+      "batho"
+    ],
+    "sources": [
+      "SRC-0008",
+      "SRC-0007"
+    ]
+  },
+  {
+    "id": "horizons",
+    "name": "Horizons",
+    "candidates": [
+      "philippe"
+    ],
+    "sources": [
+      "SRC-0008",
+      "SRC-0009"
+    ]
+  },
+  {
+    "id": "l-apres",
+    "name": "L'Après",
+    "candidates": [
+      "autain"
+    ],
+    "sources": [
+      "SRC-0010"
+    ]
+  },
+  {
+    "id": "la-convention",
+    "name": "La Convention",
+    "candidates": [
+      "cazeneuve"
+    ],
+    "sources": [
+      "SRC-0008",
+      "SRC-0010"
+    ]
+  },
+  {
+    "id": "la-france-adulte",
+    "name": "La France adulte",
+    "candidates": [
+      "cheve"
+    ],
+    "sources": [
+      "SRC-0007"
+    ]
+  },
+  {
+    "id": "la-france-humaniste",
+    "name": "La France humaniste",
+    "candidates": [
+      "villepin"
+    ],
+    "sources": [
+      "SRC-0008",
+      "SRC-0007"
+    ]
+  },
+  {
+    "id": "la-france-insoumise",
+    "name": "La France insoumise",
+    "candidates": [
+      "melenchon"
+    ],
+    "sources": [
+      "SRC-0008",
+      "SRC-0009"
+    ]
+  },
+  {
+    "id": "les-ecologistes",
+    "name": "Les Écologistes",
+    "candidates": [
+      "tondelier"
+    ],
+    "sources": [
+      "SRC-0008",
+      "SRC-0010"
+    ]
+  },
+  {
+    "id": "les-patriotes",
+    "name": "Les Patriotes",
+    "candidates": [
+      "philippot"
+    ],
+    "sources": [
+      "SRC-0008",
+      "SRC-0007"
+    ]
+  },
+  {
+    "id": "les-republicains",
+    "name": "Les Républicains",
+    "candidates": [
+      "retailleau",
+      "wauquiez"
+    ],
+    "sources": [
+      "SRC-0008",
+      "SRC-0009",
+      "SRC-0010"
+    ]
+  },
+  {
+    "id": "les-ruches",
+    "name": "Les Ruches",
+    "candidates": [
+      "branco"
+    ],
+    "sources": [
+      "SRC-0008",
+      "SRC-0007"
+    ]
+  },
+  {
+    "id": "lutte-ouvriere",
+    "name": "Lutte ouvrière",
+    "candidates": [
+      "arthaud"
+    ],
+    "sources": [
+      "SRC-0008",
+      "SRC-0007"
+    ]
+  },
+  {
+    "id": "mouvement-ecologiste-independant",
+    "name": "Mouvement écologiste indépendant",
+    "candidates": [
+      "rohou"
+    ],
+    "sources": [
+      "SRC-0007"
+    ]
+  },
+  {
+    "id": "nouvelle-energie",
+    "name": "Nouvelle Énergie",
+    "candidates": [
+      "lisnard"
+    ],
+    "sources": [
+      "SRC-0008",
+      "SRC-0009"
+    ]
+  },
+  {
+    "id": "npa-revolutionnaires",
+    "name": "NPA-Révolutionnaires",
+    "candidates": [
+      "labib"
+    ],
+    "sources": [
+      "SRC-0008",
+      "SRC-0007"
+    ]
+  },
+  {
+    "id": "parti-animaliste",
+    "name": "Parti animaliste",
+    "candidates": [
+      "markovic"
+    ],
+    "sources": [
+      "SRC-0008",
+      "SRC-0007"
+    ]
+  },
+  {
+    "id": "parti-communiste-francais",
+    "name": "Parti communiste français",
+    "candidates": [
+      "roussel"
+    ],
+    "sources": [
+      "SRC-0008",
+      "SRC-0009"
+    ]
+  },
+  {
+    "id": "parti-socialiste",
+    "name": "Parti socialiste",
+    "candidates": [
+      "bouamrane",
+      "hollande"
+    ],
+    "sources": [
+      "SRC-0008",
+      "SRC-0007"
+    ]
+  },
+  {
+    "id": "place-publique-candidat-issu-de-la-primaire-choisir-2027",
+    "name": "Place publique (candidat issu de la primaire « Choisir 2027 »)",
+    "candidates": [
+      "glucksmann"
+    ],
+    "sources": [
+      "SRC-0008",
+      "SRC-0009"
+    ]
+  },
+  {
+    "id": "rassemblement-national",
+    "name": "Rassemblement national",
+    "candidates": [
+      "le-pen"
+    ],
+    "sources": [
+      "SRC-0008",
+      "SRC-0009"
+    ]
+  },
+  {
+    "id": "reconquete",
+    "name": "Reconquête",
+    "candidates": [
+      "zemmour"
+    ],
+    "sources": [
+      "SRC-0008",
+      "SRC-0009"
+    ]
+  },
+  {
+    "id": "renaissance",
+    "name": "Renaissance",
+    "candidates": [
+      "attal",
+      "borne"
+    ],
+    "sources": [
+      "SRC-0008",
+      "SRC-0009",
+      "SRC-0007"
+    ]
+  },
+  {
+    "id": "resistons",
+    "name": "Résistons",
+    "candidates": [
+      "lassalle"
+    ],
+    "sources": [
+      "SRC-0008",
+      "SRC-0007"
+    ]
+  },
+  {
+    "id": "revolution-permanente",
+    "name": "Révolution permanente",
+    "candidates": [
+      "kazib"
+    ],
+    "sources": [
+      "SRC-0008",
+      "SRC-0007"
+    ]
+  },
+  {
+    "id": "sans-parti-societe-civile",
+    "name": "Sans parti (société civile)",
+    "candidates": [
+      "polony",
+      "riner"
+    ],
+    "sources": [
+      "SRC-0008",
+      "SRC-0007"
+    ]
+  },
+  {
+    "id": "sans-parti-indique",
+    "name": "Sans parti indiqué",
+    "candidates": [
+      "billetdoux",
+      "breton",
+      "collovati",
+      "durif",
+      "fauvergue",
+      "lagarde",
+      "le-maire",
+      "lucas-landy",
+      "mathieu",
+      "pigasse"
+    ],
+    "sources": [
+      "SRC-0007",
+      "SRC-0010",
+      "SRC-0008"
+    ]
+  },
+  {
+    "id": "sans-parti-indique-depute-apparente-ensemble-pour-la-republique",
+    "name": "Sans parti indiqué (député apparenté Ensemble pour la République)",
+    "candidates": [
+      "becht"
+    ],
+    "sources": [
+      "SRC-0008",
+      "SRC-0007"
+    ]
+  },
+  {
+    "id": "sans-parti-indique-issu-des-republicains",
+    "name": "Sans parti indiqué (issu des Républicains)",
+    "candidates": [
+      "bertrand"
+    ],
+    "sources": [
+      "SRC-0008",
+      "SRC-0007"
+    ]
+  },
+  {
+    "id": "solution-democratique",
+    "name": "Solution démocratique",
+    "candidates": [
+      "egger"
+    ],
+    "sources": [
+      "SRC-0008",
+      "SRC-0007"
+    ]
+  },
+  {
+    "id": "trajectoire",
+    "name": "Trajectoire",
+    "candidates": [
+      "mlekuz"
+    ],
+    "sources": [
+      "SRC-0007"
+    ]
+  },
+  {
+    "id": "union-democratique-bretonne",
+    "name": "Union démocratique bretonne",
+    "candidates": [
+      "massard"
+    ],
+    "sources": [
+      "SRC-0008"
+    ]
+  },
+  {
+    "id": "union-populaire-republicaine",
+    "name": "Union populaire républicaine",
+    "candidates": [
+      "asselineau"
+    ],
+    "sources": [
+      "SRC-0008",
+      "SRC-0007"
+    ]
+  }
+]

@@ -1,0 +1,239 @@
+{
+  "firstRound": "2027-04-18",
+  "secondRound": "2027-05-02",
+  "datesNote": "Dates fixées en Conseil des ministres le 1er juillet 2026. Certains territoires d'outre-mer votent la veille (samedis 17 avril et 1er mai). Un avancement d'une semaine (11 et 25 avril) a été demandé par plusieurs responsables ; le gouvernement a indiqué le 25 novembre 2026 qu'aucun changement n'était prévu.",
+  "datesSources": [
+    "SRC-0001",
+    "SRC-0002",
+    "SRC-0005"
+  ],
+  "verified": "2026-12-14",
+  "milestones": [
+    {
+      "date": "2026-07-01",
+      "label": "Les dates du scrutin sont fixées en Conseil des ministres.",
+      "status": "fait",
+      "sources": [
+        "SRC-0001",
+        "SRC-0002"
+      ]
+    },
+    {
+      "date": "2026-10-01",
+      "label": "Début des restrictions sur la propagande électorale.",
+      "status": "fait",
+      "sources": [
+        "SRC-0003"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "label": "La Cour de cassation examine les questions prioritaires de constitutionnalité déposées dans le dossier de Marine Le Pen.",
+      "status": "prevu",
+      "sources": [
+        "SRC-0012"
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "label": "Début de la période d'équité des temps de parole, contrôlée par l'Arcom (jusqu'au 15 mars).",
+      "status": "prevu",
+      "sources": [
+        "SRC-0003"
+      ]
+    },
+    {
+      "date": "2027-02-07",
+      "label": "Date limite de publication du décret convoquant les électeurs ; envoi des formulaires de parrainage.",
+      "status": "prevu",
+      "sources": [
+        "SRC-0003"
+      ]
+    },
+    {
+      "date": "2027-03-04",
+      "label": "Audience attendue à la Cour de cassation sur le pourvoi de Marine Le Pen (« devrait se tenir »).",
+      "status": "prevu",
+      "sources": [
+        "SRC-0012"
+      ]
+    },
+    {
+      "date": "2027-03-12",
+      "label": "Date limite d'inscription sur les listes électorales. À 18 h : date limite de réception des parrainages par le Conseil constitutionnel.",
+      "status": "prevu",
+      "sources": [
+        "SRC-0003",
+        "SRC-0004"
+      ]
+    },
+    {
+      "date": "2027-03-16",
+      "label": "Publication attendue de la liste officielle des candidats (au plus tard le 26 mars).",
+      "status": "prevu",
+      "sources": [
+        "SRC-0003"
+      ]
+    },
+    {
+      "date": "2027-04-05",
+      "label": "Début de la campagne officielle : égalité stricte des temps de parole.",
+      "status": "prevu",
+      "sources": [
+        "SRC-0003"
+      ]
+    },
+    {
+      "date": "2027-04-08",
+      "label": "Fin des inscriptions dérogatoires sur les listes électorales (situations particulières).",
+      "status": "prevu",
+      "sources": [
+        "SRC-0004"
+      ]
+    },
+    {
+      "date": "2027-04-18",
+      "label": "Premier tour.",
+      "status": "prevu",
+      "sources": [
+        "SRC-0001"
+      ]
+    },
+    {
+      "date": "2027-05-02",
+      "label": "Second tour.",
+      "status": "prevu",
+      "sources": [
+        "SRC-0001"
+      ]
+    },
+    {
+      "date": "2027-05-12",
+      "label": "Date limite de proclamation des résultats par le Conseil constitutionnel.",
+      "status": "prevu",
+      "sources": [
+        "SRC-0003"
+      ]
+    },
+    {
+      "date": "2027-05-13",
+      "label": "Fin du mandat d'Emmanuel Macron ; passation de pouvoirs au plus tard ce jour.",
+      "status": "prevu",
+      "sources": [
+        "SRC-0003"
+      ]
+    },
+    {
+      "date": "2027-07-02",
+      "label": "Date limite de dépôt des comptes de campagne (18 h).",
+      "status": "prevu",
+      "sources": [
+        "SRC-0003"
+      ]
+    }
+  ],
+  "howItWorks": [
+    {
+      "title": "Un scrutin à deux tours",
+      "text": "Le président est élu pour cinq ans au suffrage universel direct, à la majorité absolue des suffrages exprimés. Si personne ne l'obtient au premier tour, un second tour oppose les deux candidats arrivés en tête.",
+      "sources": [
+        "SRC-0006"
+      ]
+    },
+    {
+      "title": "500 parrainages pour se présenter",
+      "text": "Chaque candidat doit réunir 500 parrainages d'élus, venant d'au moins 30 départements ou collectivités d'outre-mer, sans que plus de 10 % viennent d'un même département. Le Conseil constitutionnel les reçoit jusqu'au 12 mars 2027 à 18 h, puis arrête la liste.",
+      "sources": [
+        "SRC-0003"
+      ]
+    },
+    {
+      "title": "Pas plus de deux mandats consécutifs",
+      "text": "Emmanuel Macron, élu en 2017 et réélu en 2022, ne peut pas se représenter.",
+      "sources": [
+        "SRC-0006",
+        "SRC-0010"
+      ]
+    },
+    {
+      "title": "Des dépenses plafonnées",
+      "text": "16,851 M€ pour un candidat présent au premier tour, 22,509 M€ pour un finaliste. Les comptes sont contrôlés par la Commission nationale des comptes de campagne.",
+      "sources": [
+        "SRC-0002",
+        "SRC-0003"
+      ]
+    },
+    {
+      "title": "Des temps de parole encadrés",
+      "text": "Équité du 4 janvier au 15 mars, équité renforcée du 16 mars au 4 avril, puis égalité stricte pendant la campagne officielle à partir du 5 avril.",
+      "sources": [
+        "SRC-0003"
+      ]
+    },
+    {
+      "title": "Le vote blanc",
+      "text": "Il est compté à part et n'entre pas dans les suffrages exprimés.",
+      "sources": [
+        "SRC-0004"
+      ]
+    }
+  ],
+  "practical": [
+    {
+      "title": "S'inscrire sur les listes électorales",
+      "text": "Jusqu'au 12 mars 2027 (jusqu'au 8 avril dans certaines situations). L'inscription est automatique pour les jeunes recensés à 16 ans. Il faut être français, avoir 18 ans la veille du scrutin et jouir de ses droits civils.",
+      "sources": [
+        "SRC-0004"
+      ]
+    },
+    {
+      "title": "Voter par procuration",
+      "text": "La demande se fait en ligne (Maprocuration) avec vérification au commissariat ou à la gendarmerie, entièrement en ligne avec une identité numérique certifiée France Identité, ou sur formulaire papier. Un électeur ne peut détenir qu'une procuration établie en France.",
+      "sources": [
+        "SRC-0004"
+      ]
+    },
+    {
+      "title": "Voter depuis l'étranger",
+      "text": "Au bureau de vote consulaire ou par procuration. Le vote par internet n'est pas prévu pour l'élection présidentielle.",
+      "sources": [
+        "SRC-0004"
+      ]
+    },
+    {
+      "title": "Le jour du vote",
+      "text": "Une pièce d'identité est obligatoire dans les communes de 1 000 habitants et plus.",
+      "sources": [
+        "SRC-0004"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Dates et informations clés (info.gouv.fr)",
+      "source": "SRC-0002",
+      "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-et-informations-cles"
+    },
+    {
+      "label": "Comment participer au vote (info.gouv.fr)",
+      "source": "SRC-0004",
+      "url": "https://www.info.gouv.fr/grand-dossier/chacun-pour-tous/election-presidentielle-2027-comment-participer-au-vote"
+    },
+    {
+      "label": "Les dates de l'élection (Service-Public.fr)",
+      "source": "SRC-0001",
+      "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15053?lang=fr"
+    },
+    {
+      "label": "La Constitution (Légifrance)",
+      "source": "SRC-0006",
+      "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356/"
+    },
+    {
+      "label": "Le calendrier complet (Toute l'Europe)",
+      "source": "SRC-0003",
+      "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-calendrier-dates-inscription-candidats-vote/"
+    }
+  ],
+  "linksNote": "Seuls figurent ici les liens effectivement consultés le 14 décembre 2026. Les pages du Conseil constitutionnel, de la CNCCFP, de l'Arcom, de la HATVP et le téléservice d'inscription n'ont pas été ouverts pendant cette session : leurs adresses ne sont donc pas reproduites."
+}

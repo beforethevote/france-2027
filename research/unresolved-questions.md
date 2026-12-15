@@ -1,0 +1,40 @@
+# Questions non résolues et contradictions
+
+État au 14 décembre 2026.
+
+## Contradictions entre sources (les deux valeurs sont affichées sur le site)
+
+| Sujet | Version A | Version B |
+| --- | --- | --- |
+| Officialisation d'Éric Zemmour | 10 novembre 2026 (Toute l'Europe) | 17 septembre 2026 (Wikipédia) |
+| Bernard Cazeneuve | Candidat déclaré (LCP) | A soutenu Raphaël Glucksmann le 22 octobre 2026 (Wikipédia) |
+| Score de Raphaël Glucksmann à la primaire | 66,13 % | 66,17 % |
+| Annonce d'Édouard Philippe | 3 septembre 2024 | 4 septembre 2024 |
+| Nombre de candidats selon LCP | 26 annoncés | 24 nommés |
+| Conseil des ministres fixant les dates | 1er juillet 2026 (texte) | 30 juin 2026 (métadonnées de la fiche Service-Public) |
+| Dette publique 2025 | 115,6 % du PIB (notification d'avril) | 115,7 % (notification d'octobre, Cour des comptes) |
+| Dépenses publiques 2025 | 57,2–57,3 % du PIB (Eurostat) | 56,6 % (Cour des comptes) |
+| Premiers titres de séjour 2025 | 384 230 (provisoire, janvier 2026) | 377 000 (juin 2026) |
+| Demandes d'asile 2025 | 151 665 | 152 904 |
+| Solde commercial 2025 | −69,2 Md€ (première estimation) | −65,2 Md€ (révisé) |
+| Coût de la suppression de la CSG (Attal) | environ 40 Md€ (programme) | 40 à 50 Md€ (site) |
+| Trajectoire Retailleau | 197 Md€ annoncés | 96 Md€ de postes détaillés |
+
+## Questions ouvertes
+
+- Marine Le Pen sera-t-elle sur la liste arrêtée par le Conseil constitutionnel ? Les juristes cités par Public Sénat divergent.
+- Y aura-t-il une primaire de la droite et du centre en janvier 2027, et avec qui ?
+- Le scrutin sera-t-il avancé d'une semaine ? Le gouvernement disait non le 25 novembre 2026.
+- Xavier Bertrand officialisera-t-il sa candidature ?
+- Sur quel périmètre Bruno Retailleau chiffre-t-il « au moins 40 milliards » de déficit des retraites (le COR donne 5,1 Md€) ?
+- Quelle durée de cotisation dans le système sans âge légal de Gabriel Attal ?
+- Quels paliers exacts entre 60 et 62 ans dans la réforme de Marine Le Pen ?
+- Quel calendrier de montée à 65 ans chez David Lisnard et Édouard Philippe ?
+- Quelle assiette et quel taux pour la contribution exceptionnelle de 50 Md€ de Raphaël Glucksmann ?
+- Quel chiffrage d'ensemble pour le programme de Jean-Luc Mélenchon ?
+- La TVA à 5,5 % sur toute l'énergie est-elle compatible avec le droit européen ? Non vérifié.
+- Que se passe-t-il pour l'âge légal de la retraite à partir de 2028, à droit constant ? La fiche officielle ne le dit pas.
+
+## Affirmations à recouper
+
+Contribution nette française au budget européen (« près de 10 Md€ ») ; énergie dans le déficit commercial (« 58 milliards ») ; dépenses sociales (34 % du PIB contre 29 %) ; durée du travail (« trois semaines de moins ») ; 1,7 cotisant par retraité dans le privé.

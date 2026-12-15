@@ -1,0 +1,197 @@
+{
+  "note": "Ces vérifications sont des recoupements réalisés par l'observatoire entre une affirmation de campagne et une source publique. Ce ne sont pas des reprises de rubriques de vérification de la presse : aucune n'a pu être consultée dans cette version (l'article des Décodeurs du Monde du 15 novembre 2026 sur « 40 déclarations » a été repéré mais n'était pas accessible).",
+  "verdicts": {
+    "concorde": "Concorde avec la source publique",
+    "perimetre_different": "Périmètre différent de la source publique",
+    "non_verifie": "Non vérifié à ce jour",
+    "chiffrage_candidat": "Chiffrage du candidat, sans évaluation indépendante",
+    "incoherence_interne": "Chiffres qui ne se recoupent pas dans le document"
+  },
+  "items": [
+    {
+      "id": "FC-0001",
+      "candidate": "melenchon",
+      "theme": "protection-sociale",
+      "date": "2026-11-06",
+      "claim": "Le programme fixe la « garantie d'autonomie » au niveau du seuil de pauvreté, soit 1 337 € par mois.",
+      "claimSources": [
+        "SRC-0024"
+      ],
+      "verdict": "concorde",
+      "finding": "Le montant correspond au seuil de pauvreté publié par l'Insee pour 2024 : 1 337 € par mois et par unité de consommation.",
+      "evidenceSources": [
+        "SRC-0053"
+      ],
+      "limits": "La vérification porte sur le chiffre, pas sur le coût ni sur les effets de la mesure.",
+      "verified": "2026-12-14"
+    },
+    {
+      "id": "FC-0002",
+      "candidate": "retailleau",
+      "theme": "retraites",
+      "date": "2026-12-14",
+      "claim": "Il manquerait « au moins 40 milliards d'euros » par an au système de retraite.",
+      "claimSources": [
+        "SRC-0031"
+      ],
+      "verdict": "perimetre_different",
+      "finding": "Le Conseil d'orientation des retraites chiffre le déficit du système à 5,1 Md€ en 2025 (0,2 % du PIB). L'écart tient vraisemblablement au périmètre retenu (par exemple la prise en compte des contributions de l'État aux régimes publics), que la page du candidat ne précise pas.",
+      "evidenceSources": [
+        "SRC-0073"
+      ],
+      "limits": "L'explication de l'écart est une hypothèse de l'observatoire : la méthode du candidat n'est pas publiée sur la page consultée.",
+      "verified": "2026-12-14"
+    },
+    {
+      "id": "FC-0003",
+      "candidate": "retailleau",
+      "theme": "retraites",
+      "date": "2026-12-14",
+      "claim": "Il y aurait 1,7 cotisant pour un retraité dans le secteur privé.",
+      "claimSources": [
+        "SRC-0031"
+      ],
+      "verdict": "non_verifie",
+      "finding": "Le COR publie un autre ratio, démographique : 2,5 personnes de 20 à 64 ans pour une personne de 65 ans et plus en 2025. Les deux notions diffèrent ; le ratio cotisants/retraités du privé n'a pas été retrouvé dans les documents consultés.",
+      "evidenceSources": [
+        "SRC-0073"
+      ],
+      "limits": "Absence de vérification ne vaut ni confirmation ni démenti.",
+      "verified": "2026-12-14"
+    },
+    {
+      "id": "FC-0004",
+      "candidate": "le-pen",
+      "theme": "europe",
+      "date": "2026-10-14",
+      "claim": "La contribution nette de la France au budget européen approcherait 10 Md€ par an.",
+      "claimSources": [
+        "SRC-0038"
+      ],
+      "verdict": "non_verifie",
+      "finding": "Aucune source officielle sur la contribution nette française n'a été consultée dans cette version. Toute l'Europe rappelle qu'un État ne peut pas réduire seul sa contribution.",
+      "evidenceSources": [
+        "SRC-0021"
+      ],
+      "limits": "Chiffre à recouper avec les données de la Commission européenne ou du Parlement.",
+      "verified": "2026-12-14"
+    },
+    {
+      "id": "FC-0005",
+      "candidate": "le-pen",
+      "theme": "retraites",
+      "date": "2026-11-17",
+      "claim": "La réforme des retraites du RN coûterait 18,6 Md€ bruts en 2032 et dégagerait un solde net de +4,7 Md€.",
+      "claimSources": [
+        "SRC-0039"
+      ],
+      "verdict": "chiffrage_candidat",
+      "finding": "Ces chiffres viennent du parti. L'article qui les rapporte ne cite aucune évaluation indépendante, et aucune n'a été trouvée.",
+      "evidenceSources": [
+        "SRC-0039"
+      ],
+      "limits": "Le détail des hypothèses n'est pas public dans les sources consultées.",
+      "verified": "2026-12-14"
+    },
+    {
+      "id": "FC-0006",
+      "candidate": "attal",
+      "theme": "energie",
+      "date": "2026-12-03",
+      "claim": "« L'énergie pèse à hauteur de 58 milliards d'euros dans le déficit commercial. »",
+      "claimSources": [
+        "SRC-0018"
+      ],
+      "verdict": "non_verifie",
+      "finding": "Le déficit commercial total des biens était de 65,2 Md€ en 2025 (chiffre révisé). La facture énergétique n'a pas été relevée dans les sources consultées : l'année et le périmètre du chiffre cité restent à identifier.",
+      "evidenceSources": [
+        "SRC-0058"
+      ],
+      "limits": "Citation rapportée par Toute l'Europe.",
+      "verified": "2026-12-14"
+    },
+    {
+      "id": "FC-0007",
+      "candidate": "lisnard",
+      "theme": "protection-sociale",
+      "date": "2026-12-14",
+      "claim": "Les dépenses sociales représenteraient 34 % du PIB en France contre 29 % en moyenne dans l'Union.",
+      "claimSources": [
+        "SRC-0035"
+      ],
+      "verdict": "non_verifie",
+      "finding": "Les données européennes de protection sociale n'ont pas été consultées dans cette version. Repère disponible : les dépenses publiques totales atteignent 57,3 % du PIB en France contre 49,4 % dans l'Union en 2025.",
+      "evidenceSources": [
+        "SRC-0061"
+      ],
+      "limits": "Le repère cité porte sur l'ensemble des dépenses publiques, pas sur les seules dépenses sociales.",
+      "verified": "2026-12-14"
+    },
+    {
+      "id": "FC-0008",
+      "candidate": "retailleau",
+      "theme": "travail",
+      "date": "2026-12-14",
+      "claim": "Les Français travailleraient « trois semaines de moins par an » qu'un Allemand.",
+      "claimSources": [
+        "SRC-0033"
+      ],
+      "verdict": "non_verifie",
+      "finding": "Aucune statistique de durée annuelle du travail n'a été consultée dans cette version.",
+      "evidenceSources": [],
+      "limits": "À recouper avec les données d'Eurostat ou de l'OCDE, en précisant le champ (salariés à temps plein, ensemble des actifs, population en âge de travailler).",
+      "verified": "2026-12-14"
+    },
+    {
+      "id": "FC-0009",
+      "candidate": "glucksmann",
+      "theme": "fiscalite",
+      "date": "2026-11-09",
+      "claim": "Une contribution exceptionnelle d'un an sur les plus hauts patrimoines rapporterait 50 Md€.",
+      "claimSources": [
+        "SRC-0037"
+      ],
+      "verdict": "chiffrage_candidat",
+      "finding": "Estimation du candidat. Ni l'assiette ni le taux ne sont précisés dans la page consultée, et aucune évaluation indépendante n'a été trouvée.",
+      "evidenceSources": [
+        "SRC-0037"
+      ],
+      "limits": "Le rendement dépend de paramètres non publiés.",
+      "verified": "2026-12-14"
+    },
+    {
+      "id": "FC-0010",
+      "candidate": "retailleau",
+      "theme": "finances-publiques",
+      "date": "2026-12-14",
+      "claim": "« La trajectoire financière du projet : 197 Md€, dont 146 Md€ pour réduire le déficit. »",
+      "claimSources": [
+        "SRC-0032"
+      ],
+      "verdict": "incoherence_interne",
+      "finding": "Les postes détaillés sur la même page (56 Md€, 32 Md€ et 8 Md€) totalisent 96 Md€. La page n'explique pas l'écart avec les 197 Md€ annoncés.",
+      "evidenceSources": [
+        "SRC-0032"
+      ],
+      "limits": "Le programme est en cours d'élaboration ; d'autres postes peuvent être publiés ailleurs.",
+      "verified": "2026-12-14"
+    },
+    {
+      "id": "FC-0011",
+      "candidate": "attal",
+      "theme": "pouvoir-achat",
+      "date": "2026-12-14",
+      "claim": "La suppression de la CSG sur les revenus d'activité coûterait environ 40 Md€ par an.",
+      "claimSources": [
+        "SRC-0028"
+      ],
+      "verdict": "chiffrage_candidat",
+      "finding": "Le site du candidat évoque de son côté « environ 40 à 50 milliards d'euros ». Les deux documents du même candidat ne donnent pas le même ordre de grandeur ; aucune évaluation indépendante n'a été trouvée.",
+      "evidenceSources": [
+        "SRC-0029"
+      ],
+      "limits": "Les deux chiffres peuvent porter sur des périmètres différents.",
+      "verified": "2026-12-14"
+    }
+  ]
+}

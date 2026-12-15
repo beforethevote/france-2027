@@ -1,0 +1,1910 @@
+[
+  {
+    "id": "arthaud",
+    "name": "Nathalie Arthaud",
+    "sortKey": "Arthaud",
+    "party": "Lutte ouvrière",
+    "family": "Non classé dans les sources consultées",
+    "familyNote": null,
+    "status": "declaree",
+    "statusNote": null,
+    "announced": "2025-12-08",
+    "roles": "Quatrième candidature.",
+    "programme": {
+      "status": "non_documente",
+      "title": null,
+      "date": null,
+      "note": "Aucun programme présidentiel analysé dans cette version.",
+      "sources": []
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0008",
+      "SRC-0007",
+      "SRC-0010"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "asselineau",
+    "name": "François Asselineau",
+    "sortKey": "Asselineau",
+    "party": "Union populaire républicaine",
+    "family": "Non classé dans les sources consultées",
+    "familyNote": null,
+    "status": "declaree",
+    "statusNote": null,
+    "announced": null,
+    "roles": null,
+    "programme": {
+      "status": "non_documente",
+      "title": null,
+      "date": null,
+      "note": "Aucun programme présidentiel analysé dans cette version.",
+      "sources": []
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0008",
+      "SRC-0007"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "attal",
+    "name": "Gabriel Attal",
+    "sortKey": "Attal",
+    "party": "Renaissance",
+    "family": "Centre",
+    "familyNote": null,
+    "status": "declaree",
+    "statusNote": "Candidature officialisée le 22 mai 2026. Son équipe participe aux discussions sur une primaire de la droite et du centre (17 novembre 2026), sans accord conclu à ce stade.",
+    "announced": "2026-05-22",
+    "roles": "Secrétaire général de Renaissance, ancien Premier ministre.",
+    "programme": {
+      "status": "publie",
+      "title": "Prenons un temps d'avance – Ma vision pour la France",
+      "date": null,
+      "note": "PDF de 72 pages ; le site annonce 218 mesures.",
+      "sources": [
+        "SRC-0028"
+      ]
+    },
+    "website": "https://attalpresident.fr/",
+    "coverage": "detaillee",
+    "sources": [
+      "SRC-0008",
+      "SRC-0009",
+      "SRC-0028",
+      "SRC-0029",
+      "SRC-0018",
+      "SRC-0013"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": "Le programme s'organise en quatre parties : « Les urgences », « Une France puissante », « Des vies meilleures », « Une autre présidence ». Il associe retour à l'équilibre budgétaire, hausse du salaire net et projet fédéral européen (« États-Unis d'Europe »).",
+    "priorities": [
+      "Hausse du salaire net par la suppression de la CSG sur les revenus d'activité",
+      "Retour à l'équilibre budgétaire en dix ans",
+      "Réforme des institutions autour de trois axes : partager le pouvoir, simplifier, planifier",
+      "Intégration européenne renforcée entre pays volontaires"
+    ],
+    "record": [
+      {
+        "text": "Ancien Premier ministre (fonction citée par les sources consultées ; dates et bilan non documentés dans cette version).",
+        "sources": [
+          "SRC-0008"
+        ]
+      }
+    ],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [
+      "Le PDF du programme n'est pas daté : quelle version fait foi ?",
+      "Le coût de la suppression de la CSG est annoncé à 40 Md€ dans le programme et à 40-50 Md€ sur le site : quelle base de calcul ?",
+      "Participera-t-il à une primaire, et se retirerait-il en cas de défaite ?"
+    ],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "autain",
+    "name": "Clémentine Autain",
+    "sortKey": "Autain",
+    "party": "L'Après",
+    "family": "Gauche",
+    "familyNote": null,
+    "status": "retiree",
+    "statusNote": "A renoncé le 11 juillet 2026, selon Wikipedia.",
+    "announced": null,
+    "roles": null,
+    "programme": {
+      "status": "non_documente",
+      "title": null,
+      "date": null,
+      "note": "Aucun programme présidentiel analysé dans cette version.",
+      "sources": []
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0010"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": "2026-07-11",
+    "portrait": null
+  },
+  {
+    "id": "batho",
+    "name": "Delphine Batho",
+    "sortKey": "Batho",
+    "party": "Génération écologie",
+    "family": "Écologistes",
+    "familyNote": null,
+    "status": "declaree",
+    "statusNote": "Présentée par Toute l'Europe comme la principale candidate écologiste après le retrait de Marine Tondelier ; LCP la rangeait encore début décembre parmi les indécis.",
+    "announced": null,
+    "roles": "Ancienne ministre de l'Écologie.",
+    "programme": {
+      "status": "non_documente",
+      "title": null,
+      "date": null,
+      "note": "Aucun programme présidentiel analysé dans cette version.",
+      "sources": []
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0008",
+      "SRC-0007",
+      "SRC-0009"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "becht",
+    "name": "Olivier Becht",
+    "sortKey": "Becht",
+    "party": "Sans parti indiqué (député apparenté Ensemble pour la République)",
+    "family": "Centre",
+    "familyNote": "Il revendique l'étiquette d'« extrême centre », selon Toute l'Europe.",
+    "status": "declaree",
+    "statusNote": null,
+    "announced": "2026-09-24",
+    "roles": "Député du Haut-Rhin, ancien ministre délégué au Commerce extérieur (2022-2024).",
+    "programme": {
+      "status": "non_documente",
+      "title": null,
+      "date": null,
+      "note": "Aucun programme présidentiel analysé dans cette version.",
+      "sources": []
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0008",
+      "SRC-0007"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "bertrand",
+    "name": "Xavier Bertrand",
+    "sortKey": "Bertrand",
+    "party": "Sans parti indiqué (issu des Républicains)",
+    "family": "Droite",
+    "familyNote": null,
+    "status": "potentielle",
+    "statusNote": "A confirmé le 27 août 2026 son intention d'être candidat et d'officialiser d'ici la fin de l'année ; refuse une primaire. Pas d'officialisation relevée au 14 décembre 2026.",
+    "announced": null,
+    "roles": "Président de la région Hauts-de-France.",
+    "programme": {
+      "status": "non_documente",
+      "title": null,
+      "date": null,
+      "note": "Aucun programme présidentiel analysé dans cette version.",
+      "sources": []
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0008",
+      "SRC-0007",
+      "SRC-0009"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "billetdoux",
+    "name": "Augustin Billetdoux",
+    "sortKey": "Billetdoux",
+    "party": "Sans parti indiqué",
+    "family": "Non classé dans les sources consultées",
+    "familyNote": null,
+    "status": "declaree",
+    "statusNote": null,
+    "announced": null,
+    "roles": null,
+    "programme": {
+      "status": "non_documente",
+      "title": null,
+      "date": null,
+      "note": "Aucun programme présidentiel analysé dans cette version.",
+      "sources": []
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0007"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "borne",
+    "name": "Élisabeth Borne",
+    "sortKey": "Borne",
+    "party": "Renaissance",
+    "family": "Centre",
+    "familyNote": null,
+    "status": "potentielle",
+    "statusNote": "N'a pas exclu d'être candidate.",
+    "announced": null,
+    "roles": "Députée, ancienne Première ministre.",
+    "programme": {
+      "status": "non_documente",
+      "title": null,
+      "date": null,
+      "note": "Aucun programme présidentiel analysé dans cette version.",
+      "sources": []
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0007"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "bouamrane",
+    "name": "Karim Bouamrane",
+    "sortKey": "Bouamrane",
+    "party": "Parti socialiste",
+    "family": "Gauche",
+    "familyNote": null,
+    "status": "retiree",
+    "statusNote": "Maire de Saint-Ouen-sur-Seine ; retiré le 3 décembre 2026, soutient Raphaël Glucksmann.",
+    "announced": null,
+    "roles": null,
+    "programme": {
+      "status": "non_documente",
+      "title": null,
+      "date": null,
+      "note": "Aucun programme présidentiel analysé dans cette version.",
+      "sources": []
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0008"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": "2026-12-03",
+    "portrait": null
+  },
+  {
+    "id": "branco",
+    "name": "Juan Branco",
+    "sortKey": "Branco",
+    "party": "Les Ruches",
+    "family": "Non classé dans les sources consultées",
+    "familyNote": null,
+    "status": "declaree",
+    "statusNote": null,
+    "announced": null,
+    "roles": null,
+    "programme": {
+      "status": "publie",
+      "title": "La Voie – Pour sauver le peuple Français",
+      "date": null,
+      "note": "Programme recensé par le jeu de données data.gouv.fr ; non consulté dans cette version.",
+      "sources": [
+        "SRC-0015"
+      ]
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0008",
+      "SRC-0007",
+      "SRC-0015"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "breton",
+    "name": "Thierry Breton",
+    "sortKey": "Breton",
+    "party": "Sans parti indiqué",
+    "family": "Non classé dans les sources consultées",
+    "familyNote": null,
+    "status": "potentielle",
+    "statusNote": "N'a pas exclu d'être candidat.",
+    "announced": null,
+    "roles": "Ancien commissaire européen.",
+    "programme": {
+      "status": "non_documente",
+      "title": null,
+      "date": null,
+      "note": "Aucun programme présidentiel analysé dans cette version.",
+      "sources": []
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0007"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "cazeneuve",
+    "name": "Bernard Cazeneuve",
+    "sortKey": "Cazeneuve",
+    "party": "La Convention",
+    "family": "Gauche",
+    "familyNote": null,
+    "status": "declaree",
+    "statusNote": "Sources contradictoires : Toute l'Europe (14 décembre 2026) le compte parmi les candidats annoncés ; Wikipedia indique qu'il a soutenu Raphaël Glucksmann le 22 octobre 2026. À vérifier.",
+    "announced": null,
+    "roles": "Ancien Premier ministre.",
+    "programme": {
+      "status": "non_documente",
+      "title": null,
+      "date": null,
+      "note": "Aucun programme présidentiel analysé dans cette version.",
+      "sources": []
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0008",
+      "SRC-0010"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "cheve",
+    "name": "Joël Chevé",
+    "sortKey": "Chevé",
+    "party": "La France adulte",
+    "family": "Non classé dans les sources consultées",
+    "familyNote": null,
+    "status": "declaree",
+    "statusNote": null,
+    "announced": null,
+    "roles": null,
+    "programme": {
+      "status": "non_documente",
+      "title": null,
+      "date": null,
+      "note": "Aucun programme présidentiel analysé dans cette version.",
+      "sources": []
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0007"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "collovati",
+    "name": "Christian Collovati",
+    "sortKey": "Collovati",
+    "party": "Sans parti indiqué",
+    "family": "Non classé dans les sources consultées",
+    "familyNote": null,
+    "status": "declaree",
+    "statusNote": null,
+    "announced": null,
+    "roles": null,
+    "programme": {
+      "status": "non_documente",
+      "title": null,
+      "date": null,
+      "note": "Aucun programme présidentiel analysé dans cette version.",
+      "sources": []
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0007"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "dupont-aignan",
+    "name": "Nicolas Dupont-Aignan",
+    "sortKey": "Dupont-Aignan",
+    "party": "Debout la France",
+    "family": "Non classé dans les sources consultées",
+    "familyNote": null,
+    "status": "declaree",
+    "statusNote": null,
+    "announced": "2026-09-19",
+    "roles": "Quatrième candidature.",
+    "programme": {
+      "status": "non_documente",
+      "title": null,
+      "date": null,
+      "note": "Aucun programme présidentiel analysé dans cette version.",
+      "sources": []
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0008",
+      "SRC-0007",
+      "SRC-0010"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "durif",
+    "name": "Sylvain Durif",
+    "sortKey": "Durif",
+    "party": "Sans parti indiqué",
+    "family": "Non classé dans les sources consultées",
+    "familyNote": null,
+    "status": "declaree",
+    "statusNote": null,
+    "announced": null,
+    "roles": null,
+    "programme": {
+      "status": "non_documente",
+      "title": null,
+      "date": null,
+      "note": "Aucun programme présidentiel analysé dans cette version.",
+      "sources": []
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0007"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "egger",
+    "name": "Clara Egger",
+    "sortKey": "Egger",
+    "party": "Solution démocratique",
+    "family": "Non classé dans les sources consultées",
+    "familyNote": null,
+    "status": "declaree",
+    "statusNote": null,
+    "announced": null,
+    "roles": null,
+    "programme": {
+      "status": "publie",
+      "title": "Programme de Solution démocratique à l'élection présidentielle 2027",
+      "date": "2026-11-05",
+      "note": "Recensé par le jeu de données data.gouv.fr ; non consulté dans cette version.",
+      "sources": [
+        "SRC-0015"
+      ]
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0008",
+      "SRC-0007",
+      "SRC-0015"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "fauvergue",
+    "name": "Jean-Michel Fauvergue",
+    "sortKey": "Fauvergue",
+    "party": "Sans parti indiqué",
+    "family": "Non classé dans les sources consultées",
+    "familyNote": null,
+    "status": "declaree",
+    "statusNote": "Mentionné par une seule source secondaire (Wikipedia) ; à confirmer par une source de presse ou officielle.",
+    "announced": null,
+    "roles": null,
+    "programme": {
+      "status": "non_documente",
+      "title": null,
+      "date": null,
+      "note": "Aucun programme présidentiel analysé dans cette version.",
+      "sources": []
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0010"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "glucksmann",
+    "name": "Raphaël Glucksmann",
+    "sortKey": "Glucksmann",
+    "party": "Place publique (candidat issu de la primaire « Choisir 2027 »)",
+    "family": "Gauche",
+    "familyNote": null,
+    "status": "investie",
+    "statusNote": "Vainqueur dès le premier tour de la primaire « Choisir 2027 » (PS, Place publique, Gauche républicaine et socialiste), tenue du 9 au 11 octobre 2026, avec 66,13 % (66,17 % selon une autre publication du même média).",
+    "announced": "2026-10-11",
+    "roles": "Député européen (Place publique).",
+    "programme": {
+      "status": "partiel",
+      "title": "Révolution écologique (livret) et premières propositions",
+      "date": "2026-11-09",
+      "note": "Programme complet non publié au 10 décembre 2026 ; les volets social et immigration ne sont pas encore dévoilés.",
+      "sources": [
+        "SRC-0036",
+        "SRC-0015",
+        "SRC-0020"
+      ]
+    },
+    "website": "https://glucks2027.fr/",
+    "coverage": "detaillee",
+    "sources": [
+      "SRC-0008",
+      "SRC-0009",
+      "SRC-0036",
+      "SRC-0037",
+      "SRC-0020",
+      "SRC-0015"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": "Les documents publiés placent l'intégration européenne et la sortie des énergies fossiles au centre du projet, financées par une contribution accrue des plus hauts patrimoines.",
+    "priorities": [
+      "Sortie des énergies fossiles : 200 Md€ d'investissement public sur cinq ans",
+      "Europe « puissante » : majorité qualifiée, ressources propres, défense",
+      "Contribution des plus hauts patrimoines"
+    ],
+    "record": [
+      {
+        "text": "A voté contre le Pacte européen sur la migration et l'asile en 2024, selon Toute l'Europe.",
+        "sources": [
+          "SRC-0020"
+        ]
+      }
+    ],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [
+      "Quelles mesures des documents de 2024-2025 seront reprises dans le programme de 2027 ?",
+      "Quels paramètres (seuil, taux) pour la contribution exceptionnelle sur les patrimoines ?"
+    ],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "hollande",
+    "name": "François Hollande",
+    "sortKey": "Hollande",
+    "party": "Parti socialiste",
+    "family": "Gauche",
+    "familyNote": null,
+    "status": "potentielle",
+    "statusNote": "Non déclaré ; une trentaine de soutiens l'ont appelé à se présenter (tribune révélée le 30 novembre 2026) ; il prévoit d'attendre janvier.",
+    "announced": null,
+    "roles": "Ancien président de la République.",
+    "programme": {
+      "status": "non_documente",
+      "title": null,
+      "date": null,
+      "note": "Aucun programme présidentiel analysé dans cette version.",
+      "sources": []
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0007",
+      "SRC-0008"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "kazib",
+    "name": "Anasse Kazib",
+    "sortKey": "Kazib",
+    "party": "Révolution permanente",
+    "family": "Non classé dans les sources consultées",
+    "familyNote": null,
+    "status": "declaree",
+    "statusNote": null,
+    "announced": "2026-06-01",
+    "roles": null,
+    "programme": {
+      "status": "non_documente",
+      "title": null,
+      "date": null,
+      "note": "Aucun programme présidentiel analysé dans cette version.",
+      "sources": []
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0008",
+      "SRC-0007",
+      "SRC-0010"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "labib",
+    "name": "Selma Labib",
+    "sortKey": "Labib",
+    "party": "NPA-Révolutionnaires",
+    "family": "Non classé dans les sources consultées",
+    "familyNote": null,
+    "status": "declaree",
+    "statusNote": null,
+    "announced": "2026-06-17",
+    "roles": null,
+    "programme": {
+      "status": "non_documente",
+      "title": null,
+      "date": null,
+      "note": "Aucun programme présidentiel analysé dans cette version.",
+      "sources": []
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0008",
+      "SRC-0007",
+      "SRC-0010"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "lagarde",
+    "name": "Christine Lagarde",
+    "sortKey": "Lagarde",
+    "party": "Sans parti indiqué",
+    "family": "Non classé dans les sources consultées",
+    "familyNote": null,
+    "status": "potentielle",
+    "statusNote": "Spéculations après l'annonce de son départ anticipé de la BCE ; aucune déclaration de candidature.",
+    "announced": null,
+    "roles": null,
+    "programme": {
+      "status": "non_documente",
+      "title": null,
+      "date": null,
+      "note": "Aucun programme présidentiel analysé dans cette version.",
+      "sources": []
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0007"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "lalanne",
+    "name": "Francis Lalanne",
+    "sortKey": "Lalanne",
+    "party": "France Libre",
+    "family": "Non classé dans les sources consultées",
+    "familyNote": null,
+    "status": "declaree",
+    "statusNote": null,
+    "announced": "2026-08-19",
+    "roles": "Chanteur.",
+    "programme": {
+      "status": "non_documente",
+      "title": null,
+      "date": null,
+      "note": "Aucun programme présidentiel analysé dans cette version.",
+      "sources": []
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0008",
+      "SRC-0007",
+      "SRC-0010"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "lassalle",
+    "name": "Jean Lassalle",
+    "sortKey": "Lassalle",
+    "party": "Résistons",
+    "family": "Non classé dans les sources consultées",
+    "familyNote": null,
+    "status": "potentielle",
+    "statusNote": "« Pourrait » être candidat selon Toute l'Europe (campagne de financement participatif) ; LCP le compte parmi les candidatures annoncées.",
+    "announced": null,
+    "roles": null,
+    "programme": {
+      "status": "non_documente",
+      "title": null,
+      "date": null,
+      "note": "Aucun programme présidentiel analysé dans cette version.",
+      "sources": []
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0008",
+      "SRC-0007"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "le-maire",
+    "name": "Bruno Le Maire",
+    "sortKey": "Le Maire",
+    "party": "Sans parti indiqué",
+    "family": "Non classé dans les sources consultées",
+    "familyNote": null,
+    "status": "potentielle",
+    "statusNote": "A présenté 50 propositions le 12 novembre 2026 ; pas de candidature déclarée.",
+    "announced": null,
+    "roles": "Ancien ministre.",
+    "programme": {
+      "status": "non_documente",
+      "title": null,
+      "date": null,
+      "note": "Aucun programme présidentiel analysé dans cette version.",
+      "sources": []
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0007"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "le-pen",
+    "name": "Marine Le Pen",
+    "sortKey": "Le Pen",
+    "party": "Rassemblement national",
+    "family": "Extrême droite",
+    "familyNote": "Public Sénat la range à l'extrême droite ; Toute l'Europe la présente sous l'intitulé « Rassemblement national ».",
+    "status": "declaree",
+    "statusNote": "Candidature annoncée le 7 juillet 2026, jour de sa condamnation en appel (inéligibilité de 45 mois dont 30 avec sursis, sans exécution provisoire). Pourvoi en cassation : audience prévue le 4 mars 2027. Des juristes divergent sur son éligibilité ; c'est le Conseil constitutionnel qui arrêtera la liste des candidats.",
+    "announced": "2026-07-07",
+    "roles": "Candidate du Rassemblement national.",
+    "programme": {
+      "status": "non_publie",
+      "title": null,
+      "date": null,
+      "note": "Pas de programme complet publié ; orientations européennes (14 octobre 2026), réforme des retraites (17 novembre 2026), contre-budget du RN.",
+      "sources": [
+        "SRC-0021",
+        "SRC-0038",
+        "SRC-0039"
+      ]
+    },
+    "website": "https://marinelepen.com/",
+    "coverage": "detaillee",
+    "sources": [
+      "SRC-0008",
+      "SRC-0009",
+      "SRC-0011",
+      "SRC-0012",
+      "SRC-0021",
+      "SRC-0038",
+      "SRC-0039"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": "Les textes consultés défendent une « Europe des nations » où « seuls les gouvernements ont l'autorité et la légitimité démocratique », sans sortie de l'Union.",
+    "priorities": [
+      "Réforme des retraites avec départ entre 60 et 62 ans",
+      "Baisse de la contribution française au budget européen",
+      "Baisse de la TVA sur l'énergie"
+    ],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [
+      "Sa candidature sera-t-elle retenue par le Conseil constitutionnel ?",
+      "Quand un programme complet et chiffré sera-t-il publié ?",
+      "Qui porterait la candidature du RN en cas d'empêchement ? (non documenté dans les sources consultées)"
+    ],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "legendre",
+    "name": "Jean-François Legendre",
+    "sortKey": "Legendre",
+    "party": "À nous maintenant",
+    "family": "Non classé dans les sources consultées",
+    "familyNote": null,
+    "status": "declaree",
+    "statusNote": null,
+    "announced": null,
+    "roles": null,
+    "programme": {
+      "status": "non_documente",
+      "title": null,
+      "date": null,
+      "note": "Aucun programme présidentiel analysé dans cette version.",
+      "sources": []
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0007"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "lisnard",
+    "name": "David Lisnard",
+    "sortKey": "Lisnard",
+    "party": "Nouvelle Énergie",
+    "family": "Droite",
+    "familyNote": null,
+    "status": "declaree",
+    "statusNote": "Demande une primaire ouverte de la droite et du centre ; son mouvement précise qu'« aucun accord n'a été conclu à ce stade » (17 novembre 2026).",
+    "announced": "2026-03-31",
+    "roles": "Maire de Cannes, président de Nouvelle Énergie ; a quitté Les Républicains le 31 mars 2026.",
+    "programme": {
+      "status": "publie",
+      "title": "Le programme de Nouvelle Énergie pour 2027",
+      "date": null,
+      "note": "Publié sur le site du mouvement ; le site de campagne n'était pas en ligne début décembre 2026.",
+      "sources": [
+        "SRC-0034",
+        "SRC-0015",
+        "SRC-0022"
+      ]
+    },
+    "website": "https://www.unenouvelleenergie.fr/notre-programme/",
+    "coverage": "detaillee",
+    "sources": [
+      "SRC-0008",
+      "SRC-0009",
+      "SRC-0034",
+      "SRC-0035",
+      "SRC-0022",
+      "SRC-0013",
+      "SRC-0014"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": "Toute l'Europe le décrit comme libéral sur le plan économique. Le programme met en avant la liberté (dont la capitalisation), une « réduction drastique des dépenses publiques », un « choc massif de dérégulation » et une « décentralisation radicale ».",
+    "priorities": [
+      "Âge légal de la retraite à 65 ans et capitalisation",
+      "Baisse des impôts de production",
+      "Maîtrise de la politique migratoire par référendum",
+      "Décentralisation"
+    ],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [
+      "Quel montant global d'économies, et sur quelles dépenses ?",
+      "Quel calendrier pour le relèvement de l'âge légal ?"
+    ],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "lucas-landy",
+    "name": "Benjamin Lucas-Landy",
+    "sortKey": "Lucas-Landy",
+    "party": "Sans parti indiqué",
+    "family": "Gauche",
+    "familyNote": null,
+    "status": "retiree",
+    "statusNote": "S'est retiré de la primaire de la gauche unitaire le 7 juillet 2026, selon Wikipedia.",
+    "announced": null,
+    "roles": null,
+    "programme": {
+      "status": "non_documente",
+      "title": null,
+      "date": null,
+      "note": "Aucun programme présidentiel analysé dans cette version.",
+      "sources": []
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0010"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": "2026-07-07",
+    "portrait": null
+  },
+  {
+    "id": "markovic",
+    "name": "Mira Markovic",
+    "sortKey": "Markovic",
+    "party": "Parti animaliste",
+    "family": "Non classé dans les sources consultées",
+    "familyNote": null,
+    "status": "declaree",
+    "statusNote": null,
+    "announced": null,
+    "roles": null,
+    "programme": {
+      "status": "non_documente",
+      "title": null,
+      "date": null,
+      "note": "Aucun programme présidentiel analysé dans cette version.",
+      "sources": []
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0008",
+      "SRC-0007"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "massard",
+    "name": "Lydie Massard",
+    "sortKey": "Massard",
+    "party": "Union démocratique bretonne",
+    "family": "Non classé dans les sources consultées",
+    "familyNote": null,
+    "status": "retiree",
+    "statusNote": "Retirée le 9 septembre 2026.",
+    "announced": null,
+    "roles": null,
+    "programme": {
+      "status": "non_documente",
+      "title": null,
+      "date": null,
+      "note": "Aucun programme présidentiel analysé dans cette version.",
+      "sources": []
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0008"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": "2026-09-09",
+    "portrait": null
+  },
+  {
+    "id": "mathieu",
+    "name": "Benoît Mathieu",
+    "sortKey": "Mathieu",
+    "party": "Sans parti indiqué",
+    "family": "Non classé dans les sources consultées",
+    "familyNote": null,
+    "status": "declaree",
+    "statusNote": null,
+    "announced": null,
+    "roles": "Ingénieur.",
+    "programme": {
+      "status": "non_documente",
+      "title": null,
+      "date": null,
+      "note": "Aucun programme présidentiel analysé dans cette version.",
+      "sources": []
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0008",
+      "SRC-0007"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "melenchon",
+    "name": "Jean-Luc Mélenchon",
+    "sortKey": "Mélenchon",
+    "party": "La France insoumise",
+    "family": "Gauche",
+    "familyNote": "Classé à gauche par Toute l'Europe ; les promoteurs de la primaire de la droite et du centre parlent d'« extrêmes » sans que les sources consultées détaillent ce classement.",
+    "status": "declaree",
+    "statusNote": "Soutenu par Les Écologistes après un vote des adhérents (67 % pour, du 10 au 13 décembre 2026) ; Marine Tondelier s'est retirée le 13 décembre.",
+    "announced": "2026-05-03",
+    "roles": "Candidat de La France insoumise ; quatrième candidature à l'élection présidentielle.",
+    "programme": {
+      "status": "publie",
+      "title": "L'Avenir en commun, le programme de la Nouvelle France",
+      "date": "2026-11-06",
+      "note": "212 pages, 1 069 mesures dont 238 nouvelles selon LFI.",
+      "sources": [
+        "SRC-0023",
+        "SRC-0024"
+      ]
+    },
+    "website": "https://melenchon2027.fr/",
+    "coverage": "detaillee",
+    "sources": [
+      "SRC-0008",
+      "SRC-0009",
+      "SRC-0023",
+      "SRC-0024",
+      "SRC-0016"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": "Le programme est structuré en six parties, de la « bifurcation écologique et sociale » à la fondation d'une 6e République et à « un monde ordonné ».",
+    "priorities": [
+      "Retraite à 60 ans",
+      "Smic à 1 700 € net",
+      "6e République",
+      "Planification écologique et sortie progressive du nucléaire"
+    ],
+    "record": [],
+    "evolutions": [
+      {
+        "topic": "Objectif climatique",
+        "before": "Réduction de 65 % des émissions de gaz à effet de serre d'ici 2030 (programme 2022).",
+        "after": "Même objectif d'ici 2033 (programme 2027).",
+        "beforeDate": "2022",
+        "afterDate": "2026-11-06",
+        "explanation": "Aucune explication relevée dans la source consultée.",
+        "sources": [
+          "SRC-0024"
+        ]
+      },
+      {
+        "topic": "100 % d'énergies renouvelables",
+        "before": "Horizon 2050 (programme 2022).",
+        "after": "« au plus tard en 2060 » (programme 2027).",
+        "beforeDate": "2022",
+        "afterDate": "2026-11-06",
+        "explanation": "Aucune explication relevée dans la source consultée.",
+        "sources": [
+          "SRC-0024"
+        ]
+      },
+      {
+        "topic": "Rapport aux règles européennes",
+        "before": "Le programme publié le 6 novembre 2026 assume « la confrontation avec les institutions européennes ».",
+        "after": "L'accord avec Les Écologistes du 13 décembre 2026 abandonne le mot « désobéissance » et privilégie clauses de sauvegarde et dérogations au cas par cas.",
+        "beforeDate": "2026-11-06",
+        "afterDate": "2026-12-13",
+        "explanation": "Évolution liée à l'accord de coalition, selon Toute l'Europe.",
+        "sources": [
+          "SRC-0016"
+        ]
+      }
+    ],
+    "analyses": [],
+    "openQuestions": [
+      "Aucun chiffrage global du programme n'a été trouvé dans les sources consultées.",
+      "Sur l'OTAN, la portée de l'accord avec Les Écologistes reste disputée entre les deux partis."
+    ],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "mikolajczak",
+    "name": "Antoine Mikolajczak",
+    "sortKey": "Mikolajczak",
+    "party": "Équinoxe",
+    "family": "Non classé dans les sources consultées",
+    "familyNote": null,
+    "status": "declaree",
+    "statusNote": null,
+    "announced": null,
+    "roles": null,
+    "programme": {
+      "status": "non_documente",
+      "title": null,
+      "date": null,
+      "note": "Aucun programme présidentiel analysé dans cette version.",
+      "sources": []
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0008",
+      "SRC-0007"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "mlekuz",
+    "name": "Manolo Mlekuz",
+    "sortKey": "Mlekuz",
+    "party": "Trajectoire",
+    "family": "Non classé dans les sources consultées",
+    "familyNote": null,
+    "status": "declaree",
+    "statusNote": null,
+    "announced": null,
+    "roles": null,
+    "programme": {
+      "status": "non_documente",
+      "title": null,
+      "date": null,
+      "note": "Aucun programme présidentiel analysé dans cette version.",
+      "sources": []
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0007"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "philippe",
+    "name": "Édouard Philippe",
+    "sortKey": "Philippe",
+    "party": "Horizons",
+    "family": "Centre",
+    "familyNote": "Classé au centre par Toute l'Europe et Public Sénat, qui notent qu'il cherche à rassembler une partie du centre et de la droite.",
+    "status": "declaree",
+    "statusNote": "Candidat depuis septembre 2024 (le 3 ou le 4 selon les sources). Refuse de participer à une primaire : « Je n'y participerai pas, point ».",
+    "announced": "2024-09-03",
+    "roles": "Président d'Horizons, maire du Havre, ancien Premier ministre.",
+    "programme": {
+      "status": "publie",
+      "title": "Le programme (18 thèmes, 264 questions-réponses)",
+      "date": "2026-11-30",
+      "note": "Publié par thèmes sur le site ; livre « Le Pari de la vérité » paru le 9 décembre 2026.",
+      "sources": [
+        "SRC-0025"
+      ]
+    },
+    "website": "https://www.edouardphilippe.fr/",
+    "coverage": "detaillee",
+    "sources": [
+      "SRC-0008",
+      "SRC-0009",
+      "SRC-0025",
+      "SRC-0026",
+      "SRC-0027",
+      "SRC-0017",
+      "SRC-0014"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": "Le programme est organisé autour de quatre blocs : l'ordre et la protection, une économie forte et des comptes en ordre, l'avenir des enfants et la qualité de vie, les grands défis de demain.",
+    "priorities": [
+      "Retraite à 65 ans et capitalisation collective",
+      "Règle d'or budgétaire et déficit sous 2,5 % du PIB",
+      "Baisse de 50 Md€ des impôts de production",
+      "Division par deux de l'immigration légale"
+    ],
+    "record": [
+      {
+        "text": "Ancien Premier ministre et maire du Havre (fonctions citées par les sources consultées ; bilan non documenté dans cette version).",
+        "sources": [
+          "SRC-0008"
+        ]
+      }
+    ],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [
+      "Quel calendrier précis pour passer à 65 ans ?",
+      "Comment se répartissent les « près de 150 milliards d'économies » mesure par mesure ?"
+    ],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "philippot",
+    "name": "Florian Philippot",
+    "sortKey": "Philippot",
+    "party": "Les Patriotes",
+    "family": "Non classé dans les sources consultées",
+    "familyNote": null,
+    "status": "declaree",
+    "statusNote": null,
+    "announced": "2026-05-09",
+    "roles": null,
+    "programme": {
+      "status": "non_documente",
+      "title": null,
+      "date": null,
+      "note": "Aucun programme présidentiel analysé dans cette version.",
+      "sources": []
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0008",
+      "SRC-0007",
+      "SRC-0010"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "pigasse",
+    "name": "Matthieu Pigasse",
+    "sortKey": "Pigasse",
+    "party": "Sans parti indiqué",
+    "family": "Gauche",
+    "familyNote": null,
+    "status": "potentielle",
+    "statusNote": "N'a pas exclu d'être candidat ; favorable à une alliance de la gauche.",
+    "announced": null,
+    "roles": null,
+    "programme": {
+      "status": "non_documente",
+      "title": null,
+      "date": null,
+      "note": "Aucun programme présidentiel analysé dans cette version.",
+      "sources": []
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0007"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "platret",
+    "name": "Gilles Platret",
+    "sortKey": "Platret",
+    "party": "Ex-Les Républicains",
+    "family": "Non classé dans les sources consultées",
+    "familyNote": null,
+    "status": "potentielle",
+    "statusNote": "Cité par LCP parmi les personnalités qui n'ont pas tranché.",
+    "announced": null,
+    "roles": "Maire de Chalon-sur-Saône.",
+    "programme": {
+      "status": "non_documente",
+      "title": null,
+      "date": null,
+      "note": "Aucun programme présidentiel analysé dans cette version.",
+      "sources": []
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0007"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "polony",
+    "name": "Natacha Polony",
+    "sortKey": "Polony",
+    "party": "Sans parti (société civile)",
+    "family": "Non classé dans les sources consultées",
+    "familyNote": null,
+    "status": "declaree",
+    "statusNote": null,
+    "announced": "2026-10-14",
+    "roles": "Journaliste et essayiste ; candidature annoncée sur France Inter.",
+    "programme": {
+      "status": "non_documente",
+      "title": null,
+      "date": null,
+      "note": "Aucun programme présidentiel analysé dans cette version.",
+      "sources": []
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0008",
+      "SRC-0007"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "retailleau",
+    "name": "Bruno Retailleau",
+    "sortKey": "Retailleau",
+    "party": "Les Républicains",
+    "family": "Droite",
+    "familyNote": null,
+    "status": "investie",
+    "statusNote": "Campagne lancée le 12 février 2026 ; désigné par les adhérents de LR le 19 avril 2026 (73,8 %). Son équipe participe aux discussions sur une primaire de la droite et du centre.",
+    "announced": "2026-02-12",
+    "roles": "Candidat désigné par les adhérents des Républicains.",
+    "programme": {
+      "status": "en_cours",
+      "title": "Le projet (3 ambitions, 19 thèmes, 144 mesures)",
+      "date": null,
+      "note": "Six thèmes sont encore marqués « À venir » : Justice, Sécurité, Culture, Santé, Tourisme, Écologie.",
+      "sources": [
+        "SRC-0030",
+        "SRC-0019"
+      ]
+    },
+    "website": "https://www.avecretailleau.fr/projet",
+    "coverage": "detaillee",
+    "sources": [
+      "SRC-0008",
+      "SRC-0009",
+      "SRC-0030",
+      "SRC-0031",
+      "SRC-0032",
+      "SRC-0033",
+      "SRC-0019",
+      "SRC-0013"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": "Le site présente un projet « radical parce que l'heure l'exige, sérieux parce que je serai prêt le premier jour », articulé autour de la souveraineté populaire (référendum), de la réduction du déficit et du travail.",
+    "priorities": [
+      "Référendum étendu à toute la matière législative",
+      "Réduction du déficit : 146 Md€",
+      "Départ à la retraite dès 63 ans, taux plein garanti à 65 ans",
+      "Maîtrise de l'immigration par quotas"
+    ],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [
+      "Les montants de la page « Comptes publics » ne se recoupent pas : quel est le détail de la trajectoire de 197 Md€ ?",
+      "Six thèmes du projet ne sont pas encore publiés."
+    ],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "riner",
+    "name": "Teddy Riner",
+    "sortKey": "Riner",
+    "party": "Sans parti (société civile)",
+    "family": "Non classé dans les sources consultées",
+    "familyNote": null,
+    "status": "declaree",
+    "statusNote": null,
+    "announced": "2026-11-09",
+    "roles": "Judoka, triple champion olympique en individuel ; candidature annoncée au Parisien (« ni de droite, ni de gauche »).",
+    "programme": {
+      "status": "non_documente",
+      "title": null,
+      "date": null,
+      "note": "Aucun programme présidentiel analysé dans cette version.",
+      "sources": []
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0008",
+      "SRC-0007"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "rohou",
+    "name": "Erwan Rohou",
+    "sortKey": "Rohou",
+    "party": "Mouvement écologiste indépendant",
+    "family": "Non classé dans les sources consultées",
+    "familyNote": null,
+    "status": "declaree",
+    "statusNote": null,
+    "announced": null,
+    "roles": null,
+    "programme": {
+      "status": "non_documente",
+      "title": null,
+      "date": null,
+      "note": "Aucun programme présidentiel analysé dans cette version.",
+      "sources": []
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0007"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "roussel",
+    "name": "Fabien Roussel",
+    "sortKey": "Roussel",
+    "party": "Parti communiste français",
+    "family": "Gauche",
+    "familyNote": null,
+    "status": "investie",
+    "statusNote": "Candidature validée par les adhérents du PCF le 6 septembre 2026 (72 %).",
+    "announced": "2026-09-06",
+    "roles": "Secrétaire national du PCF, maire de Saint-Amand-les-Eaux ; deuxième candidature consécutive.",
+    "programme": {
+      "status": "non_documente",
+      "title": null,
+      "date": null,
+      "note": "Aucun programme présidentiel analysé dans cette version.",
+      "sources": []
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0008",
+      "SRC-0009"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "ruffin",
+    "name": "François Ruffin",
+    "sortKey": "Ruffin",
+    "party": "Debout !",
+    "family": "Gauche",
+    "familyNote": null,
+    "status": "retiree",
+    "statusNote": "Candidat depuis mai 2026 ; retiré le 21 novembre 2026 en invoquant « l'impasse » ; ne soutient personne.",
+    "announced": null,
+    "roles": null,
+    "programme": {
+      "status": "non_documente",
+      "title": null,
+      "date": null,
+      "note": "Aucun programme présidentiel analysé dans cette version.",
+      "sources": []
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0008"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": "2026-11-21",
+    "portrait": null
+  },
+  {
+    "id": "tondelier",
+    "name": "Marine Tondelier",
+    "sortKey": "Tondelier",
+    "party": "Les Écologistes",
+    "family": "Écologistes",
+    "familyNote": null,
+    "status": "retiree",
+    "statusNote": "Désignée par les adhérents le 8 décembre 2025 (86 %) ; retirée le 13 décembre 2026 après le vote des adhérents (67 %) en faveur d'une candidature commune avec Jean-Luc Mélenchon. Programme « Pour une prospérité écologique » publié le 13 juillet 2026.",
+    "announced": null,
+    "roles": null,
+    "programme": {
+      "status": "non_documente",
+      "title": null,
+      "date": null,
+      "note": "Aucun programme présidentiel analysé dans cette version.",
+      "sources": []
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0008",
+      "SRC-0010",
+      "SRC-0015"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": "2026-12-13",
+    "portrait": null
+  },
+  {
+    "id": "villepin",
+    "name": "Dominique de Villepin",
+    "sortKey": "Villepin",
+    "party": "La France humaniste",
+    "family": "Positionnement transversal revendiqué",
+    "familyNote": "Toute l'Europe rapporte qu'il présente un « positionnement transversal » ; les sources consultées ne le rattachent pas à une famille.",
+    "status": "declaree",
+    "statusNote": null,
+    "announced": "2026-11-20",
+    "roles": "Ancien Premier ministre (2005-2007), fondateur de La France humaniste (juin 2025).",
+    "programme": {
+      "status": "publie",
+      "title": "Réussir à nouveau",
+      "date": "2026-11-20",
+      "note": "258 propositions en 25 chapitres ; pas de chiffrage global sur la page consultée.",
+      "sources": [
+        "SRC-0040",
+        "SRC-0015"
+      ]
+    },
+    "website": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+    "coverage": "detaillee",
+    "sources": [
+      "SRC-0008",
+      "SRC-0007",
+      "SRC-0040",
+      "SRC-0015"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": "Le programme est découpé en quatre parties : « Dire la vérité », « Redresser l'État », « Vivre ensemble », « Continuer la France ».",
+    "priorities": [
+      "Rétablissement de l'impôt sur la fortune",
+      "Simplification fiscale : de plus de 400 taxes à neuf impôts",
+      "Pacte de souveraineté européen"
+    ],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [
+      "Aucun chiffrage global ni source de financement sur la page consultée.",
+      "Quels âges et montants pour le système de retraite « à trois étages » ?"
+    ],
+    "withdrawn": null,
+    "portrait": null
+  },
+  {
+    "id": "wauquiez",
+    "name": "Laurent Wauquiez",
+    "sortKey": "Wauquiez",
+    "party": "Les Républicains",
+    "family": "Droite",
+    "familyNote": null,
+    "status": "retiree",
+    "statusNote": "S'est retiré après le vote des adhérents LR et a soutenu Édouard Philippe (1er juillet 2026), selon Wikipedia.",
+    "announced": null,
+    "roles": null,
+    "programme": {
+      "status": "non_documente",
+      "title": null,
+      "date": null,
+      "note": "Aucun programme présidentiel analysé dans cette version.",
+      "sources": []
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0010"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": "2026-07-01",
+    "portrait": null
+  },
+  {
+    "id": "zemmour",
+    "name": "Éric Zemmour",
+    "sortKey": "Zemmour",
+    "party": "Reconquête",
+    "family": "Droite / extrême droite selon les sources",
+    "familyNote": "Toute l'Europe le présente dans le bloc « droite » ; Public Sénat le range à l'extrême droite ; un participant aux discussions sur la primaire le dit exclu car d'extrême droite.",
+    "status": "declaree",
+    "statusNote": "Officialisation sur TF1 le 10 novembre 2026 selon Toute l'Europe ; Wikipedia indique le 17 septembre 2026. Date à recouper.",
+    "announced": "2026-11-10",
+    "roles": "Président de Reconquête ; deuxième candidature.",
+    "programme": {
+      "status": "non_documente",
+      "title": null,
+      "date": null,
+      "note": "Aucun programme présidentiel analysé dans cette version.",
+      "sources": []
+    },
+    "website": null,
+    "coverage": "essentielle",
+    "sources": [
+      "SRC-0008",
+      "SRC-0009",
+      "SRC-0013",
+      "SRC-0010"
+    ],
+    "verified": "2026-12-14",
+    "philosophy": null,
+    "priorities": [],
+    "record": [],
+    "evolutions": [],
+    "analyses": [],
+    "openQuestions": [],
+    "withdrawn": null,
+    "portrait": null
+  }
+]

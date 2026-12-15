@@ -1,0 +1,81 @@
+import { Note, Section } from "@/components/ui";
+import { useApp } from "@/state/app";
+import { frDate } from "@/lib/format";
+
+const TYPE: Record<string, string> = { creation: "Création", ajout: "Ajout", mise_a_jour: "Mise à jour", correction: "Correction", retrait: "Retrait" };
+
+export function Journal() {
+  const { store } = useApp();
+  const log = [...store.changelog].sort((a, b) => b.date.localeCompare(a.date));
+  return (
+    <Section id="journal" title="Journal des mises à jour" lead={<p>Le site ne se met pas à jour automatiquement. Chaque modification des données est datée et décrite ici ; une information corrigée n'est pas effacée en silence.</p>}>
+      <ol className="space-y-4">
+        {log.map((c) => (
+          <li key={c.date + c.title} className="card p-5 md:px-7">
+            <p className="eyebrow"><time dateTime={c.date}>{frDate(c.date)}</time> · {TYPE[c.type]}</p>
+            <h3 className="mt-1 font-serif text-xl font-medium">{c.title}</h3>
+            <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-ink2">{c.details.map((d) => <li key={d}>{d}</li>)}</ul>
+            <p className="mt-2 text-xs text-muted">Fichiers concernés : {c.affected.join(", ")}.</p>
+          </li>
+        ))}
+      </ol>
+      <div className="mt-4"><Note>Pour actualiser : relancer la recherche, modifier les fichiers du dossier « data », exécuter « npm run refresh » puis « npm run validate », ajouter une entrée à ce journal et republier. La procédure complète figure dans le fichier README du projet.</Note></div>
+    </Section>
+  );
+}
+
+export function Method() {
+  const { store } = useApp();
+  const n = store.candidates.length, det = store.detailed.length;
+  const covered = [
+    ["Calendrier et règles du scrutin", "Vérifié sur des sources officielles et la presse spécialisée."],
+    ["Recensement des candidatures", `${n} candidatures avec statut, date et sources ; plusieurs dates divergent selon les sources et sont signalées.`],
+    ["Programmes", `${det} candidats avec des éléments de programme lus à la source ; ${store.proposals.length} propositions phares et ${store.questions.reduce((a, q) => a + q.positions.length, 0)} positions.`],
+    ["Indicateurs", `${store.indicators.length} indicateurs issus de l'Insee, d'Eurostat, du COR, de la Cour des comptes, du SSMSI, du Citepa.`],
+    ["Sondages", `${store.polling.polls.length} tableaux issus de quatre enquêtes ; deux lues dans leur notice d'origine.`],
+  ];
+  const missing = [
+    `Programmes des ${store.active.length - det} autres candidatures recensées (fiches essentielles uniquement).`,
+    "Chiffrages indépendants des programmes : aucun trouvé à ce jour.",
+    "Rubriques de vérification de la presse : non accessibles ; les recoupements sont ceux de l'observatoire.",
+    "Votes passés, déclarations d'intérêts et de patrimoine, financement des campagnes.",
+    "Portraits des candidats : aucune photographie sous licence vérifiée.",
+    "Indicateurs d'éducation, de défense, de prix du logement et de l'énergie ; dépense publique par fonction ; comparaisons avec le Royaume-Uni.",
+    "Articles 88-1 et 89 de la Constitution : non relus dans le texte.",
+    "Copies archivées des sources et contrôle automatique des liens : non réalisables depuis l'environnement de fabrication.",
+    "Historique complet des sondages et notices de la Commission des sondages.",
+  ];
+  return (
+    <Section id="methode" title="Méthode et couverture" lead={<p>Comment ce site est fait, ce qu'il couvre, et ce qui lui manque encore.</p>}>
+      <div className="grid gap-8 lg:grid-cols-2">
+        <div>
+          <h3 className="font-serif text-xl font-medium">Les règles suivies</h3>
+          <ul className="mt-3 space-y-2.5 text-[0.95rem] text-ink2">
+            <li><strong className="text-ink">Rien n'est inventé.</strong> Chaque chiffre, citation ou position renvoie à un document ouvert et lu le {frDate(store.lastUpdate)}.</li>
+            <li><strong className="text-ink">Les mêmes rubriques pour tous.</strong> Chaque proposition est décrite avec les mêmes huit champs, chaque candidat avec la même fiche.</li>
+            <li><strong className="text-ink">Les manques sont écrits.</strong> « Aucune position documentée à ce jour » signifie que rien n'a pu être lu, pas que le candidat n'a pas d'avis.</li>
+            <li><strong className="text-ink">Pas de déduction.</strong> La position d'un candidat n'est jamais tirée de l'étiquette de son parti.</li>
+            <li><strong className="text-ink">Pas de note.</strong> Ni classement, ni score de crédibilité, ni pourcentage de faisabilité, ni pronostic.</li>
+            <li><strong className="text-ink">Faits, promesses et analyses sont séparés.</strong> Les chiffres des candidats sont signalés comme tels ; les analyses de l'observatoire aussi.</li>
+            <li><strong className="text-ink">Ordre alphabétique.</strong> Aucun candidat n'est mis en avant par la mise en page.</li>
+          </ul>
+          <h3 className="mt-8 font-serif text-xl font-medium">Les cinq statuts de candidature</h3>
+          <dl className="mt-3 space-y-2 text-sm text-ink2">
+            <div><dt className="inline font-medium text-ink">Validée par le Conseil constitutionnel : </dt><dd className="inline">figure sur la liste officielle. Aucune avant mars 2027.</dd></div>
+            <div><dt className="inline font-medium text-ink">Déclarée : </dt><dd className="inline">la personne a annoncé publiquement sa candidature.</dd></div>
+            <div><dt className="inline font-medium text-ink">Investie par un parti : </dt><dd className="inline">désignée par un vote ou une instance de son parti.</dd></div>
+            <div><dt className="inline font-medium text-ink">Potentielle : </dt><dd className="inline">évoquée par la presse ou par l'intéressé, sans annonce formelle.</dd></div>
+            <div><dt className="inline font-medium text-ink">Retirée : </dt><dd className="inline">candidature abandonnée ; la fiche est conservée avec sa date.</dd></div>
+          </dl>
+        </div>
+        <div>
+          <h3 className="font-serif text-xl font-medium">Ce qui est couvert</h3>
+          <dl className="mt-3 divide-y divide-line border-y border-line">{covered.map(([k, v]) => <div key={k} className="py-2.5"><dt className="text-sm font-medium">{k}</dt><dd className="text-sm text-ink2">{v}</dd></div>)}</dl>
+          <h3 className="mt-8 font-serif text-xl font-medium">Ce qui manque encore</h3>
+          <ul className="mt-3 list-disc space-y-1.5 pl-5 text-sm text-ink2">{missing.map((m) => <li key={m}>{m}</li>)}</ul>
+        </div>
+      </div>
+      <div className="mt-6"><Note>Une erreur, une source à ajouter ? Les données sont de simples fichiers JSON, exportables depuis le registre des sources. Le rapport de couverture complet et le journal de recherche sont livrés avec le projet (dossier « research »).</Note></div>
+    </Section>
+  );
+}
