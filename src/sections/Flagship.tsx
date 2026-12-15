@@ -23,12 +23,12 @@ export function ProposalCard({ p, index }: { p: Proposal; index?: number }) {
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div className="min-w-0">
           <p className="eyebrow">{index != null ? `${index + 1} · ` : ""}{store.themeLabel(p.theme)} · {TYPE_LABEL[p.type] ?? p.type} · {p.id}</p>
-          <h3 className="mt-1 font-serif text-2xl font-medium leading-snug">{p.title}</h3>
+          <h3 className="mt-1 font-serif text-2xl font-bold leading-snug">{p.title}</h3>
         </div>
         <BookmarkButton kind="proposition" id={p.id} label={p.title} />
       </div>
       <p className="prose-fr mt-3">{p.short}</p>
-      <div className="mt-3 flex flex-wrap gap-1.5">{p.markers.map((m) => <span key={m} className="tag tag-ochre">{MARKER_LABEL[m]}</span>)}</div>
+      <div className="mt-3 flex flex-wrap gap-1.5">{p.markers.map((m) => <span key={m} className="tag tag-warn">{MARKER_LABEL[m]}</span>)}</div>
       <dl className="mt-6 grid gap-x-8 gap-y-5 md:grid-cols-2">
         <Field label="Ce qui est proposé">{p.what}</Field>
         <Field label="Le problème visé, selon le candidat">{p.problem}</Field>

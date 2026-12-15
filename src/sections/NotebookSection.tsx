@@ -37,7 +37,7 @@ export function NotebookSection() {
         <button type="button" className="btn btn-sm" disabled={isEmpty} onClick={() => exportFile("france2027-carnet.json", JSON.stringify(nb, null, 2), "application/json").then((r) => toast(EXPORT_MESSAGE[r]))}><Download size={15} aria-hidden="true" /> JSON</button>
         <button type="button" className="btn btn-sm" onClick={() => setImporting((v) => !v)}><Upload size={15} aria-hidden="true" /> Importer</button>
       </>}>
-      {!persistent && <div className="mb-5"><Note tone="ochre">Le stockage local est indisponible dans ce navigateur ou ce mode d'affichage : votre carnet fonctionne, mais il sera perdu à la fermeture de la page. Exportez-le pour le conserver.</Note></div>}
+      {!persistent && <div className="mb-5"><Note tone="warn">Le stockage local est indisponible dans ce navigateur ou ce mode d'affichage : votre carnet fonctionne, mais il sera perdu à la fermeture de la page. Exportez-le pour le conserver.</Note></div>}
       {importing && (
         <div className="card mb-5 p-4"><label className="label" htmlFor="import-carnet">Collez ici le contenu d'un carnet exporté en JSON</label>
           <textarea id="import-carnet" className="input mt-1 h-28 font-mono text-xs" value={raw} onChange={(e) => setRaw(e.target.value)} />
@@ -46,7 +46,7 @@ export function NotebookSection() {
       )}
       <div className="grid gap-8 lg:grid-cols-2">
         <div>
-          <h3 className="font-serif text-xl font-medium">Fiches gardées</h3>
+          <h3 className="font-serif text-xl font-bold">Fiches gardées</h3>
           {nb.bookmarks.length === 0 ? <div className="mt-3"><Empty>Rien pour l'instant. Le bouton « Garder » figure sur les fiches des candidats, des propositions, des questions, des indicateurs et des sources.</Empty></div> : (
             (Object.keys(KIND) as Bookmark["kind"][]).map((k) => {
               const bs = nb.bookmarks.filter((b) => b.kind === k);
@@ -56,7 +56,7 @@ export function NotebookSection() {
                   <ul className="mt-1 space-y-2">{bs.map((b) => (
                     <li key={b.id} className="card p-3">
                       <div className="flex items-start justify-between gap-2">
-                        <button type="button" className="text-left text-sm font-medium hover:text-accent" onClick={() => open(b)}>{label(b) ?? b.id}</button>
+                        <button type="button" className="text-left text-sm font-medium hover:underline underline-offset-4" onClick={() => open(b)}>{label(b) ?? b.id}</button>
                         <button type="button" className="btn btn-sm btn-ghost shrink-0" aria-label={`Retirer ${label(b) ?? b.id} du carnet`} onClick={() => updateNb((n) => toggleBookmark(n, b.kind, b.id, label(b) ?? b.id))}><Trash2 size={14} aria-hidden="true" /></button>
                       </div>
                       <label className="sr-only" htmlFor={`note-${b.kind}-${b.id}`}>Note personnelle</label>
@@ -67,29 +67,29 @@ export function NotebookSection() {
               );
             })
           )}
-          <h3 className="mt-8 font-serif text-xl font-medium">Mes avis sur les propositions</h3>
+          <h3 className="mt-8 font-serif text-xl font-bold">Mes avis sur les propositions</h3>
           {stances.length === 0 ? <div className="mt-3"><Empty>Aucun avis enregistré. Les boutons « Plutôt d'accord », « Plutôt pas d'accord » et « À creuser » figurent sous chaque proposition phare.</Empty></div> : (
             <ul className="mt-3 divide-y divide-line border-y border-line">{stances.map(([id, s]) => { const p = store.proposal(id); return (
               <li key={id} className="flex flex-wrap items-center justify-between gap-2 py-2.5 text-sm">
-                <button type="button" className="min-w-0 text-left hover:text-accent" onClick={() => go("propositions", { kind: "proposition", id })}>{p?.title ?? id}<span className="block text-xs text-muted">{store.candidate(p?.candidate ?? "")?.name}</span></button>
+                <button type="button" className="min-w-0 text-left hover:underline underline-offset-4" onClick={() => go("propositions", { kind: "proposition", id })}>{p?.title ?? id}<span className="block text-xs text-muted">{store.candidate(p?.candidate ?? "")?.name}</span></button>
                 <span className="flex items-center gap-1"><span className="tag">{STANCE_LABEL[s]}</span><button type="button" className="btn btn-sm btn-ghost" aria-label="Retirer cet avis" onClick={() => updateNb((n) => setStance(n, id, null, p?.title ?? id))}><Trash2 size={14} aria-hidden="true" /></button></span>
               </li>); })}</ul>
           )}
           <p className="mt-2 text-xs text-muted">Ces avis ne servent à aucun calcul : le site ne déduit ni proximité ni recommandation de vote.</p>
         </div>
         <div>
-          <h3 className="font-serif text-xl font-medium">Les thèmes qui comptent pour moi</h3>
+          <h3 className="font-serif text-xl font-bold">Les thèmes qui comptent pour moi</h3>
           <div className="mt-3 flex flex-wrap gap-1.5">{store.themes.themes.map((t) => <button key={t.id} type="button" className="btn btn-sm" aria-pressed={nb.themes.includes(t.id)} onClick={() => updateNb((n) => toggleTheme(n, t.id, t.label))}>{t.label}</button>)}</div>
-          <h3 className="mt-8 font-serif text-xl font-medium">Mes questions ouvertes</h3>
+          <h3 className="mt-8 font-serif text-xl font-bold">Mes questions ouvertes</h3>
           <form className="mt-3 flex gap-2" onSubmit={(e) => { e.preventDefault(); updateNb((n) => addQuestion(n, q)); setQ(""); }}>
             <label className="sr-only" htmlFor="nouvelle-question">Nouvelle question</label>
             <input id="nouvelle-question" className="input" placeholder="Ce que je voudrais encore comprendre" value={q} onChange={(e) => setQ(e.target.value)} />
             <button type="submit" className="btn btn-primary shrink-0" disabled={!q.trim()}>Ajouter</button>
           </form>
           {nb.openQuestions.length > 0 && <ul className="mt-3 divide-y divide-line border-y border-line">{nb.openQuestions.map((x) => <li key={x.id} className="flex items-start justify-between gap-2 py-2.5 text-sm"><span>{x.text}<span className="block text-xs text-muted">{frDate(x.at.slice(0, 10))}</span></span><button type="button" className="btn btn-sm btn-ghost shrink-0" aria-label="Supprimer cette question" onClick={() => updateNb((n) => removeQuestion(n, x.id))}><Trash2 size={14} aria-hidden="true" /></button></li>)}</ul>}
-          <h3 className="mt-8 font-serif text-xl font-medium">Historique de ma réflexion</h3>
+          <h3 className="mt-8 font-serif text-xl font-bold">Historique de ma réflexion</h3>
           {nb.history.length === 0 ? <div className="mt-3"><Empty>L'historique se remplit à mesure que vous gardez des fiches ou changez d'avis.</Empty></div> : (
-            <ol className="mt-3 max-h-72 space-y-1.5 overflow-y-auto border-l border-linestrong pl-4 text-sm">{nb.history.map((h, i) => <li key={h.at + i}><time className="num text-xs text-muted" dateTime={h.at}>{frDate(h.at.slice(0, 10), true)} à {new Date(h.at).toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" })}</time><span className="block text-ink2">{h.text}</span></li>)}</ol>
+            <ol className="mt-3 max-h-72 space-y-1.5 overflow-y-auto border-l border-line-strong pl-4 text-sm">{nb.history.map((h, i) => <li key={h.at + i}><time className="num text-xs text-muted" dateTime={h.at}>{frDate(h.at.slice(0, 10), true)} à {new Date(h.at).toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" })}</time><span className="block text-ink-2">{h.text}</span></li>)}</ol>
           )}
           <div className="no-print mt-8 border-t border-line pt-4">
             {confirm ? <p className="flex flex-wrap items-center gap-2 text-sm">Effacer tout le carnet ? <button type="button" className="btn btn-sm btn-primary" onClick={() => { updateNb(() => EMPTY); setConfirm(false); toast("Carnet effacé."); }}>Oui, tout effacer</button><button type="button" className="btn btn-sm" onClick={() => setConfirm(false)}>Annuler</button></p>

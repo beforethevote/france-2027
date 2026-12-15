@@ -15,23 +15,23 @@ export function Hero() {
   ] as const;
   return (
     <header id="haut" className="pb-10 pt-8 md:pb-14 md:pt-14">
-      <p className="eyebrow">Élection présidentielle française · 18 avril et 2 mai 2027</p>
-      <h1 className="mt-3 max-w-4xl font-serif text-[2.6rem] font-medium leading-[1.04] tracking-tight md:text-7xl">Comprendre avant de choisir.</h1>
+      <p className="kicker">Élection présidentielle française · 18 avril et 2 mai 2027</p>
+      <h1 className="t-display mt-3 max-w-4xl tracking-tight">Comprendre avant de choisir.</h1>
       <p className="prose-fr mt-5">
         France 2027 rassemble ce que l'on sait des candidatures, des programmes et de l'état du pays. Chaque information renvoie à sa source.
         Quand une information manque, c'est écrit. Le site ne note personne et ne recommande aucun vote.
       </p>
-      <div className="mt-8 grid gap-px overflow-hidden rounded-md border border-line bg-line md:grid-cols-[1.1fr_2fr]">
+      <div className="mt-8 grid gap-px overflow-hidden border-y border-ink bg-line md:grid-cols-[1.1fr_2fr]">
         <div className="bg-surface p-5 md:p-6">
           <p className="label flex items-center gap-1.5"><CalendarDays size={14} aria-hidden="true" /> Premier tour</p>
-          <p className="num mt-2 font-serif text-6xl font-medium leading-none md:text-7xl">{days > 0 ? `J−${frNumber(days)}` : "Jour J"}</p>
-          <p className="mt-2 text-sm text-ink2">Dimanche {frDate(store.election.firstRound)}. Second tour le {frDate(store.election.secondRound)}.</p>
+          <p className="figure mt-2">{days > 0 ? `J−${frNumber(days)}` : "Jour J"}</p>
+          <p className="mt-2 text-sm text-ink-2">Dimanche {frDate(store.election.firstRound)}. Second tour le {frDate(store.election.secondRound)}.</p>
           <div className="mt-3"><Cites ids={store.election.datesSources} label={null} /></div>
         </div>
         <dl className="grid grid-cols-2 gap-px bg-line">
           {counts.map(([v, label, note]) => (
             <div key={label} className="bg-surface p-5 md:p-6">
-              <dd className="num font-serif text-4xl font-medium leading-none">{v}</dd>
+              <dd className="num font-serif text-4xl font-bold leading-none">{v}</dd>
               <dt className="mt-2 text-sm font-medium">candidatures {label}</dt>
               <p className="mt-1 text-xs text-muted">{note}</p>
             </div>
@@ -40,7 +40,7 @@ export function Hero() {
       </div>
       <p className="mt-4 text-sm text-muted">
         Dernière mise à jour des données : {frDate(store.lastUpdate)} · {store.sources.length} sources consultées · {store.proposals.length} propositions documentées · {store.questions.reduce((a, q) => a + q.positions.length, 0)} positions sourcées.
-        Mise à jour chaque vendredi, après relecture des sources ; rien ne change automatiquement. Voir le <a className="underline" href="#journal">journal des mises à jour</a>.
+        Mise à jour chaque vendredi, après relecture des sources ; rien ne change automatiquement. Voir le <a className="link" href="#journal">journal des mises à jour</a>.
       </p>
     </header>
   );
@@ -56,7 +56,7 @@ export function Overview() {
     <Section id="apercu" letter="A" title="Vue d'ensemble" lead={<p>Où en est la campagne, ce qui vient ensuite, et comment se déroule le scrutin.</p>}>
       <div className="grid gap-10 lg:grid-cols-2">
         <div>
-          <h3 className="font-serif text-xl font-medium">Derniers faits marquants</h3>
+          <h3 className="font-serif text-xl font-bold">Derniers faits marquants</h3>
           <ol className="mt-4 space-y-4">
             {recent.map((e) => (
               <li key={e.id} className="grid grid-cols-[5.5rem_1fr] gap-3">
@@ -69,10 +69,10 @@ export function Overview() {
               </li>
             ))}
           </ol>
-          <a href="#historique" className="mt-4 inline-flex items-center gap-1 text-sm text-accent hover:underline">Toute la chronologie <ArrowRight size={14} aria-hidden="true" /></a>
+          <a href="#historique" className="mt-4 inline-flex items-center gap-1 text-sm link">Toute la chronologie <ArrowRight size={14} aria-hidden="true" /></a>
         </div>
         <div>
-          <h3 className="font-serif text-xl font-medium">Prochaines échéances</h3>
+          <h3 className="font-serif text-xl font-bold">Prochaines échéances</h3>
           <ol className="mt-4 space-y-4">
             {next.map((m) => (
               <li key={m.date + m.label} className="grid grid-cols-[5.5rem_1fr] gap-3">
@@ -87,17 +87,17 @@ export function Overview() {
           <p className="mt-4 text-xs text-muted">{store.election.datesNote}</p>
         </div>
       </div>
-      <h3 className="mt-12 font-serif text-xl font-medium">Comment se déroule l'élection</h3>
+      <h3 className="mt-12 font-serif text-xl font-bold">Comment se déroule l'élection</h3>
       <div className="mt-4 grid gap-px overflow-hidden rounded-md border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
         {store.election.howItWorks.map((h) => (
           <article key={h.title} className="flex flex-col gap-2 bg-surface p-5">
             <h4 className="font-medium">{h.title}</h4>
-            <p className="text-sm text-ink2">{h.text}</p>
+            <p className="text-sm text-ink-2">{h.text}</p>
             <div className="mt-auto pt-2"><Cites ids={h.sources} label={null} /></div>
           </article>
         ))}
       </div>
-      <p className="mt-6 text-sm text-ink2">
+      <p className="mt-6 text-sm text-ink-2">
         Candidatures retirées récemment : {store.candidates.filter((c) => c.withdrawn).sort((a, b) => (b.withdrawn ?? "").localeCompare(a.withdrawn ?? "")).slice(0, 3).map((c, i) => <span key={c.id}>{i > 0 && ", "}<CandidateName id={c.id} /> ({frDate(c.withdrawn, true)})</span>)}.
       </p>
     </Section>

@@ -1,18 +1,18 @@
 import { useEffect, useRef, type ReactNode } from "react";
 import { Bookmark, BookmarkCheck, X } from "lucide-react";
 import { useApp } from "@/state/app";
-import { frDate, initials, STATUS_LABEL, STATUS_SHORT } from "@/lib/format";
+import { frDate, initials, NO_POSITION, STATUS_LABEL, STATUS_SHORT } from "@/lib/format";
 import { isBookmarked, toggleBookmark, type Bookmark as Bm } from "@/lib/notebook";
 import type { Candidate, Status } from "@/types/schemas";
 
 export function Section({ id, letter, title, lead, children, aside }: { id: string; letter?: string; title: string; lead?: ReactNode; children: ReactNode; aside?: ReactNode }) {
   return (
-    <section id={id} aria-labelledby={`${id}-titre`} className="border-t border-line py-12 md:py-16">
+    <section id={id} aria-labelledby={`${id}-titre`} className="rule-double py-10 md:py-14">
       <header className="mb-8 flex flex-wrap items-end justify-between gap-4">
         <div className="max-w-3xl">
-          {letter && <p className="eyebrow">Partie {letter}</p>}
-          <h2 id={`${id}-titre`} className="mt-1 font-serif text-3xl font-medium leading-tight md:text-4xl">
-            <a href={`#${id}`} className="hover:underline decoration-line-strong underline-offset-4">{title}</a>
+          {letter && <p className="kicker">Partie {letter}</p>}
+          <h2 id={`${id}-titre`} className="t-h2 mt-1">
+            <a href={`#${id}`} className="decoration-line-strong decoration-1 underline-offset-4 hover:underline">{title}</a>
           </h2>
           {lead && <div className="prose-fr mt-3">{lead}</div>}
         </div>
@@ -46,14 +46,14 @@ export function Cites({ ids, showId, label = "Sources" }: { ids: string[]; showI
 }
 
 export function StatusBadge({ status, long = false }: { status: Status; long?: boolean }) {
-  const cls = status === "retiree" ? "tag line-through decoration-1" : status === "potentielle" ? "tag border border-dashed border-linestrong bg-transparent" : "tag tag-accent";
+  const cls = status === "retiree" ? "tag line-through decoration-1" : status === "potentielle" ? "tag border border-dashed border-line-strong bg-transparent" : "tag tag-accent";
   return <span className={cls} title={STATUS_LABEL[status]}>{long ? STATUS_LABEL[status] : STATUS_SHORT[status]}</span>;
 }
 
 /** Monogramme neutre : aucun portrait sous licence vérifiée n'est disponible dans cette version. */
 export function Avatar({ c, size = 40 }: { c: Candidate; size?: number }) {
   return (
-    <span aria-hidden="true" className="inline-flex shrink-0 items-center justify-center rounded-full border border-linestrong bg-surface2 font-serif text-ink2" style={{ width: size, height: size, fontSize: size * 0.36 }}>
+    <span aria-hidden="true" className="inline-flex shrink-0 items-center justify-center rounded-full border border-ink bg-paper font-sans font-bold text-ink" style={{ width: size, height: size, fontSize: size * 0.34 }}>
       {initials(c.name)}
     </span>
   );
@@ -64,7 +64,7 @@ export function CandidateName({ id, withParty = false }: { id: string; withParty
   const c = store.candidate(id);
   if (!c) return <span>{id}</span>;
   return (
-    <button type="button" onClick={() => openCandidate(id)} className="text-left font-medium underline decoration-line-strong decoration-1 underline-offset-4 hover:decoration-accent">
+    <button type="button" onClick={() => openCandidate(id)} className="link text-left font-semibold">
       {c.name}{withParty && c.party ? <span className="font-normal text-muted"> · {c.party}</span> : null}
     </button>
   );
@@ -75,14 +75,14 @@ export function Verified({ date }: { date: string }) {
 }
 
 export function Empty({ children }: { children: ReactNode }) {
-  return <div className="rounded border border-dashed border-linestrong p-6 text-sm text-muted">{children}</div>;
+  return <div className="border border-dashed border-line-strong p-6 text-sm text-muted">{children}</div>;
 }
 
 export function Field({ label, children }: { label: string; children: ReactNode }) {
   return (
     <div>
       <dt className="label">{label}</dt>
-      <dd className="mt-1 text-[0.95rem] text-ink2">{children}</dd>
+      <dd className="mt-1 text-[0.95rem] text-ink-2">{children}</dd>
     </div>
   );
 }
@@ -136,11 +136,11 @@ export function Drawer({ open, onClose, title, eyebrow, children, wide = false }
   return (
     <div className="fixed inset-0 z-50 flex items-end justify-end md:items-stretch" role="dialog" aria-modal="true" aria-label={title}>
       <button type="button" aria-label="Fermer" className="absolute inset-0 cursor-default bg-black/40" onClick={onClose} tabIndex={-1} />
-      <div ref={ref} tabIndex={-1} className={`relative flex max-h-[92dvh] w-full flex-col overflow-hidden rounded-t-xl border border-line bg-paper shadow-[var(--shadow)] outline-none md:max-h-none md:rounded-none md:border-y-0 md:border-r-0 ${wide ? "md:max-w-3xl" : "md:max-w-xl"}`}>
+      <div ref={ref} tabIndex={-1} className={`relative flex max-h-[92dvh] w-full flex-col overflow-hidden rounded-t-xl border border-line bg-paper outline-none md:max-h-none md:rounded-none md:border-y-0 md:border-r-0 ${wide ? "md:max-w-3xl" : "md:max-w-xl"}`}>
         <div className="flex items-start justify-between gap-4 border-b border-line px-5 py-4 md:px-7">
           <div className="min-w-0">
             {eyebrow && <p className="eyebrow">{eyebrow}</p>}
-            <h2 className="mt-0.5 font-serif text-xl font-medium leading-snug md:text-2xl">{title}</h2>
+            <h2 className="mt-0.5 font-serif text-xl font-bold leading-snug md:text-2xl">{title}</h2>
           </div>
           <button type="button" className="btn btn-sm btn-ghost shrink-0" onClick={onClose} aria-label="Fermer le panneau"><X size={18} aria-hidden="true" /></button>
         </div>
@@ -150,6 +150,11 @@ export function Drawer({ open, onClose, title, eyebrow, children, wide = false }
   );
 }
 
-export function Note({ children, tone = "neutral" }: { children: ReactNode; tone?: "neutral" | "ochre" }) {
-  return <div className={`rounded border-l-2 px-4 py-3 text-sm ${tone === "ochre" ? "border-ochre bg-ochresoft text-ink" : "border-linestrong bg-surface2 text-ink2"}`}>{children}</div>;
+export function Note({ children, tone = "neutral" }: { children: ReactNode; tone?: "neutral" | "warn" }) {
+  return <div className={`border-l-2 px-4 py-3 text-sm ${tone === "warn" ? "border-warn bg-warn-soft text-ink" : "border-line-strong bg-surface-2 text-ink-2"}`}>{children}</div>;
+}
+
+/** « Aucune position documentée à ce jour. » sur la hachure : la seule façon de montrer un manque (D-14). */
+export function NoPosition({ className = "" }: { className?: string }) {
+  return <p className={`hatch px-2 py-1.5 text-sm ${className}`}><span className="px-1.5 py-0.5 font-semibold text-ink-2">{NO_POSITION}</span></p>;
 }

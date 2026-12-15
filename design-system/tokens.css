@@ -1,0 +1,212 @@
+/* GÉNÉRÉ par scripts/build-tokens.ts depuis design-system/tokens.json. Ne pas modifier à la main : npm run tokens */
+
+:root {
+  --paper: #FFFFFF;
+  --surface: #FFFFFF;
+  --surface-2: #F1F1EF;
+  --ink: #121212;
+  --ink-2: #333333;
+  --muted: #666666;
+  --line: #DCDCDC;
+  --line-strong: #8A8A87;
+  --hatch: #B9B9B9;
+  --accent: #121212;
+  --accent-ink: #FFFFFF;
+  --accent-soft: #F1F1EF;
+  --edition: #C8102E;
+  --edition-ink: #FFFFFF;
+  --ok: #1D6B45;
+  --warn: #8A5A00;
+  --warn-soft: #F6EEDC;
+  --err: #B3261E;
+  --data-1: #DCEBF0;
+  --data-2: #A9CFDC;
+  --data-3: #6AA8BF;
+  --data-4: #2F7A99;
+  --data-5: #0B4F6C;
+  --ff-serif: Spectral, "Iowan Old Style", Georgia, serif;
+  --ff-sans: "Hanken Grotesk Variable", "Hanken Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --ff-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --r-none: 0;
+  --r-sm: 2px;
+  --r-full: 9999px;
+  --rule-hair: 1px;
+  --rule-thick: 4px;
+  --rule-gap: 3px;
+  --motion-fast: 150ms;
+  --motion-base: 200ms;
+  --motion-story: 1000ms;
+  --motion-ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --motion-ease-story: cubic-bezier(0.3, 0.7, 0.2, 1);
+  --motion-reveal: 14px;
+  --layout-measure: 68ch;
+  --layout-page: 76rem;
+  --text-display-size: 2.5rem;
+  --text-display-lh: 1.05;
+  --text-h1-size: 2.125rem;
+  --text-h1-lh: 1.08;
+  --text-h2-size: 1.75rem;
+  --text-h2-lh: 1.12;
+  --text-h3-size: 1.3125rem;
+  --text-h3-lh: 1.2;
+  --text-lede-size: 1.1875rem;
+  --text-lede-lh: 1.5;
+  --text-body-size: 1.0625rem;
+  --text-body-lh: 1.6;
+  --text-figure-size: 2.75rem;
+  --text-figure-lh: 1;
+  --text-ui-size: 0.9375rem;
+  --text-ui-lh: 1.45;
+  --text-label-size: 0.8125rem;
+  --text-label-lh: 1.4;
+}
+@media (min-width: 640px) {
+  :root {
+    --text-display-size: 4.75rem;
+    --text-h1-size: 3.25rem;
+    --text-h2-size: 2.25rem;
+    --text-h3-size: 1.5rem;
+    --text-lede-size: 1.3125rem;
+    --text-body-size: 1.125rem;
+    --text-figure-size: 5rem;
+    --text-ui-size: 0.9375rem;
+    --text-label-size: 0.8125rem;
+  }
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #121212;
+    --surface: #171717;
+    --surface-2: #1F1F1F;
+    --ink: #F2F2F0;
+    --ink-2: #CFCFCC;
+    --muted: #9A9A97;
+    --line: #333333;
+    --line-strong: #6E6E6B;
+    --hatch: #555555;
+    --accent: #F2F2F0;
+    --accent-ink: #121212;
+    --accent-soft: #1F1F1F;
+    --edition: #FF5A6E;
+    --edition-ink: #121212;
+    --ok: #5FC08F;
+    --warn: #E0A63A;
+    --warn-soft: #2E2614;
+    --err: #FF8A7A;
+    --data-1: #DCEBF0;
+    --data-2: #A9CFDC;
+    --data-3: #6AA8BF;
+    --data-4: #2F7A99;
+    --data-5: #0B4F6C;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #121212;
+  --surface: #171717;
+  --surface-2: #1F1F1F;
+  --ink: #F2F2F0;
+  --ink-2: #CFCFCC;
+  --muted: #9A9A97;
+  --line: #333333;
+  --line-strong: #6E6E6B;
+  --hatch: #555555;
+  --accent: #F2F2F0;
+  --accent-ink: #121212;
+  --accent-soft: #1F1F1F;
+  --edition: #FF5A6E;
+  --edition-ink: #121212;
+  --ok: #5FC08F;
+  --warn: #E0A63A;
+  --warn-soft: #2E2614;
+  --err: #FF8A7A;
+  --data-1: #DCEBF0;
+  --data-2: #A9CFDC;
+  --data-3: #6AA8BF;
+  --data-4: #2F7A99;
+  --data-5: #0B4F6C;
+}
+/* Impression : toujours encre sur papier. */
+@media print {
+  :root, :root[data-theme="dark"] {
+    --paper: #FFFFFF;
+    --surface: #FFFFFF;
+    --surface-2: #F1F1EF;
+    --ink: #121212;
+    --ink-2: #333333;
+    --muted: #666666;
+    --line: #DCDCDC;
+    --line-strong: #8A8A87;
+    --hatch: #B9B9B9;
+    --accent: #121212;
+    --accent-ink: #FFFFFF;
+    --accent-soft: #F1F1EF;
+    --edition: #C8102E;
+    --edition-ink: #FFFFFF;
+    --ok: #1D6B45;
+    --warn: #8A5A00;
+    --warn-soft: #F6EEDC;
+    --err: #B3261E;
+    --data-1: #DCEBF0;
+    --data-2: #A9CFDC;
+    --data-3: #6AA8BF;
+    --data-4: #2F7A99;
+    --data-5: #0B4F6C;
+  }
+}
+
+/* Tailwind : utilitaires de couleur (bg-ink, text-muted, border-line…), polices, angles droits, pas d'ombre. */
+@theme inline {
+  --color-paper: var(--paper);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-hatch: var(--hatch);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-accent-soft: var(--accent-soft);
+  --color-edition: var(--edition);
+  --color-edition-ink: var(--edition-ink);
+  --color-ok: var(--ok);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-err: var(--err);
+  --color-data-1: var(--data-1);
+  --color-data-2: var(--data-2);
+  --color-data-3: var(--data-3);
+  --color-data-4: var(--data-4);
+  --color-data-5: var(--data-5);
+  --font-serif: var(--ff-serif);
+  --font-sans: var(--ff-sans);
+  --font-mono: var(--ff-mono);
+  --radius-xs: var(--r-none);
+  --radius-sm: var(--r-none);
+  --radius-md: var(--r-none);
+  --radius-lg: var(--r-none);
+  --radius-xl: var(--r-none);
+  --radius-2xl: var(--r-none);
+  --radius-3xl: var(--r-none);
+  --radius-4xl: var(--r-none);
+  --shadow-2xs: 0 0 #0000;
+  --shadow-xs: 0 0 #0000;
+  --shadow-sm: 0 0 #0000;
+  --shadow-md: 0 0 #0000;
+  --shadow-lg: 0 0 #0000;
+  --shadow-xl: 0 0 #0000;
+  --shadow-2xl: 0 0 #0000;
+}
+
+@layer components {
+  .t-display { font-family: var(--ff-serif); font-size: var(--text-display-size); line-height: var(--text-display-lh); font-weight: 800; }
+  .t-h1 { font-family: var(--ff-serif); font-size: var(--text-h1-size); line-height: var(--text-h1-lh); font-weight: 800; }
+  .t-h2 { font-family: var(--ff-serif); font-size: var(--text-h2-size); line-height: var(--text-h2-lh); font-weight: 700; }
+  .t-h3 { font-family: var(--ff-serif); font-size: var(--text-h3-size); line-height: var(--text-h3-lh); font-weight: 700; }
+  .t-lede { font-family: var(--ff-serif); font-size: var(--text-lede-size); line-height: var(--text-lede-lh); font-weight: 400; }
+  .t-body { font-family: var(--ff-serif); font-size: var(--text-body-size); line-height: var(--text-body-lh); font-weight: 400; }
+  .t-figure { font-family: var(--ff-serif); font-size: var(--text-figure-size); line-height: var(--text-figure-lh); font-weight: 800; }
+  .t-ui { font-family: var(--ff-sans); font-size: var(--text-ui-size); line-height: var(--text-ui-lh); font-weight: 500; }
+  .t-label { font-family: var(--ff-sans); font-size: var(--text-label-size); line-height: var(--text-label-lh); font-weight: 600; }
+}

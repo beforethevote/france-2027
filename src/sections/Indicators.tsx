@@ -25,15 +25,15 @@ function Detail({ ind }: { ind: Indicator }) {
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div>
           <p className="eyebrow">{store.themeLabel(ind.theme)}</p>
-          <h3 className="mt-1 font-serif text-2xl font-medium">{ind.label}</h3>
+          <h3 className="mt-1 font-serif text-2xl font-bold">{ind.label}</h3>
         </div>
         <div className="flex gap-2">
           <BookmarkButton kind="indicateur" id={ind.id} label={ind.label} />
           <button type="button" className="btn btn-sm no-print" onClick={csv}><Download size={15} aria-hidden="true" /> CSV</button>
         </div>
       </div>
-      <p className="mt-4"><span className="num font-serif text-5xl font-medium">{frNumber(ind.latest.v, ind.decimals)}</span> <span className="text-sm text-muted">{ind.unit} · {ind.latest.period}</span></p>
-      {ind.latest.note && <p className="mt-1 text-sm text-ink2">{ind.latest.note}</p>}
+      <p className="mt-4"><span className="num font-serif text-5xl font-bold">{frNumber(ind.latest.v, ind.decimals)}</span> <span className="text-sm text-muted">{ind.unit} · {ind.latest.period}</span></p>
+      {ind.latest.note && <p className="mt-1 text-sm text-ink-2">{ind.latest.note}</p>}
 
       <div className="mt-6 grid gap-8 lg:grid-cols-2">
         {ind.series && (
@@ -73,7 +73,7 @@ function Detail({ ind }: { ind: Indicator }) {
           <dl className="mt-2 divide-y divide-line border-y border-line">
             {ind.facts.map((f) => (
               <div key={f.label} className="grid gap-1 py-2.5 sm:grid-cols-[2fr_3fr_auto] sm:gap-4">
-                <dt className="text-sm text-ink2">{f.label}</dt>
+                <dt className="text-sm text-ink-2">{f.label}</dt>
                 <dd className="num text-sm font-medium">{f.value}</dd>
                 <dd><Cites ids={f.sources} label={null} /></dd>
               </div>
@@ -109,9 +109,9 @@ export function Indicators() {
           const t = [5, 10, 20].map((y) => [y, trend(i, y)] as const).filter(([, v]) => v !== null);
           return (
             <button key={i.id} type="button" onClick={() => { setOpen(i.id); requestAnimationFrame(() => document.getElementById("indicateur-detail")?.scrollIntoView({ block: "nearest" })); }} aria-pressed={current?.id === i.id}
-              className={`flex flex-col items-start gap-1 border-b border-r border-line p-4 text-left transition-colors ${current?.id === i.id ? "bg-accentsoft" : "bg-surface hover:bg-surface2"}`}>
-              <span className="text-sm text-ink2">{i.label}</span>
-              <span className="num font-serif text-3xl font-medium leading-tight">{frNumber(i.latest.v, i.decimals)}</span>
+              className={`flex flex-col items-start gap-1 border-b border-r border-line p-4 text-left transition-colors ${current?.id === i.id ? "bg-accent-soft" : "bg-surface hover:bg-surface-2"}`}>
+              <span className="text-sm text-ink-2">{i.label}</span>
+              <span className="num font-serif text-3xl font-bold leading-tight">{frNumber(i.latest.v, i.decimals)}</span>
               <span className="text-xs text-muted">{i.unit} · {i.latest.period}</span>
               {t.length > 0 && <span className="num mt-1 text-xs text-muted">{t.map(([y, v]) => `${signed(v!, i.decimals)} en ${y} ans`).join(" · ")}</span>}
             </button>

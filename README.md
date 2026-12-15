@@ -14,7 +14,8 @@ Observatoire neutre et sourcé de l'élection présidentielle française de 2027
 npm install
 npm run dev          # site en local
 npm run validate     # schémas, citations, doublons, règles éditoriales
-npm test             # 41 tests : calculateurs, filtres, comparateur, carnet, données
+npm test             # calculateurs, filtres, comparateur, carnet, données, jetons de design
+npm run tokens       # régénère design-system/tokens.css depuis design-system/tokens.json
 npm run build        # validate + tsc + build dans dist/
 ```
 
@@ -39,6 +40,8 @@ data/                 référence unique des contenus (JSON)
   institutions.json     acteurs et parcours d'une promesse
   timeline.json         chronologie de la campagne
   changelog.json        journal des mises à jour (affiché sur le site)
+brand/                identité : BRAND.md, VOICE.md, IMAGERY.md, DESIGN-DECISIONS.md, CHANGELOG.md, logo/, licenses/
+design-system/        tokens.json (source unique des jetons), tokens.css (généré), documentation des composants
 research/
   methodology.md        règles éditoriales et méthode
   research-log.jsonl    journal de recherche (une ligne par question)
@@ -93,7 +96,7 @@ Une erreur, une source manquante, une position non documentée ? Ouvrez un ticke
 - Exports : téléchargement natif, sinon copie dans le presse-papiers.
 - Impression : pas de bouton (l'impression pilotée par script est bloquée dans certains hébergements) ; la feuille de style d'impression s'applique avec Ctrl/⌘ + P.
 - Liens directs : `#section`, `#candidat-<id>`, `#source-SRC-0001`, `#comparer.<id>.<id>`. Selon l'hébergement (page encapsulée), seuls les liens de section peuvent fonctionner.
-- Polices : Newsreader et IBM Plex, hébergées avec le site (aucune requête vers un service tiers).
+- Polices : Spectral et Hanken Grotesk, hébergées avec le site (aucune requête vers un service tiers).
 - Vie privée : pas de mesure d'audience, pas de cookie, aucune ressource chargée depuis un autre domaine (politique de sécurité du contenu stricte).
 - Couverture : voir `research/coverage-report.md`.
 

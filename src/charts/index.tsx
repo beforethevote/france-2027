@@ -6,8 +6,8 @@ type Pt = { x: string; y: number };
 function DataTable({ points, unit, decimals, caption }: { points: Pt[]; unit: string; decimals: number; caption: string }) {
   return (
     <details className="mt-2 text-sm">
-      <summary className="text-xs text-accent underline-offset-2 hover:underline">Voir les données du graphique</summary>
-      <div className="mt-2 max-h-56 overflow-auto rounded border border-line">
+      <summary className="link text-xs">Voir les données du graphique</summary>
+      <div className="mt-2 max-h-56 overflow-auto border border-line">
         <table className="tbl num">
           <caption className="sr-only">{caption}</caption>
           <thead><tr><th scope="col">Période</th><th scope="col" className="text-right">{unit}</th></tr></thead>
@@ -35,7 +35,7 @@ export function SeriesChart({ points, unit, decimals, kind = "line", reference, 
       <YAxis domain={domain} tickLine={false} axisLine={false} width={44} tickFormatter={(v: number) => frNumber(v, Math.abs(v) < 10 && decimals ? 1 : 0)} />
       <Tooltip cursor={{ stroke: "var(--line-strong)", fill: "var(--surface-2)" }} contentStyle={{ background: "var(--surface)", border: "1px solid var(--line-strong)", borderRadius: 4, fontSize: 12, color: "var(--ink)" }} labelStyle={{ color: "var(--muted)" }} formatter={(v) => [`${frNumber(Number(v), decimals)} ${unit}`, ""]} separator="" />
       {min < 0 && <ReferenceLine y={0} stroke="var(--line-strong)" />}
-      {reference && <ReferenceLine y={reference.y} stroke="var(--ochre)" strokeDasharray="4 3" label={{ value: reference.label, position: "insideTopRight", fill: "var(--ochre)", fontSize: 11 }} />}
+      {reference && <ReferenceLine y={reference.y} stroke="var(--warn)" strokeDasharray="4 3" label={{ value: reference.label, position: "insideTopRight", fill: "var(--warn)", fontSize: 11 }} />}
     </>
   );
   return (
@@ -69,10 +69,10 @@ export function HBars({ items, unit, decimals, highlight, title, max: forcedMax 
           const on = highlight === i.label;
           return (
             <li key={i.label} className="grid grid-cols-[minmax(7rem,38%)_1fr_auto] items-center gap-3 text-sm">
-              <span className={`truncate ${on ? "font-semibold text-ink" : "text-ink2"}`} title={i.label}>{i.label}</span>
-              <span className="relative h-4 rounded-sm bg-surface2" aria-hidden="true">
-                <span className="absolute inset-y-0 rounded-sm" style={{ left: `${left}%`, width: `${Math.max(w, 0.6)}%`, background: on ? "var(--ochre)" : "var(--accent)", opacity: on ? 1 : 0.85 }} />
-                {lo < 0 && <span className="absolute inset-y-[-2px] w-px bg-linestrong" style={{ left: `${zero}%` }} />}
+              <span className={`truncate ${on ? "font-semibold text-ink" : "text-ink-2"}`} title={i.label}>{i.label}</span>
+              <span className="relative h-4 rounded-sm bg-surface-2" aria-hidden="true">
+                <span className="absolute inset-y-0 rounded-sm" style={{ left: `${left}%`, width: `${Math.max(w, 0.6)}%`, background: on ? "var(--edition)" : "var(--accent)", opacity: on ? 1 : 0.85 }} />
+                {lo < 0 && <span className="absolute inset-y-[-2px] w-px bg-line-strong" style={{ left: `${zero}%` }} />}
               </span>
               <span className="num w-20 text-right font-medium">{frNumber(i.v, decimals)}{i.note ? <span className="text-muted"> {i.note}</span> : null}</span>
             </li>

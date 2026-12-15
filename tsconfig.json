@@ -3,7 +3,7 @@
     "target": "ES2022", "lib": ["ES2022", "DOM", "DOM.Iterable"], "module": "ESNext",
     "moduleResolution": "bundler", "jsx": "react-jsx", "strict": true, "noEmit": true,
     "resolveJsonModule": true, "skipLibCheck": true, "esModuleInterop": true,
-    "types": ["node"], "baseUrl": ".", "paths": { "@/*": ["src/*"], "@data/*": ["data/*"] }
+    "types": ["node", "vite/client"], "baseUrl": ".", "paths": { "@/*": ["src/*"], "@data/*": ["data/*"] }
   },
   "include": ["src", "scripts", "tests", "vite.config.ts"]
 }

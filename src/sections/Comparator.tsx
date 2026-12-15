@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import { Download, FileText } from "lucide-react";
-import { Cites, Empty, Note, Section, Segmented, Select } from "@/components/ui";
+import { Cites, Empty, NoPosition, Note, Section, Segmented, Select } from "@/components/ui";
 import { useApp } from "@/state/app";
 import { comparableQuestions, compareRow, MAX_COMPARE, MIN_COMPARE, toCsv, toggleCompare } from "@/lib/filters";
 import { MARKER_LABEL, NO_POSITION } from "@/lib/format";
@@ -77,8 +77,8 @@ export function Comparator() {
 
       {ids.length < MIN_COMPARE ? <div className="mt-6"><Empty>Sélectionnez au moins deux candidats pour afficher la comparaison.</Empty></div> : rows.length === 0 ? <div className="mt-6"><Empty>Aucune ligne à comparer avec ces critères. Pour ces candidats et ce thème : {NO_POSITION.toLowerCase()}</Empty></div> : (
         <>
-          <div className="mt-6 hidden gap-4 border-b border-linestrong pb-2 md:grid" style={{ gridTemplateColumns: `12rem repeat(${ids.length}, minmax(0, 1fr))` }} aria-hidden="true">
-            <span />{selected.map((c) => <span key={c.id} className="font-serif text-lg font-medium leading-tight">{c.name}<span className="block font-sans text-xs font-normal text-muted">{c.party}</span></span>)}
+          <div className="mt-6 hidden gap-4 border-b border-line-strong pb-2 md:grid" style={{ gridTemplateColumns: `12rem repeat(${ids.length}, minmax(0, 1fr))` }} aria-hidden="true">
+            <span />{selected.map((c) => <span key={c.id} className="font-serif text-lg font-bold leading-tight">{c.name}<span className="block font-sans text-xs font-normal text-muted">{c.party}</span></span>)}
           </div>
           <div className="divide-y divide-line">
             {rows.map((r) => (
@@ -88,8 +88,8 @@ export function Comparator() {
                   {r.cells.map((c, i) => (
                     <div key={ids[i]} className="min-w-0 border-l-2 border-line pl-3 md:border-l-0 md:pl-0">
                       <p className="label md:hidden">{selected[i].name}</p>
-                      <p className={`text-sm ${c.documented ? "" : "text-muted"}`}>{c.main}</p>
-                      {level !== "express" && c.details.length > 0 && <ul className="mt-1.5 list-disc space-y-0.5 pl-4 text-[0.8125rem] text-ink2">{c.details.map((d) => <li key={d}>{d}</li>)}</ul>}
+                      {c.documented ? <p className="text-sm">{c.main}</p> : <NoPosition />}
+                      {level !== "express" && c.details.length > 0 && <ul className="mt-1.5 list-disc space-y-0.5 pl-4 text-[0.8125rem] text-ink-2">{c.details.map((d) => <li key={d}>{d}</li>)}</ul>}
                       {level === "sources" && c.sources.length > 0 && <div className="mt-2"><Cites ids={c.sources} showId label={null} /></div>}
                     </div>
                   ))}

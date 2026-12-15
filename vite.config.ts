@@ -17,5 +17,6 @@ export default defineConfig({
   base: "./",
   plugins: [react(), tailwind(), csp()],
   resolve: { alias: { "@": path.resolve(__dirname, "src"), "@data": path.resolve(__dirname, "data") } },
-  build: { chunkSizeWarningLimit: 1500 },
+  // Aucune ressource inlinée en data: : la politique de sécurité n'autorise que les fichiers du site, polices comprises.
+  build: { chunkSizeWarningLimit: 1500, assetsInlineLimit: 0 },
 });

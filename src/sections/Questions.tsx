@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Star } from "lucide-react";
-import { BookmarkButton, CandidateName, Cites, Section, Verified } from "@/components/ui";
+import { BookmarkButton, CandidateName, Cites, NoPosition, Section, Verified } from "@/components/ui";
 import { useApp } from "@/state/app";
 import { NO_POSITION } from "@/lib/format";
 import { toggleTheme } from "@/lib/notebook";
@@ -26,15 +26,15 @@ export function Questions() {
           </label>
           <ul className="hidden max-h-[32rem] overflow-y-auto border-l border-line lg:block">
             {store.themes.themes.map((x) => (
-              <li key={x.id}><button type="button" aria-current={theme === x.id} onClick={() => { setTheme(x.id); setOpen(null); }} className={`-ml-px flex w-full items-center justify-between gap-2 border-l-2 py-1.5 pl-3 pr-2 text-left text-sm ${theme === x.id ? "border-accent font-semibold text-ink" : "border-transparent text-ink2 hover:text-ink"}`}>
-                <span>{x.label}</span>{nb.themes.includes(x.id) && <Star size={12} className="fill-current text-ochre" aria-label="Thème important pour vous" />}
+              <li key={x.id}><button type="button" aria-current={theme === x.id} onClick={() => { setTheme(x.id); setOpen(null); }} className={`-ml-px flex w-full items-center justify-between gap-2 border-l-2 py-1.5 pl-3 pr-2 text-left text-sm ${theme === x.id ? "border-accent font-semibold text-ink" : "border-transparent text-ink-2 hover:text-ink"}`}>
+                <span>{x.label}</span>{nb.themes.includes(x.id) && <Star size={12} className="fill-current text-warn" aria-label="Thème important pour vous" />}
               </button></li>
             ))}
           </ul>
         </div>
         <div>
           <div className="flex flex-wrap items-start justify-between gap-3">
-            <div><h3 className="font-serif text-2xl font-medium">{t.label}</h3><p className="text-sm text-muted">{t.scope}</p></div>
+            <div><h3 className="font-serif text-2xl font-bold">{t.label}</h3><p className="text-sm text-muted">{t.scope}</p></div>
             <button type="button" className="btn btn-sm no-print" aria-pressed={nb.themes.includes(t.id)} onClick={() => updateNb((n) => toggleTheme(n, t.id, t.label))}><Star size={14} aria-hidden="true" /> {nb.themes.includes(t.id) ? "Thème important pour moi" : "Marquer comme important"}</button>
           </div>
           <div className="mt-4 space-y-4">
@@ -43,13 +43,13 @@ export function Questions() {
               return (
                 <article key={q.id} id={`question-${q.id}`} className="card scroll-mt-24">
                   <h4><button type="button" aria-expanded={isOpen} onClick={() => setOpen(isOpen ? null : q.id)} className="flex w-full items-baseline justify-between gap-4 p-5 text-left md:px-7">
-                    <span className="font-serif text-xl font-medium leading-snug">{q.text}</span>
+                    <span className="font-serif text-xl font-bold leading-snug">{q.text}</span>
                     <span className="shrink-0 text-xs text-muted">{q.positions.length} position{q.positions.length > 1 ? "s" : ""} documentée{q.positions.length > 1 ? "s" : ""}</span>
                   </button></h4>
                   {isOpen && (
                     <div className="border-t border-line p-5 md:px-7">
                       <p className="label">Le contexte</p>
-                      <p className="mt-1 max-w-[70ch] text-[0.95rem] text-ink2">{q.context}</p>
+                      <p className="mt-1 max-w-[70ch] text-[0.95rem] text-ink-2">{q.context}</p>
                       <div className="mt-2 flex flex-wrap items-center gap-2">
                         <Cites ids={q.contextSources} label={null} />
                         {q.indicators.map((i) => { const ind = store.indicators.find((x) => x.id === i); return ind ? <button key={i} type="button" className="chip hover:border-accent" onClick={() => go("chiffres", { kind: "indicateur", id: i })}>Indicateur : {ind.label}</button> : null; })}
@@ -61,8 +61,8 @@ export function Questions() {
                             <div key={c.id} className="grid gap-1 py-3 md:grid-cols-[11rem_1fr] md:gap-5">
                               <dt className="text-sm"><CandidateName id={c.id} /></dt>
                               <dd>
-                                <p className={`text-[0.95rem] ${p ? "" : "text-muted"}`}>{p ? p.summary : NO_POSITION}</p>
-                                {p && p.measures.length > 0 && <ul className="mt-1.5 list-disc space-y-0.5 pl-5 text-sm text-ink2">{p.measures.map((m) => <li key={m}>{m}</li>)}</ul>}
+                                {p ? <p className="text-[0.95rem]">{p.summary}</p> : <NoPosition />}
+                                {p && p.measures.length > 0 && <ul className="mt-1.5 list-disc space-y-0.5 pl-5 text-sm text-ink-2">{p.measures.map((m) => <li key={m}>{m}</li>)}</ul>}
                                 {p && <div className="mt-2"><Cites ids={p.sources} label={null} /></div>}
                               </dd>
                             </div>
