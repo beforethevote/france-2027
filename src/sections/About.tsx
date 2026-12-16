@@ -1,3 +1,4 @@
+import { useEffect, useState } from "react";
 import { Note, PortraitCredit, Section } from "@/components/ui";
 import { useApp } from "@/state/app";
 import { frDate } from "@/lib/format";
@@ -7,8 +8,13 @@ const TYPE: Record<string, string> = { creation: "Création", ajout: "Ajout", mi
 export function Journal() {
   const { store } = useApp();
   const log = [...store.changelog].sort((a, b) => b.date.localeCompare(a.date));
+  // Liste des versions archivées, produite à la publication (absente en développement et dans les versions archivées elles-mêmes).
+  const [archived, setArchived] = useState<Set<string>>(new Set());
+  useEffect(() => {
+    fetch("./archives/index.json").then((r) => (r.ok ? r.json() : [])).then((l: { date: string }[]) => setArchived(new Set(l.map((x) => x.date)))).catch(() => {});
+  }, []);
   return (
-    <Section id="journal" title="Journal des mises à jour" lead={<p>Les données sont mises à jour chaque vendredi (le mardi aussi de mars au second tour), après relecture de chaque source. Rien ne se met à jour automatiquement. Chaque modification des données est datée et décrite ici ; une information corrigée n'est pas effacée en silence.</p>}>
+    <Section id="journal" title="Journal des mises à jour" lead={<p>Les données sont mises à jour chaque vendredi (le mardi aussi de mars au second tour), après relecture de chaque source. Rien ne se met à jour automatiquement. Chaque modification des données est datée et décrite ici ; une information corrigée n'est pas effacée en silence.{archived.size > 0 && <> Chaque version publiée reste consultable telle quelle : <a className="underline" href="./archives/">versions archivées</a>.</>}</p>}>
       <ol className="space-y-4">
         {log.map((c) => (
           <li key={c.date + c.title} className="card p-5 md:px-7">
@@ -16,6 +22,7 @@ export function Journal() {
             <h3 className="mt-1 font-serif text-xl font-bold">{c.title}</h3>
             <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-ink-2">{c.details.map((d) => <li key={d}>{d}</li>)}</ul>
             <p className="mt-2 text-xs text-muted">Fichiers concernés : {c.affected.join(", ")}.</p>
+            {archived.has(c.date) && <p className="mt-2 text-sm"><a className="underline" href={`./archives/${c.date}/`}>Voir le site tel qu'il était publié avec ces données</a></p>}
           </li>
         ))}
       </ol>

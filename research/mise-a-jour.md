@@ -13,6 +13,15 @@ Personne ne publie sans relecture : la mise à jour est proposée sous forme de 
 5. Relecture humaine, puis fusion : le site est republié automatiquement.
 6. Une semaine sautée ne casse rien : le site continue d'afficher la date de l'état des données.
 
+## Versions archivées
+
+À chaque publication, le workflow « Publication » regarde la date de la dernière entrée de `data/changelog.json`. Si aucune version n'existe encore pour cette date, il crée une version GitHub (*release*) `donnees-AAAA-MM-JJ` avec deux fichiers : `site-AAAA-MM-JJ.zip` (le site tel que publié) et `donnees-AAAA-MM-JJ.zip` (le dossier `data/`). Il remet ensuite en ligne chaque version sous `/archives/AAAA-MM-JJ/`, avec un bandeau « Version archivée » et une balise qui l'exclut des moteurs de recherche, et une page `/archives/` qui les liste. Le journal du site renvoie vers la version de chaque date.
+
+- Une version n'est créée qu'une fois, à la première publication d'une date de données, puis n'est plus modifiée. Une correction de mise en page fusionnée ensuite ne la change pas.
+- Pas d'entrée au journal, pas de nouvelle version : c'est l'entrée `--log` de chaque mise à jour qui déclenche l'archive.
+- Pour retirer une version (par exemple une erreur grave publiée par mégarde), supprimer la *release* et son tag sur GitHub, puis relancer « Publication ». Le signaler dans le journal.
+- Un incident sur les archives n'empêche jamais la publication du site : les deux étapes sont marquées `continue-on-error` ; vérifier le résultat du workflow après fusion.
+
 ## Quoi revérifier, et quand
 
 | Fichier | Rythme | À vérifier |
