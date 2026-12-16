@@ -97,7 +97,7 @@ Une erreur, une source manquante, une position non documentée ? Ouvrez un ticke
 - Impression : pas de bouton (l'impression pilotée par script est bloquée dans certains hébergements) ; la feuille de style d'impression s'applique avec Ctrl/⌘ + P.
 - Liens directs : `#section`, `#candidat-<id>`, `#source-SRC-0001`, `#comparer.<id>.<id>`. Selon l'hébergement (page encapsulée), seuls les liens de section peuvent fonctionner.
 - Polices : Spectral et Hanken Grotesk, hébergées avec le site (aucune requête vers un service tiers).
-- Vie privée : pas de mesure d'audience, pas de cookie, aucune ressource chargée depuis un autre domaine (politique de sécurité du contenu stricte).
+- Vie privée : mesure d'audience Google Analytics 4 **soumise au consentement** (recommandations CNIL). Avant un clic sur « Accepter », aucun script tiers n'est chargé et aucun cookie n'est déposé ; « Refuser » est aussi simple qu'« Accepter » ; le choix est gardé 6 mois (`localStorage`, clé `france2027.consentement.v1`) et modifiable en bas de chaque page ; cookies limités à 13 mois, signaux publicitaires désactivés ; les copies sous `/archives/` ne sont pas mesurées. L'identifiant de mesure se règle dans `src/lib/analytics.ts` (vide : pas de mesure, pas de bandeau). La politique de sécurité du contenu n'autorise que les domaines de Google Analytics, et seulement quand un identifiant est renseigné ; tout le reste est servi avec la page.
 - Couverture : voir `research/coverage-report.md`.
 
 ## Licences
