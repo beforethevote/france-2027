@@ -4,7 +4,7 @@
 // Les copies archivées (/archives/…) ne sont jamais mesurées et n'affichent pas de bandeau.
 
 /** Identifiant de mesure GA4 (« G-… »). Vide : la mesure est désactivée et aucun bandeau n'apparaît. */
-export const GA_MEASUREMENT_ID: string = "";
+export const GA_MEASUREMENT_ID: string = "G-9MTBFG8LP9";
 
 export type Consent = "granted" | "denied";
 const KEY = "france2027.consentement.v1";
