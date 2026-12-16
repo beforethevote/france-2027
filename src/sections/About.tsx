@@ -1,6 +1,7 @@
 import { Note, PortraitCredit, Section } from "@/components/ui";
 import { useApp } from "@/state/app";
 import { frDate } from "@/lib/format";
+import { analyticsEnabled } from "@/lib/analytics";
 
 const TYPE: Record<string, string> = { creation: "Création", ajout: "Ajout", mise_a_jour: "Mise à jour", correction: "Correction", retrait: "Retrait" };
 
@@ -76,6 +77,19 @@ export function Method() {
           <h3 className="mt-8 font-serif text-xl font-bold">Ce qui manque encore</h3>
           <ul className="mt-3 list-disc space-y-1.5 pl-5 text-sm text-ink-2">{missing.map((m) => <li key={m}>{m}</li>)}</ul>
         </div>
+      </div>
+      <div className="mt-8 max-w-3xl">
+        <h3 className="font-serif text-xl font-bold">Vie privée et mesure d'audience</h3>
+        {analyticsEnabled() ? (
+          <div className="mt-3 space-y-2 text-sm text-ink-2">
+            <p>Le site utilise Google Analytics 4 pour compter les visites et savoir quelles pages sont lues, <strong className="text-ink">seulement si vous l'acceptez</strong>. Tant que vous n'avez pas cliqué sur « Accepter », aucun script de Google n'est chargé et aucun cookie n'est déposé. Refuser ne change rien au site.</p>
+            <p>Si vous acceptez, Google reçoit les pages vues, le type d'appareil et de navigateur, la langue et une localisation approximative (ville), et dépose des cookies « _ga » valables 13 mois au plus. Google Analytics ne conserve pas les adresses IP. Les données peuvent être traitées aux États-Unis, dans le cadre du Data Privacy Framework UE–États-Unis. Les signaux publicitaires et le partage pour la publicité sont désactivés. L'observatoire ne voit que des chiffres agrégés.</p>
+            <p>Votre choix est gardé 6 mois dans ce navigateur, puis redemandé. Vous pouvez le changer à tout moment avec le lien « Changer mon choix » en bas de chaque page ; un refus efface les cookies de mesure. Les copies archivées du site ne sont pas mesurées.</p>
+            <p>Le carnet de réflexion et le choix du thème restent dans votre navigateur (stockage local) et ne sont jamais transmis.</p>
+          </div>
+        ) : (
+          <p className="mt-3 text-sm text-ink-2">Pas de mesure d'audience, pas de cookie. Le carnet de réflexion et le choix du thème restent dans votre navigateur (stockage local) et ne sont jamais transmis.</p>
+        )}
       </div>
       <details className="mt-8 border-y border-line py-3">
         <summary className="cursor-pointer font-serif text-xl font-bold">Crédits des {portraits.length} portraits</summary>

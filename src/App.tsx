@@ -25,6 +25,7 @@ import { Polls } from "@/sections/Polls";
 import { NotebookSection } from "@/sections/NotebookSection";
 import { Registry, SourceDrawer } from "@/sections/Registry";
 import { Journal, Method } from "@/sections/About";
+import { ConsentBanner, useConsent } from "@/components/Consent";
 
 const IDS = SECTIONS.map((s) => s.id);
 const THEME_NEXT: Record<ThemeChoice, ThemeChoice> = { auto: "light", light: "dark", dark: "auto" };
@@ -45,6 +46,11 @@ export default function App() {
   const [contents, setContents] = useState(false);
   const chapterRef = useRef<ChapterId>("accueil");
   const active = useScrollSpy(IDS, chapter);
+  const page = useMemo(() => {
+    const c = CHAPTERS.find((x) => x.id === chapter);
+    return { title: c ? c.label : "Tout le site", path: chapter === "accueil" ? "" : `#${c ? c.sections[0][0] : "tout"}` };
+  }, [chapter]);
+  const consent = useConsent(page);
 
   const toast = useCallback((m: string) => { setToastMsg(m); window.clearTimeout(timer.current); timer.current = window.setTimeout(() => setToastMsg(""), 4000); }, []);
   /** Affiche la page qui contient une ancre, puis place l'ancre en haut de l'écran. */
@@ -148,6 +154,9 @@ export default function App() {
             <p className="t-h2 mt-10">Comprendre. Comparer. Vérifier. Choisir.</p>
             <p className="mt-4 max-w-2xl text-sm text-muted">France 2027 est un observatoire indépendant, sans lien avec un parti, un candidat ou une institution. Il ne donne aucune consigne de vote. Données vérifiées le {store.lastUpdate.split("-").reverse().join("/")} ; elles sont mises à jour chaque vendredi, après relecture, jamais automatiquement. Code et données ouverts : <a className="link" href="https://github.com/beforethevote/france-2027">github.com/beforethevote/france-2027</a>.</p>
             <p className="mt-2 text-sm text-muted">{chapter === "tout" ? <>Tout le site est affiché sur une seule page. <button type="button" className="link" onClick={() => { chapterRef.current = "accueil"; setChapter("accueil"); window.scrollTo({ top: 0 }); }}>Revenir aux pages séparées</button>.</> : <>Pour chercher dans tout le texte ou tout imprimer, <button type="button" className="link" onClick={() => { chapterRef.current = "tout"; setChapter("tout"); window.scrollTo({ top: 0 }); }}>affichez le site sur une seule page</button>.</>} Pour imprimer cette page ou l'enregistrer en PDF, utilisez la fonction d'impression de votre navigateur (Ctrl + P ou ⌘ + P) : la mise en page s'adapte.</p>
+            <p className="no-print mt-2 text-sm text-muted">{consent.enabled
+              ? <>Mesure d'audience (Google Analytics) : {consent.choice === "granted" ? "acceptée" : consent.choice === "denied" ? "refusée" : "en attente de votre choix"}. <button type="button" className="link" onClick={consent.reopen}>Changer mon choix</button>.</>
+              : <>Pas de mesure d'audience ni de cookie.</>}</p>
           </footer>
         </main>
       </div>
@@ -156,6 +165,8 @@ export default function App() {
       <CandidateDrawer id={candId} onClose={() => setCandId(null)} />
       <ContentsDialog open={contents} active={active} onClose={() => setContents(false)} onSearch={() => { setContents(false); setSearching(true); }} />
       <SearchDialog open={searching} onClose={() => setSearching(false)} />
+      {consent.open && <div aria-hidden="true" className="h-56 md:h-32" />}
+      {consent.open && <ConsentBanner choice={consent.choice} onDecide={consent.decide} onClose={consent.close} />}
       <div aria-live="polite" role="status" className="no-print pointer-events-none fixed inset-x-0 bottom-4 z-[80] flex justify-center px-4">
         {toastMsg && <p className="bg-ink px-4 py-2.5 text-sm text-paper">{toastMsg}</p>}
       </div>
