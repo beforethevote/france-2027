@@ -1,7 +1,7 @@
 # France 2027 · Design decisions
 
 Every brand and design decision, with its status, date, who decided and why.
-**APPROVED** decisions change only through the process in `design-system/GOVERNANCE.md` (phase 7). **PROPOSED** decisions are open until the maintainer reviews them. All of D-01 to D-18 were approved on 2026-12-15 (brand 1.0.0). D-19 replaced D-04 later the same day (brand 1.1.0).
+**APPROVED** decisions change only through the process in `design-system/GOVERNANCE.md` (phase 7). **PROPOSED** decisions are open until the maintainer reviews them. All of D-01 to D-18 were approved on 2026-12-15 (brand 1.0.0). D-19 replaced D-04 later the same day (brand 1.1.0). D-20 and D-21 were approved on 2026-12-16 (brand 1.2.0).
 
 | # | Decision | Status | Date | By | Why |
 |---|---|---|---|---|---|
@@ -24,8 +24,8 @@ Every brand and design decision, with its status, date, who decided and why.
 | D-17 | No AI-generated photos; generated illustrations only for abstract openers, no people | APPROVED | 2026-12-15 | Maintainer (proposed by Claude) | Avoids fake documents and likenesses |
 | D-18 | Motion: purposeful only, off under reduced motion | APPROVED | 2026-12-15 | Maintainer (proposed by Claude) | Accessibility; motion explains data |
 | D-19 | Candidate portraits, « Out of frame » style: cut out, black and white, head rising above an ink panel; same size, eye line and treatment for everyone; initials on the hatch when no free photo exists | APPROVED | 2026-12-15 | Maintainer | Replaces D-04. Faces make 51 people easier to recognise; one treatment keeps them equal |
-| D-20 | A public « Marque et système de design » page (`marque.html`), linked from the footer, rendered with the production components | PROPOSED | 2026-12-16 | Claude, for the maintainer | One living reference for contributors and agents; shows the rules in use instead of describing them |
-| D-21 | Token `scrim` (ink, black in dark mode) at 40 % behind dialogs and drawers | PROPOSED | 2026-12-16 | Claude, for the maintainer | Replaces a hard-coded black found by the design audit; no visible change |
+| D-20 | A public « Marque et système de design » page (`marque.html`), linked from the footer, rendered with the production components | APPROVED | 2026-12-16 | Maintainer (proposed by Claude) | One living reference for contributors and agents; shows the rules in use instead of describing them |
+| D-21 | Token `scrim` (ink, black in dark mode) at 40 % behind dialogs and drawers | APPROVED | 2026-12-16 | Maintainer (proposed by Claude) | Replaces a hard-coded black found by the design audit; no visible change |
 
 ## Rejected options (for the record)
 

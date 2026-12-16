@@ -2,7 +2,9 @@
 
 Versioning: `MAJOR.MINOR.PATCH`. MAJOR = identity change (logo, typefaces, core colours). MINOR = new rule, asset or pattern. PATCH = wording or fix.
 
-## 1.2.0 · 2026-12-16 · PROPOSED (pending the maintainer's review of the pull request)
+## 1.2.0 · 2026-12-16 · APPROVED
+
+- The maintainer approved D-20 (Brand Hub page) and D-21 (`scrim` token).
 
 - Brand Hub: `marque.html`, a page of the site that shows the logo, colours, type, components, charts, scroll story and motion, rendered with the production code. Linked from the footer.
 - New token `scrim` (dialog backdrop), replacing a hard-coded black.
