@@ -57,7 +57,7 @@ export function Comparator() {
   };
 
   return (
-    <Section id="comparateur" letter="G" title="Le comparateur" lead={<p>Choisissez de deux à cinq candidats et lisez leurs positions côte à côte. Le comparateur n'attribue aucune note et ne calcule aucune proximité.</p>}>
+    <Section id="comparateur" title="Le comparateur" lead={<p>Choisissez de deux à cinq candidats et lisez leurs positions côte à côte. Le comparateur n'attribue aucune note et ne calcule aucune proximité.</p>}>
       <fieldset className="no-print card p-4 md:p-5">
         <legend className="label px-1">Candidats à comparer ({ids.length} sur {MAX_COMPARE} au maximum)</legend>
         <div className="flex max-h-44 flex-wrap gap-1.5 overflow-y-auto">

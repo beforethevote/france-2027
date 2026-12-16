@@ -53,7 +53,7 @@ export function Overview() {
   const upcoming = store.election.milestones.filter((m) => m.date >= today);
   const next = upcoming.slice(0, 6);
   return (
-    <Section id="apercu" letter="A" title="Vue d'ensemble" lead={<p>Où en est la campagne, ce qui vient ensuite, et comment se déroule le scrutin.</p>}>
+    <Section id="apercu" title="Vue d'ensemble" lead={<p>Où en est la campagne, ce qui vient ensuite, et comment se déroule le scrutin.</p>}>
       <div className="grid gap-10 lg:grid-cols-2">
         <div>
           <h3 className="font-serif text-xl font-bold">Derniers faits marquants</h3>

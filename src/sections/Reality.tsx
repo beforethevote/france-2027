@@ -12,7 +12,7 @@ export function Reality() {
   const usedMarkers = MARKERS.filter((m) => store.proposals.some((p) => (p.markers as string[]).includes(m)));
   const list = store.proposals.filter((p) => (cand === "tous" || p.candidate === cand) && (marker === "tous" || (p.markers as string[]).includes(marker)));
   return (
-    <Section id="realite" letter="H" title="Promesses et réalité" lead={<p>Ce qu'il faudrait pour qu'une promesse s'applique : de l'argent, une loi, parfois une révision de la Constitution ou un accord européen. Six angles de lecture, sans pourcentage de faisabilité ni note de crédibilité.</p>}>
+    <Section id="realite" title="Promesses et réalité" lead={<p>Ce qu'il faudrait pour qu'une promesse s'applique : de l'argent, une loi, parfois une révision de la Constitution ou un accord européen. Six angles de lecture, sans pourcentage de faisabilité ni note de crédibilité.</p>}>
       <div className="no-print grid gap-3 sm:grid-cols-2 lg:max-w-2xl">
         <Select label="Candidat" value={cand} onChange={setCand} options={[{ value: "tous", label: "Tous les candidats documentés" }, ...cands.map((c) => ({ value: c.id, label: c.name }))]} />
         <Select label="Point d'attention" value={marker} onChange={setMarker} options={[{ value: "tous", label: "Tous" }, ...usedMarkers.map((m) => ({ value: m, label: MARKER_LABEL[m] }))]} />

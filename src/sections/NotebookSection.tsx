@@ -31,7 +31,7 @@ export function NotebookSection() {
   const doImport = () => { const parsed = parseNotebook(raw); if (!parsed) { toast("Ce contenu n'est pas un carnet France 2027 valide."); return; } updateNb(() => parsed); setImporting(false); setRaw(""); toast("Carnet importé."); };
 
   return (
-    <Section id="carnet" letter="O" title="Mon carnet de réflexion" lead={<p>Gardez des fiches, notez vos questions, suivez l'évolution de votre avis. Le carnet est enregistré dans ce navigateur uniquement : aucune préférence politique n'est envoyée à un serveur.</p>}
+    <Section id="carnet" title="Mon carnet de réflexion" lead={<p>Gardez des fiches, notez vos questions, suivez l'évolution de votre avis. Le carnet est enregistré dans ce navigateur uniquement : aucune préférence politique n'est envoyée à un serveur.</p>}
       aside={<>
         <button type="button" className="btn btn-sm" disabled={isEmpty} onClick={() => exportFile("france2027-carnet.md", markdown(), "text/markdown").then((r) => toast(EXPORT_MESSAGE[r]))}><FileText size={15} aria-hidden="true" /> Markdown</button>
         <button type="button" className="btn btn-sm" disabled={isEmpty} onClick={() => exportFile("france2027-carnet.json", JSON.stringify(nb, null, 2), "application/json").then((r) => toast(EXPORT_MESSAGE[r]))}><Download size={15} aria-hidden="true" /> JSON</button>
