@@ -22,5 +22,5 @@ export default defineConfig({
   plugins: [react(), tailwind(), csp()],
   resolve: { alias: { "@": path.resolve(__dirname, "src"), "@data": path.resolve(__dirname, "data") } },
   // Aucune ressource inlinée en data: : la politique de sécurité n'autorise que les fichiers du site, polices comprises.
-  build: { chunkSizeWarningLimit: 1500, assetsInlineLimit: 0 },
+  build: { chunkSizeWarningLimit: 1500, assetsInlineLimit: 0, rollupOptions: { input: { site: path.resolve(__dirname, "index.html"), marque: path.resolve(__dirname, "marque.html") } } },
 });

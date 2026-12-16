@@ -52,7 +52,7 @@ export function Finances() {
                 <td className="whitespace-nowrap"><CandidateName id={p.candidate} /></td>
                 <td>{PROGRAMME_LABEL[p.status]}</td>
                 <td className="text-ink-2">{p.title ? `« ${p.title} »` : ""}{p.date ? ` (${frDate(p.date)})` : ""}{p.title || p.date ? ". " : ""}{p.note}</td>
-                <td>{p.sources.length ? <Cites ids={p.sources} label={null} /> : <span className="text-xs text-muted">—</span>}</td>
+                <td>{p.sources.length ? <Cites ids={p.sources} label={null} /> : <span className="text-xs text-muted">Aucune source associée.</span>}</td>
               </tr>
             ))}
           </tbody>

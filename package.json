@@ -18,7 +18,9 @@
     "validate": "tsx scripts/validate-data.ts && tsx scripts/build-tokens.ts --check",
     "check-sources": "tsx scripts/check-sources.ts",
     "refresh": "tsx scripts/refresh-data.ts",
-    "tokens": "tsx scripts/build-tokens.ts"
+    "tokens": "tsx scripts/build-tokens.ts",
+    "design-audit": "tsx scripts/design-audit.ts",
+    "visual-diff": "tsx scripts/visual-diff.ts"
   },
   "dependencies": {
     "@fontsource-variable/hanken-grotesk": "^5.3.1",
@@ -32,9 +34,13 @@
   "devDependencies": {
     "@tailwindcss/vite": "^4.0.0",
     "@types/node": "^22.0.0",
+    "@types/pngjs": "^6.0.5",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "@vitejs/plugin-react": "^5.0.0",
+    "pixelmatch": "^8.0.0",
+    "playwright": "^1.66.0",
+    "pngjs": "^7.0.0",
     "tailwindcss": "^4.0.0",
     "tsx": "^4.19.0",
     "typescript": "^5.7.0",

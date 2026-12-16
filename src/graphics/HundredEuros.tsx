@@ -62,7 +62,7 @@ export function HundredEuros() {
             {s.parts.map((x) => (
               <div key={x[0]}>
                 <p className="text-sm font-semibold"><span className="num mr-1 font-serif text-lg font-extrabold">{x[1]} €</span>{x[0]}</p>
-                <div className="mt-1 flex flex-wrap gap-[3px]" aria-hidden="true">{cells(x).map((i) => <i key={i} data-flip={`e${i}`} className={`size-[clamp(1rem,2.9vh,1.6rem)] lg:size-[clamp(1.25rem,4.4vh,2.6rem)] border transition-colors duration-500 ${TONE[x[2]]}`} />)}</div>
+                <div className="mt-1 flex flex-wrap gap-[3px]" aria-hidden="true">{cells(x).map((i) => <i key={i} data-flip={`e${i}`} className={`size-[clamp(1rem,2.9vh,1.6rem)] lg:size-[clamp(1.25rem,4.4vh,2.6rem)] border transition-colors duration-[calc(var(--motion-story)/2)] ${TONE[x[2]]}`} />)}</div>
               </div>
             ))}
             <p className="text-xs text-muted">Montants arrondis à l'euro.</p>

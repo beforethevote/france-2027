@@ -16,6 +16,7 @@ npm run dev          # site en local
 npm run validate     # schémas, citations, doublons, règles éditoriales
 npm test             # calculateurs, filtres, comparateur, carnet, données, jetons de design
 npm run tokens       # régénère design-system/tokens.css depuis design-system/tokens.json
+npm run design-audit # jetons, valeurs codées en dur, réutilisation des composants, accessibilité
 npm run build        # validate + tsc + build dans dist/
 ```
 
@@ -41,7 +42,10 @@ data/                 référence unique des contenus (JSON)
   timeline.json         chronologie de la campagne
   changelog.json        journal des mises à jour (affiché sur le site)
 brand/                identité : BRAND.md, VOICE.md, IMAGERY.md, DESIGN-DECISIONS.md, CHANGELOG.md, logo/, licenses/
-design-system/        tokens.json (source unique des jetons), tokens.css (généré), documentation des composants
+design-system/        tokens.json (source unique des jetons), tokens.css (généré), composants, motifs, mouvement, accessibilité, gouvernance
+DESIGN.md             résumé du système de design (à lire avant toute modification visible)
+AGENTS.md, CLAUDE.md  consignes pour les agents de code
+marque.html           page « Marque et système de design » (source dans src/hub/)
 research/
   methodology.md        règles éditoriales et méthode
   research-log.jsonl    journal de recherche (une ligne par question)

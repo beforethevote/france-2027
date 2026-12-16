@@ -150,7 +150,7 @@ export function Drawer({ open, onClose, title, eyebrow, children, wide = false }
   if (!open) return null;
   return (
     <div className="fixed inset-0 z-50 flex items-end justify-end md:items-stretch" role="dialog" aria-modal="true" aria-label={title}>
-      <button type="button" aria-label="Fermer" className="absolute inset-0 cursor-default bg-black/40" onClick={onClose} tabIndex={-1} />
+      <button type="button" aria-label="Fermer" className="absolute inset-0 cursor-default bg-scrim/40" onClick={onClose} tabIndex={-1} />
       <div ref={ref} tabIndex={-1} className={`relative flex max-h-[92dvh] w-full flex-col overflow-hidden rounded-t-xl border border-line bg-paper outline-none md:max-h-none md:rounded-none md:border-y-0 md:border-r-0 ${wide ? "md:max-w-3xl" : "md:max-w-xl"}`}>
         <div className="flex items-start justify-between gap-4 border-b border-line px-5 py-4 md:px-7">
           <div className="min-w-0">

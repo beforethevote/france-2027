@@ -125,7 +125,7 @@ export function Indicators() {
       </div>
       <p className="mt-2 text-xs text-muted">Les écarts sur 5, 10 et 20 ans comparent la dernière année de la série annuelle (2025) aux années 2020, 2015 et 2005, dans l'unité de l'indicateur. Ils ne figurent que lorsque la série annuelle est disponible.</p>
       <div id="indicateur-detail" className="mt-6 scroll-mt-24">{current ? <Detail ind={current} /> : null}</div>
-      <div className="mt-6"><Note>Non documentés dans cette version : éducation, défense, prix du logement et de l'énergie, répartition de la dépense publique par fonction. Voir <a className="underline" href="#methode">méthode et couverture</a>.</Note></div>
+      <div className="mt-6"><Note>Non documentés dans cette version : éducation, défense, prix du logement et de l'énergie, répartition de la dépense publique par fonction. Voir <a className="link" href="#methode">méthode et couverture</a>.</Note></div>
     </Section>
   );
 }
