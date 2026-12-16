@@ -11,7 +11,8 @@ Personne ne publie sans relecture : la mise à jour est proposée sous forme de 
 3. `npm run validate && npm test && npm run build` doivent passer.
 4. Une *pull request* est ouverte avec le compte rendu (modèle plus bas).
 5. Relecture humaine, puis fusion : le site est republié automatiquement.
-6. Une semaine sautée ne casse rien : le site continue d'afficher la date de l'état des données.
+6. Message de fin de passage (demandé par le responsable du site, à chaque mise à jour, même sans nouveauté) : un message en anglais qui commence par « France 2027 update ready for review » (ou « France 2027: nothing new this time »), avec le lien de la *pull request*, le nombre de changements, ce qui demande un arbitrage, la durée du passage et une **estimation du coût**. Pour le coût : compter ses appels d'outils, recherches et pages lues ; estimer les jetons d'entrée relus sur tout le passage (environ la somme de la taille du contexte à chaque étape, surtout en cache) et les jetons de sortie ; donner une fourchette en équivalent API aux prix de Claude Opus 5.5 (4 $ par million en entrée hors cache, 0,20 $ en cache, 20 $ en sortie). Préciser que c'est une estimation, que le passage consomme l'abonnement Claude sans facture séparée, et que GitHub Actions est gratuit sur ce dépôt public.
+7. Une semaine sautée ne casse rien : le site continue d'afficher la date de l'état des données.
 
 ## Versions archivées
 
