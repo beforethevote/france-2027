@@ -1,0 +1,58 @@
+name: Comparaison visuelle
+
+# Screenshots of the site before and after a pull request, for the reviewer.
+# Informational: this job never blocks a merge. See design-system/GOVERNANCE.md.
+
+on:
+  pull_request:
+    paths:
+      - "src/**"
+      - "design-system/**"
+      - "brand/**"
+      - "index.html"
+      - "marque.html"
+      - "vite.config.ts"
+      - "package-lock.json"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: visuel-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout the pull request
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Checkout the base branch
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.base_ref || 'main' }}
+          path: base
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - name: Build after
+        run: npm ci && npm run build
+      - name: Build before
+        working-directory: base
+        run: npm ci && npm run build
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Compare
+        run: npm run visual-diff -- base/dist dist visual-report
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: regression-visuelle
+          path: visual-report
+          retention-days: 14

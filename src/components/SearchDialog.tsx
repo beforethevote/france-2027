@@ -26,7 +26,7 @@ export function SearchDialog({ open, onClose }: { open: boolean; onClose: () => 
   };
   return (
     <div className="fixed inset-0 z-[60] flex items-start justify-center p-3 pt-[8vh]" role="dialog" aria-modal="true" aria-label="Recherche">
-      <button type="button" aria-label="Fermer la recherche" tabIndex={-1} className="absolute inset-0 cursor-default bg-black/40" onClick={onClose} />
+      <button type="button" aria-label="Fermer la recherche" tabIndex={-1} className="absolute inset-0 cursor-default bg-scrim/40" onClick={onClose} />
       <div className="relative w-full max-w-2xl overflow-hidden rounded-lg border border-line-strong bg-paper" onKeyDown={onKey}>
         <label className="flex items-center gap-3 border-b border-line px-4">
           <Search size={18} className="text-muted" aria-hidden="true" /><span className="sr-only">Rechercher dans tout le site</span>

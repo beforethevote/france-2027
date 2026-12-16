@@ -33,6 +33,7 @@ Reuse these before writing new markup. All of them read the tokens only (`design
 | `Avatar` | Candidate portrait « Out of frame » | Same size for everyone in a given list, no colour. Initials on the hatch when there is no free photo (D-19) |
 | `PortraitCredit` | Credit of a portrait | Author, year, licence and original page. Required wherever a portrait is shown large |
 | `CandidateName` | Name that opens the candidate drawer | `.link` style |
+| `Field` | A label and its value in a detail list (`<dl>`) | Label in `.label`, value in `ink-2`; only inside a `<dl>` |
 | `StatusBadge` | Candidacy status | Ink tag for « déclarée / validée », dashed for « potentielle », struck through for « retirée » |
 
 Candidates are always listed in alphabetical order. No colour is ever attached to a candidate or a party (D-02).
