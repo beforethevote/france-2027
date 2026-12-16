@@ -3,15 +3,18 @@ import { Bookmark, BookmarkCheck, X } from "lucide-react";
 import { useApp } from "@/state/app";
 import { frDate, initials, NO_POSITION, STATUS_LABEL, STATUS_SHORT } from "@/lib/format";
 import { isBookmarked, toggleBookmark, type Bookmark as Bm } from "@/lib/notebook";
+import { sectionOf } from "@/lib/chapters";
 import { PORTRAITS } from "@/lib/portraits";
 import type { Candidate, Status } from "@/types/schemas";
 
-export function Section({ id, letter, title, lead, children, aside }: { id: string; letter?: string; title: string; lead?: ReactNode; children: ReactNode; aside?: ReactNode }) {
+export function Section({ id, title, lead, children, aside }: { id: string; title: string; lead?: ReactNode; children: ReactNode; aside?: ReactNode }) {
+  const { chapter } = useApp();
+  const page = sectionOf(id)?.chapter;
   return (
-    <section id={id} aria-labelledby={`${id}-titre`} className="rule-double py-10 md:py-14">
+    <section id={id} hidden={chapter !== "tout" && chapter !== page?.id} aria-labelledby={`${id}-titre`} className="rule-double scroll-mt-6 py-10 lg:scroll-mt-0 md:py-14">
       <header className="mb-8 flex flex-wrap items-end justify-between gap-4">
         <div className="max-w-3xl">
-          {letter && <p className="kicker">Partie {letter}</p>}
+          {page && page.sections.length > 1 && <p className="kicker">{page.label}</p>}
           <h2 id={`${id}-titre`} className="t-h2 mt-1">
             <a href={`#${id}`} className="decoration-line-strong decoration-1 underline-offset-4 hover:underline">{title}</a>
           </h2>

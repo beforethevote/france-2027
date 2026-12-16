@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { BookmarkButton, Cites, Field, Note, Section, Verified } from "@/components/ui";
+import { ProposalWall } from "@/graphics/ProposalWall";
 import { useApp } from "@/state/app";
 import { MARKER_LABEL, TYPE_LABEL } from "@/lib/format";
 import { setStance, STANCE_LABEL, type Stance } from "@/lib/notebook";
@@ -56,7 +57,9 @@ export function Flagship() {
   const props = store.proposals.filter((p) => p.candidate === cand && p.flagship);
   const c = store.candidate(cand);
   return (
-    <Section id="propositions" letter="E" title="Les cinq propositions phares" lead={<p>Pour chaque candidat documenté, jusqu'à cinq mesures centrales, décrites avec les mêmes huit rubriques. Quand moins de cinq mesures sont documentées, la liste s'arrête là.</p>}>
+    <Section id="propositions" title="Les cinq propositions phares" lead={<p>Pour chaque candidat documenté, jusqu'à cinq mesures centrales, décrites avec les mêmes huit rubriques. Quand moins de cinq mesures sont documentées, la liste s'arrête là.</p>}>
+      <ProposalWall />
+      <h3 className="mb-3 font-serif text-xl font-bold">Les fiches complètes</h3>
       <div className="no-print flex flex-wrap gap-1.5" role="tablist" aria-label="Choisir un candidat">
         {withProps.map((x) => <button key={x.id} role="tab" aria-selected={cand === x.id} aria-pressed={cand === x.id} type="button" className="btn btn-sm" onClick={() => setCand(x.id)}>{x.name}</button>)}
       </div>

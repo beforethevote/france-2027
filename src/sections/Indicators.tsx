@@ -2,6 +2,8 @@ import { useEffect, useMemo, useState } from "react";
 import { Download } from "lucide-react";
 import { BookmarkButton, Cites, Field, Note, Section, Verified } from "@/components/ui";
 import { HBars, SeriesChart } from "@/charts";
+import { HundredEuros } from "@/graphics/HundredEuros";
+import { Spark } from "@/graphics/Spark";
 import { useApp } from "@/state/app";
 import { frNumber, signed } from "@/lib/format";
 import { toCsv, trend } from "@/lib/filters";
@@ -94,12 +96,14 @@ export function Indicators() {
   const { store, focus } = useApp();
   const [theme, setTheme] = useState("tous");
   const [open, setOpen] = useState("dette");
-  useEffect(() => { if (focus?.kind === "indicateur") { setTheme("tous"); setOpen(focus.id); } }, [focus]);
+  useEffect(() => { if (focus?.kind === "indicateur") { setTheme("tous"); setOpen(focus.id); setTimeout(() => document.getElementById("indicateur-detail")?.scrollIntoView({ block: "start" }), 80); } }, [focus]);
   const themes = useMemo(() => [...new Set(store.indicators.map((i) => i.theme))], [store]);
   const list = store.indicators.filter((i) => theme === "tous" || i.theme === theme);
   const current = store.indicators.find((i) => i.id === open) ?? list[0];
   return (
-    <Section id="chiffres" letter="B" title="La France en chiffres" lead={<p>{store.indicators.length} indicateurs issus de la statistique publique. Pour chacun : la définition, la période, la source et ce que le chiffre ne dit pas.</p>}>
+    <Section id="chiffres" title="La France en chiffres" lead={<p>{store.indicators.length} indicateurs issus de la statistique publique. Pour chacun : la définition, la période, la source et ce que le chiffre ne dit pas.</p>}>
+      <HundredEuros />
+      <h3 id="indicateurs" className="mb-4 scroll-mt-28 font-serif text-xl font-bold lg:scroll-mt-20">Tous les indicateurs</h3>
       <div className="no-print mb-5 flex flex-wrap gap-1.5" role="group" aria-label="Filtrer par thème">
         <button type="button" className="btn btn-sm" aria-pressed={theme === "tous"} onClick={() => setTheme("tous")}>Tous</button>
         {themes.map((t) => <button key={t} type="button" className="btn btn-sm" aria-pressed={theme === t} onClick={() => setTheme(t)}>{store.themeLabel(t)}</button>)}
@@ -114,6 +118,7 @@ export function Indicators() {
               <span className="num font-serif text-3xl font-bold leading-tight">{frNumber(i.latest.v, i.decimals)}</span>
               <span className="text-xs text-muted">{i.unit} · {i.latest.period}</span>
               {t.length > 0 && <span className="num mt-1 text-xs text-muted">{t.map(([y, v]) => `${signed(v!, i.decimals)} en ${y} ans`).join(" · ")}</span>}
+              <Spark ind={i} />
             </button>
           );
         })}

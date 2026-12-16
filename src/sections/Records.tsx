@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { Search } from "lucide-react";
 import { CandidateName, Cites, Empty, Note, Section, Segmented, Select, Verified } from "@/components/ui";
+import { VerdictWall } from "@/graphics/VerdictWall";
 import { useApp } from "@/state/app";
 import { frDate, norm } from "@/lib/format";
 
@@ -15,8 +16,10 @@ export function FactChecks() {
   const cands = [...new Set(fc.items.map((f) => f.candidate))].map((id) => store.candidate(id)!).sort((a, b) => a.sortKey.localeCompare(b.sortKey, "fr"));
   const list = fc.items.filter((f) => (verdict === "tous" || f.verdict === verdict) && (cand === "tous" || f.candidate === cand) && (!q.trim() || norm(`${f.claim} ${f.finding}`).includes(norm(q.trim()))));
   return (
-    <Section id="verifications" letter="K" title="Affirmations vérifiées" lead={<p>Des chiffres avancés en campagne, confrontés aux sources publiques. Le résultat décrit ce que montre la comparaison, sans étiquette « vrai » ou « faux ».</p>}>
+    <Section id="verifications" title="Affirmations vérifiées" lead={<p>Des chiffres avancés en campagne, confrontés aux sources publiques. Le résultat décrit ce que montre la comparaison, sans étiquette « vrai » ou « faux ».</p>}>
       <Note>{fc.note}</Note>
+      <div className="mt-8"><VerdictWall /></div>
+      <h3 className="font-serif text-xl font-bold">Les vérifications complètes</h3>
       <div className="no-print mt-5 grid gap-3 md:grid-cols-3">
         <label className="relative block"><span className="label">Recherche</span>
           <Search size={16} className="pointer-events-none absolute bottom-3 left-3 text-muted" aria-hidden="true" />
@@ -53,7 +56,7 @@ export function History() {
   const events = useMemo(() => [...store.timeline.events].filter((e) => type === "tous" || e.type === type).sort((a, b) => b.date.localeCompare(a.date)), [store, type]);
   const evol = store.candidates.flatMap((c) => c.evolutions.map((e) => ({ c, e })));
   return (
-    <Section id="historique" letter="L" title="Chronologie et cohérence" lead={<p>Les étapes de la campagne, puis les changements de position relevés entre deux versions d'un programme.</p>}>
+    <Section id="historique" title="Chronologie et cohérence" lead={<p>Les étapes de la campagne, puis les changements de position relevés entre deux versions d'un programme.</p>}>
       <div className="no-print"><Segmented label="Type d'événement" value={type} onChange={setType} options={[{ value: "tous", label: "Tout" }, ...Object.entries(store.timeline.types).map(([value, label]) => ({ value, label }))]} /></div>
       <ol className="mt-5 border-l border-line-strong">
         {events.map((e) => (
@@ -88,11 +91,11 @@ export function Powers() {
   const { store, focus, go } = useApp();
   const inst = store.institutions;
   const [path, setPath] = useState<string>(inst.pathways[0].id);
-  useEffect(() => { if (focus?.kind === "voie") setPath(focus.id); }, [focus]);
+  useEffect(() => { if (focus?.kind === "voie") { setPath(focus.id); setTimeout(() => document.getElementById("pouvoirs")?.scrollIntoView(), 80); } }, [focus]);
   const p = inst.pathways.find((x) => x.id === path)!;
   const linked = store.proposals.filter((x) => x.path === path);
   return (
-    <Section id="pouvoirs" letter="M" title="Ce que peut faire un président" lead={<p>{inst.intro}</p>}>
+    <Section id="pouvoirs" title="Ce que peut faire un président" lead={<p>{inst.intro}</p>}>
       <div className="grid gap-px overflow-hidden rounded-md border border-line bg-line md:grid-cols-2 xl:grid-cols-3">
         {inst.actors.map((a) => (
           <article key={a.id} className="flex flex-col gap-2 bg-surface p-5">
@@ -112,9 +115,9 @@ export function Powers() {
       </div>
       <div className="card mt-4 p-5 md:p-7">
         <p className="text-[0.95rem] text-ink-2">{p.summary}</p>
-        <ol className="mt-5 grid gap-3 md:grid-flow-col md:auto-cols-fr">
+        <ol key={p.id} className="parcours mt-5 grid gap-3 md:grid-flow-col md:auto-cols-fr">
           {p.steps.map((s, i) => (
-            <li key={s.title} className="relative border border-line bg-paper p-4">
+            <li key={s.title} style={{ animationDelay: `${i * 260}ms` }} className="relative border border-line bg-paper p-4">
               <span className="num font-mono text-xs text-muted">Étape {i + 1}</span>
               <p className="mt-1 font-medium leading-snug">{s.title}</p>
               <p className="mt-1 text-sm text-ink-2">{s.text}</p>
@@ -142,7 +145,7 @@ export function Practical() {
   const { store } = useApp();
   const e = store.election;
   return (
-    <Section id="pratique" letter="P" title="Informations pratiques" lead={<p>S'inscrire, voter, donner procuration. Ces informations viennent des sites officiels consultés ; en cas de doute, la mairie ou le consulat font foi.</p>}>
+    <Section id="pratique" title="Informations pratiques" lead={<p>S'inscrire, voter, donner procuration. Ces informations viennent des sites officiels consultés ; en cas de doute, la mairie ou le consulat font foi.</p>}>
       <div className="grid gap-px overflow-hidden rounded-md border border-line bg-line md:grid-cols-2">
         {e.practical.map((p) => <article key={p.title} className="flex flex-col gap-2 bg-surface p-5"><h3 className="font-serif text-lg font-bold">{p.title}</h3><p className="text-sm text-ink-2">{p.text}</p><div className="mt-auto pt-1"><Cites ids={p.sources} label={null} /></div></article>)}
       </div>

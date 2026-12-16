@@ -47,7 +47,7 @@ export function Impact() {
   const vat = vatScenario(bill, vatShare / 100, pass / 100);
 
   return (
-    <Section id="impact" letter="I" title="Ce que cela changerait" lead={<p>Quatre simulateurs simples, construits uniquement sur des règles documentées. Ce sont des scénarios, pas des promesses de résultat. Ce que vous saisissez reste dans votre navigateur : rien n'est envoyé.</p>}>
+    <Section id="impact" title="Ce que cela changerait" lead={<p>Quatre simulateurs simples, construits uniquement sur des règles documentées. Ce sont des scénarios, pas des promesses de résultat. Ce que vous saisissez reste dans votre navigateur : rien n'est envoyé.</p>}>
       <div className="space-y-6">
         <Calc title="Âge de départ à la retraite" who="Règle en vigueur comparée à l'âge cible de chaque programme."
           formula="écart = âge cible du programme − âge légal en vigueur pour votre génération"

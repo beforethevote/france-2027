@@ -9,7 +9,7 @@ export function Spectrum() {
   const qs = d.questions.map((id) => store.questions.find((q) => q.id === id)!).filter(Boolean);
   const families = store.active.filter((c) => c.coverage === "detaillee");
   return (
-    <Section id="echiquier" letter="D" title="L'échiquier politique" lead={<p>Un seul axe gauche-droite ne suffit pas. Ce site ne place personne sur une carte : aucune source consultée ne fournit de coordonnées, et en inventer serait trompeur. Il montre, pour six dimensions, ce que chaque candidat propose réellement.</p>}>
+    <Section id="echiquier" title="L'échiquier politique" lead={<p>Un seul axe gauche-droite ne suffit pas. Ce site ne place personne sur une carte : aucune source consultée ne fournit de coordonnées, et en inventer serait trompeur. Il montre, pour six dimensions, ce que chaque candidat propose réellement.</p>}>
       <div className="no-print flex flex-wrap gap-1.5" role="tablist" aria-label="Dimensions">
         {store.themes.dimensions.map((x) => <button key={x.id} role="tab" aria-selected={dim === x.id} aria-pressed={dim === x.id} type="button" className="btn btn-sm" onClick={() => setDim(x.id)}>{x.label}</button>)}
       </div>

@@ -1,6 +1,7 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { ExternalLink, Search } from "lucide-react";
 import { Avatar, BookmarkButton, Cites, Drawer, Empty, Field, Note, PortraitCredit, Section, Segmented, StatusBadge, Verified } from "@/components/ui";
+import { useFlip } from "@/hooks/useMotion";
 import { useApp } from "@/state/app";
 import { filterCandidates, MAX_COMPARE, toggleCompare } from "@/lib/filters";
 import { frDate, NO_POSITION, PROGRAMME_LABEL, STATUS_LABEL } from "@/lib/format";
@@ -58,23 +59,25 @@ export function Candidates() {
   const [status, setStatus] = useState("en_lice");
   const [coverage, setCoverage] = useState("toutes");
   const [query, setQuery] = useState("");
+  const grid = useRef<HTMLDivElement>(null);
+  const capture = useFlip(grid);
   const list = filterCandidates(store.candidates, { status, coverage, query });
   return (
-    <Section id="candidats" letter="C" title="Les candidats" lead={<p>{store.candidates.length} candidatures recensées, classées par ordre alphabétique. Aucune n'est encore validée par le Conseil constitutionnel : la liste officielle sera publiée en mars 2027.</p>}>
+    <Section id="candidats" title="Les candidats" lead={<p>{store.candidates.length} candidatures recensées, classées par ordre alphabétique. Aucune n'est encore validée par le Conseil constitutionnel : la liste officielle sera publiée en mars 2027.</p>}>
       <div className="no-print mb-5 grid gap-3 md:grid-cols-[1fr_auto] md:items-end">
         <label className="relative block">
           <span className="sr-only">Chercher un candidat ou un parti</span>
           <Search size={16} className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-muted" aria-hidden="true" />
           <input className="input pl-9" type="search" placeholder="Chercher un nom ou un parti" value={query} onChange={(e) => setQuery(e.target.value)} />
         </label>
-        <Segmented label="Niveau de documentation" value={coverage} onChange={setCoverage} options={[{ value: "toutes", label: "Toutes les fiches" }, { value: "detaillee", label: "Fiches détaillées" }]} />
+        <Segmented label="Niveau de documentation" value={coverage} onChange={(v) => { capture(); setCoverage(v); }} options={[{ value: "toutes", label: "Toutes les fiches" }, { value: "detaillee", label: "Fiches détaillées" }]} />
       </div>
-      <div className="no-print mb-5"><Segmented label="Statut de la candidature" value={status} onChange={setStatus} options={[{ value: "en_lice", label: "Déclarées et investies" }, { value: "potentielle", label: "Potentielles" }, { value: "retiree", label: "Retirées" }, { value: "tous", label: "Toutes" }]} /></div>
+      <div className="no-print mb-5"><Segmented label="Statut de la candidature" value={status} onChange={(v) => { capture(); setStatus(v); }} options={[{ value: "en_lice", label: "Déclarées et investies" }, { value: "potentielle", label: "Potentielles" }, { value: "retiree", label: "Retirées" }, { value: "tous", label: "Toutes" }]} /></div>
       <p className="mb-3 text-sm text-muted" aria-live="polite">{list.length} candidature{list.length > 1 ? "s" : ""} affichée{list.length > 1 ? "s" : ""}.</p>
-      {list.length === 0 ? <Empty>Aucune candidature ne correspond à ces critères.</Empty> : (
+      <div ref={grid}>{list.length === 0 ? <Empty>Aucune candidature ne correspond à ces critères.</Empty> : (
         <ul className="grid overflow-hidden rounded-md border-l border-t border-line sm:grid-cols-2 xl:grid-cols-3">
           {list.map((c) => (
-            <li key={c.id} className="border-b border-r border-line bg-surface">
+            <li key={c.id} data-flip={c.id} className="border-b border-r border-line bg-surface">
               <button type="button" onClick={() => openCandidate(c.id)} className="flex h-full w-full items-start gap-3 p-4 text-left transition-colors hover:bg-surface-2">
                 <Avatar c={c} lazy />
                 <span className="min-w-0 flex-1">
@@ -86,7 +89,7 @@ export function Candidates() {
             </li>
           ))}
         </ul>
-      )}
+      )}</div>
       <p className="mt-4 text-xs text-muted">Les fiches détaillées concernent les huit candidats dont des éléments de programme ont pu être lus à la source. Ce choix tient à la disponibilité des documents au 14 décembre 2026, pas à un jugement sur les candidatures.</p>
     </Section>
   );

@@ -1,6 +1,7 @@
 import { createContext, useContext } from "react";
 import type { Store } from "@/lib/data";
 import type { Notebook } from "@/lib/notebook";
+import type { ChapterId } from "@/lib/chapters";
 
 export type Focus = { kind: string; id: string; n: number } | null;
 export type AppCtx = {
@@ -15,6 +16,8 @@ export type AppCtx = {
   toast: (message: string) => void;
   compare: string[];
   setCompare: (ids: string[]) => void;
+  /** Page affichée ; « tout » montre le site entier. */
+  chapter: ChapterId;
 };
 export const Ctx = createContext<AppCtx | null>(null);
 export function useApp(): AppCtx {

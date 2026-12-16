@@ -22,7 +22,7 @@ export function Polls() {
     exportFile("france2027-sondages.csv", toCsv(rows), "text/csv").then((r) => toast(EXPORT_MESSAGE[r]));
   };
   return (
-    <Section id="sondages" letter="N" title="Les sondages" lead={<p>{pol.intro}</p>} aside={<button type="button" className="btn btn-sm" onClick={csv}><Download size={15} aria-hidden="true" /> Toutes les enquêtes (CSV)</button>}>
+    <Section id="sondages" title="Les sondages" lead={<p>{pol.intro}</p>} aside={<button type="button" className="btn btn-sm" onClick={csv}><Download size={15} aria-hidden="true" /> Toutes les enquêtes (CSV)</button>}>
       <ul className="mb-6 grid gap-2 text-sm text-ink-2 md:grid-cols-2">{pol.caveats.map((c) => <li key={c} className="border-l-2 border-line-strong pl-3">{c}</li>)}</ul>
       <div className="grid gap-6 lg:grid-cols-[19rem_1fr]">
         <div className="no-print">

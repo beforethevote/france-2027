@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Star } from "lucide-react";
 import { BookmarkButton, CandidateName, Cites, NoPosition, Section, Verified } from "@/components/ui";
+import { PositionMatrix } from "@/graphics/PositionMatrix";
 import { useApp } from "@/state/app";
 import { NO_POSITION } from "@/lib/format";
 import { toggleTheme } from "@/lib/notebook";
@@ -18,7 +19,9 @@ export function Questions() {
   const qs = store.questions.filter((q) => q.theme === theme);
   const others = store.active.length - store.detailed.length;
   return (
-    <Section id="questions" letter="F" title="Les grandes questions" lead={<p>{store.themes.themes.length} thèmes, {store.questions.length} questions précises. Pour chacune : le contexte chiffré, puis la réponse de chaque candidat quand elle est documentée.</p>}>
+    <Section id="questions" title="Les grandes questions" lead={<p>{store.themes.themes.length} thèmes, {store.questions.length} questions précises. Pour chacune : le contexte chiffré, puis la réponse de chaque candidat quand elle est documentée.</p>}>
+      <PositionMatrix />
+      <h3 className="mb-4 font-serif text-xl font-bold">Toutes les réponses, question par question</h3>
       <div className="grid gap-6 lg:grid-cols-[15rem_1fr]">
         <div className="no-print">
           <label className="lg:hidden"><span className="label">Thème</span>

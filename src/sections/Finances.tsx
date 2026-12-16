@@ -9,7 +9,7 @@ export function Finances() {
   const [all, setAll] = useState(false);
   const progs = store.programmes.filter((p) => all || p.status !== "non_documente").sort((a, b) => (store.candidate(a.candidate)?.sortKey ?? "").localeCompare(store.candidate(b.candidate)?.sortKey ?? "", "fr"));
   return (
-    <Section id="finances" letter="J" title="Programmes et finances publiques" lead={<p>{pf.intro}</p>}>
+    <Section id="finances" title="Programmes et finances publiques" lead={<p>{pf.intro}</p>}>
       <h3 className="font-serif text-xl font-bold">Le point de départ</h3>
       <dl className="mt-3 grid gap-px overflow-hidden rounded-md border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
         {pf.keyFigures.map((k) => (

@@ -1,6 +1,7 @@
 import { useMemo, useState } from "react";
 import { Download, ExternalLink, Search } from "lucide-react";
 import { BookmarkButton, Drawer, Empty, Field, Note, Section, Select } from "@/components/ui";
+import { SourceWall } from "@/graphics/SourceWall";
 import { useApp } from "@/state/app";
 import { CATEGORY_LABEL, frDate, norm } from "@/lib/format";
 import { collectSourceRefs } from "@/lib/integrity";
@@ -56,6 +57,7 @@ export function Registry() {
   return (
     <Section id="sources" title="Registre des sources" lead={<p>{store.sources.length} documents, tous ouverts et lus avant d'être cités. Chaque source porte un identifiant stable, une date de consultation et ses limites.</p>}
       aside={<><button type="button" className="btn btn-sm" onClick={csv}><Download size={15} aria-hidden="true" /> Sources (CSV)</button><button type="button" className="btn btn-sm" onClick={json}><Download size={15} aria-hidden="true" /> Toutes les données (JSON)</button></>}>
+      <SourceWall />
       <div className="no-print grid gap-3 md:grid-cols-3">
         <label className="relative block"><span className="label">Recherche</span><Search size={16} className="pointer-events-none absolute bottom-3 left-3 text-muted" aria-hidden="true" /><input className="input mt-1 pl-9" type="search" placeholder="Titre, organisme, identifiant" value={q} onChange={(e) => setQ(e.target.value)} /></label>
         <Select label="Catégorie" value={cat} onChange={setCat} options={[{ value: "toutes", label: "Toutes" }, ...Object.entries(CATEGORY_LABEL).map(([value, label]) => ({ value, label }))]} />
