@@ -19,10 +19,13 @@
 | Solde commercial 2025 | −69,2 Md€ (première estimation) | −65,2 Md€ (révisé) |
 | Coût de la suppression de la CSG (Attal) | environ 40 Md€ (programme) | 40 à 50 Md€ (site) |
 | Trajectoire Retailleau | 197 Md€ annoncés | 96 Md€ de postes détaillés |
+| Cour de cassation, 16 décembre 2026 | Une question prioritaire de constitutionnalité « jugée irrecevable » (Public Sénat, SRC-0079) | Onze questions non transmises au Conseil constitutionnel (Le Club des juristes, SRC-0080) |
+| Statut de Bernard Cazeneuve | Candidat annoncé (Toute l'Europe, SRC-0008) | Soutient la candidature de Raphaël Glucksmann ; avait « un temps envisagé » de se présenter (LCP, 18 décembre 2026, SRC-0081) |
 
 ## Questions ouvertes
 
-- Marine Le Pen sera-t-elle sur la liste arrêtée par le Conseil constitutionnel ? Les juristes cités par Public Sénat divergent.
+- Marine Le Pen sera-t-elle sur la liste arrêtée par le Conseil constitutionnel ? Les juristes cités par Public Sénat divergent. Les QPC ne sont pas transmises (16 décembre 2026) ; audience sur le pourvoi le 4 mars 2027.
+- Bernard Cazeneuve a-t-il formellement renoncé à sa candidature ? LCP (18 décembre 2026) ne le dit pas.
 - Y aura-t-il une primaire de la droite et du centre en janvier 2027, et avec qui ?
 - Le scrutin sera-t-il avancé d'une semaine ? Le gouvernement disait non le 25 novembre 2026.
 - Xavier Bertrand officialisera-t-il sa candidature ?

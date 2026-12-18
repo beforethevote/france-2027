@@ -7,7 +7,7 @@
     "SRC-0002",
     "SRC-0005"
   ],
-  "verified": "2026-12-14",
+  "verified": "2026-12-18",
   "milestones": [
     {
       "date": "2026-07-01",
@@ -28,9 +28,11 @@
     },
     {
       "date": "2026-12-16",
-      "label": "La Cour de cassation examine les questions prioritaires de constitutionnalité déposées dans le dossier de Marine Le Pen.",
-      "status": "prevu",
+      "label": "La Cour de cassation refuse de transmettre au Conseil constitutionnel les questions prioritaires de constitutionnalité déposées dans le dossier de Marine Le Pen.",
+      "status": "fait",
       "sources": [
+        "SRC-0079",
+        "SRC-0080",
         "SRC-0012"
       ]
     },
@@ -52,9 +54,11 @@
     },
     {
       "date": "2027-03-04",
-      "label": "Audience attendue à la Cour de cassation sur le pourvoi de Marine Le Pen (« devrait se tenir »).",
+      "label": "Audience à la Cour de cassation sur le pourvoi de Marine Le Pen ; arrêt attendu environ quatre semaines plus tard, avant le premier tour.",
       "status": "prevu",
       "sources": [
+        "SRC-0079",
+        "SRC-0080",
         "SRC-0012"
       ]
     },

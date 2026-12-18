@@ -2,12 +2,292 @@
   "intro": "Un sondage décrit des intentions de vote à une date donnée, pour une liste de candidats donnée. Ce n'est pas une prévision. Les hypothèses qui ne testent pas les mêmes candidats ne se comparent pas entre elles : chaque tableau se lit séparément.",
   "caveats": [
     "À quatre mois du scrutin, la liste officielle des candidats n'existe pas : elle sera arrêtée par le Conseil constitutionnel en mars 2027.",
-    "Marine Tondelier, testée dans ces enquêtes, a retiré sa candidature le 13 décembre 2026, après le terrain.",
+    "Marine Tondelier, testée dans les enquêtes Ipsos bva et Odoxa, a retiré sa candidature le 13 décembre 2026, après leur terrain. L'enquête Ifop du 14 au 16 décembre ne la teste plus.",
     "Une marge d'erreur s'applique à chaque score ; deux scores proches ne sont pas forcément différents.",
-    "Seules deux enquêtes ont été lues dans leur notice d'origine. Ce relevé n'est pas un historique complet."
+    "Seules trois enquêtes ont été lues dans leur notice d'origine. Ce relevé n'est pas un historique complet."
   ],
-  "verified": "2026-12-14",
+  "verified": "2026-12-18",
   "polls": [
+    {
+      "id": "ifop-2026-12",
+      "institute": "Ifop-Fiducial",
+      "sponsors": "LCI, Le Figaro, Sud Radio",
+      "round": 1,
+      "fieldStart": "2026-12-14",
+      "fieldEnd": "2026-12-16",
+      "published": "2026-12-16",
+      "sample": 1605,
+      "sampleNote": "1 605 personnes inscrites sur les listes électorales, extraites d'un échantillon de 1 703 personnes représentatif des 18 ans et plus ; scores en pourcentage des suffrages exprimés.",
+      "method": "Questionnaire auto-administré en ligne, méthode des quotas (sexe, âge, profession), après stratification par région et catégorie d'agglomération. 9e vague du baromètre Ifop-Fiducial.",
+      "margin": "Environ ±1,5 point pour un score de 10 % sur 1 500 personnes (tableau de la notice).",
+      "sources": [
+        "SRC-0078",
+        "SRC-0077"
+      ],
+      "limits": "Tableaux lus par extraction automatique du PDF. Ni Delphine Batho ni Marine Tondelier ne sont testées. Gabriel Attal, Bruno Retailleau, Natacha Polony et Teddy Riner ne figurent que dans la première hypothèse.",
+      "hypotheses": [
+        {
+          "id": "ifop-h1",
+          "label": "Offre élargie, après le retrait de Marine Tondelier",
+          "base": null,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 31.5
+            },
+            {
+              "candidate": "melenchon",
+              "v": 19
+            },
+            {
+              "candidate": "lisnard",
+              "v": 17
+            },
+            {
+              "candidate": "glucksmann",
+              "v": 11.5
+            },
+            {
+              "candidate": "philippe",
+              "v": 6
+            },
+            {
+              "candidate": "attal",
+              "v": 3
+            },
+            {
+              "candidate": "retailleau",
+              "v": 2.5
+            },
+            {
+              "candidate": "zemmour",
+              "v": 2.5
+            },
+            {
+              "candidate": "roussel",
+              "v": 2
+            },
+            {
+              "candidate": "villepin",
+              "v": 1.5
+            },
+            {
+              "candidate": "dupont-aignan",
+              "v": 1
+            },
+            {
+              "candidate": "polony",
+              "v": 1
+            },
+            {
+              "candidate": "riner",
+              "v": 1
+            },
+            {
+              "candidate": "arthaud",
+              "v": 0.5
+            }
+          ]
+        },
+        {
+          "id": "ifop-h2",
+          "label": "Lisnard et Philippe candidats, sans Attal ni Retailleau",
+          "base": null,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 33
+            },
+            {
+              "candidate": "melenchon",
+              "v": 20
+            },
+            {
+              "candidate": "lisnard",
+              "v": 18.5
+            },
+            {
+              "candidate": "glucksmann",
+              "v": 12
+            },
+            {
+              "candidate": "philippe",
+              "v": 8
+            },
+            {
+              "candidate": "zemmour",
+              "v": 3
+            },
+            {
+              "candidate": "roussel",
+              "v": 2.5
+            },
+            {
+              "candidate": "villepin",
+              "v": 2
+            },
+            {
+              "candidate": "dupont-aignan",
+              "v": 1
+            }
+          ]
+        },
+        {
+          "id": "ifop-h3",
+          "label": "Philippe seul candidat de la droite et du centre",
+          "base": null,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 35.5
+            },
+            {
+              "candidate": "melenchon",
+              "v": 21.5
+            },
+            {
+              "candidate": "philippe",
+              "v": 16.5
+            },
+            {
+              "candidate": "glucksmann",
+              "v": 15.5
+            },
+            {
+              "candidate": "zemmour",
+              "v": 5
+            },
+            {
+              "candidate": "roussel",
+              "v": 3
+            },
+            {
+              "candidate": "dupont-aignan",
+              "v": 2.5
+            },
+            {
+              "candidate": "arthaud",
+              "v": 0.5
+            }
+          ]
+        },
+        {
+          "id": "ifop-h4",
+          "label": "Lisnard seul candidat de la droite et du centre",
+          "base": null,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 33
+            },
+            {
+              "candidate": "lisnard",
+              "v": 23
+            },
+            {
+              "candidate": "melenchon",
+              "v": 21.5
+            },
+            {
+              "candidate": "glucksmann",
+              "v": 15
+            },
+            {
+              "candidate": "roussel",
+              "v": 3
+            },
+            {
+              "candidate": "zemmour",
+              "v": 2.5
+            },
+            {
+              "candidate": "dupont-aignan",
+              "v": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ifop-2026-12-t2",
+      "institute": "Ifop-Fiducial",
+      "sponsors": "LCI, Le Figaro, Sud Radio",
+      "round": 2,
+      "fieldStart": "2026-12-14",
+      "fieldEnd": "2026-12-16",
+      "published": "2026-12-16",
+      "sample": 1605,
+      "sampleNote": "1 605 personnes inscrites sur les listes électorales, extraites d'un échantillon de 1 703 personnes représentatif des 18 ans et plus ; scores en pourcentage des suffrages exprimés.",
+      "method": "Questionnaire auto-administré en ligne, méthode des quotas (sexe, âge, profession), après stratification par région et catégorie d'agglomération. 9e vague du baromètre Ifop-Fiducial.",
+      "margin": "Environ ±1,5 point pour un score de 10 % sur 1 500 personnes (tableau de la notice).",
+      "sources": [
+        "SRC-0078",
+        "SRC-0077"
+      ],
+      "limits": "Duels hypothétiques : rien n'indique quels candidats seront au second tour.",
+      "hypotheses": [
+        {
+          "id": "ifop-t2-a",
+          "label": "Le Pen – Mélenchon",
+          "base": null,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 66
+            },
+            {
+              "candidate": "melenchon",
+              "v": 34
+            }
+          ]
+        },
+        {
+          "id": "ifop-t2-b",
+          "label": "Le Pen – Glucksmann",
+          "base": null,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 55
+            },
+            {
+              "candidate": "glucksmann",
+              "v": 45
+            }
+          ]
+        },
+        {
+          "id": "ifop-t2-c",
+          "label": "Le Pen – Philippe",
+          "base": null,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 57
+            },
+            {
+              "candidate": "philippe",
+              "v": 43
+            }
+          ]
+        },
+        {
+          "id": "ifop-t2-d",
+          "label": "Le Pen – Lisnard",
+          "base": null,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 51
+            },
+            {
+              "candidate": "lisnard",
+              "v": 49
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "ipsos-2026-12",
       "institute": "Ipsos bva",

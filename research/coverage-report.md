@@ -1,29 +1,29 @@
 # Rapport de couverture
 
-État au 14 décembre 2026. Une seule session de recherche a été menée ; ce rapport dit ce qu'elle a permis de vérifier et ce qui reste à faire.
+État au 18 décembre 2026. Session initiale du 14 décembre 2026, puis mise à jour du 18 décembre 2026 ; ce rapport dit ce qui a été vérifié et ce qui reste à faire.
 
 ## Chiffres clés
 
 | Élément | Nombre |
 | --- | --- |
-| Sources au registre (toutes ouvertes et lues) | 76, dont 53 primaires |
+| Sources au registre (toutes ouvertes et lues) | 81, dont 55 primaires |
 | Candidatures recensées | 51 : 32 déclarées, 3 investies, 9 potentielles, 7 retirées, 0 validée |
 | Fiches détaillées | 8 (Attal, Glucksmann, Le Pen, Lisnard, Mélenchon, Philippe, Retailleau, Villepin) |
 | Propositions phares | 38 |
 | Questions thématiques | 28, sur les 25 thèmes ; 156 positions sourcées |
 | Indicateurs | 23 (8 séries annuelles 2005–2025, 9 comparaisons européennes) |
 | Recoupements d'affirmations | 11 |
-| Tableaux de sondage | 5 (4 enquêtes, 18 hypothèses ou duels) |
-| Événements de chronologie | 20 |
+| Tableaux de sondage | 7 (5 enquêtes, 26 hypothèses ou duels) |
+| Événements de chronologie | 23 |
 
 ## Vérifié
 
 - **Calendrier et règles** : dates du scrutin, parrainages, inscription, procuration, plafonds de dépenses, temps de parole (Service-Public, info.gouv.fr, Toute l'Europe, LCP). Constitution : articles 5 à 16, 20, 24, 34, 39, 45, 47, 49, 52, 55, 61, 72 relus sur Légifrance.
 - **Candidatures** : statut et date pour 51 personnes, recoupés entre LCP, Toute l'Europe, Public Sénat et Wikipédia.
-- **Situation de Marine Le Pen** : décisions de justice et calendrier (Public Sénat, 2 novembre et 11 décembre 2026).
+- **Situation de Marine Le Pen** : décisions de justice et calendrier (Public Sénat, 2 novembre, 11 et 16 décembre 2026 ; Le Club des juristes, 17 décembre 2026).
 - **Programmes** : sites et documents de campagne des huit candidats détaillés, lus directement ; série « Europe » de Toute l'Europe pour sept d'entre eux.
 - **Statistiques** : Insee, Eurostat (API), COR, Cour des comptes, SSMSI, Citepa, Douanes, Service-Public.
-- **Sondages** : Ipsos bva (rapport complet) et Odoxa (notice) de décembre 2026.
+- **Sondages** : Ipsos bva (rapport complet), Odoxa (notice) et Ifop-Fiducial (rapport, 9e vague, 14-16 décembre) de décembre 2026.
 
 ## Incomplet
 
@@ -41,7 +41,7 @@
 
 1. Programmes de Fabien Roussel, Éric Zemmour, Nathalie Arthaud, Nicolas Dupont-Aignan, Clara Egger, Juan Branco, puis des autres candidatures déclarées.
 2. Programme complet de Marine Le Pen et de Raphaël Glucksmann dès publication ; contre-budget du RN à la source.
-3. Issue de la primaire de la droite et du centre (janvier 2027) ; décision de la Cour de cassation (QPC du 16 décembre 2026, audience du 4 mars 2027).
+3. Issue de la primaire de la droite et du centre (janvier 2027) ; décision de la Cour de cassation (QPC non transmises le 16 décembre 2026 ; audience du 4 mars 2027, arrêt attendu début avril).
 4. Chiffrages indépendants (Institut Montaigne, OFCE, IPP, Rexecode) quand ils paraîtront.
 5. Rubriques de vérification de la presse (Les Décodeurs, AFP Factuel, CheckNews, Les Surligneurs).
 6. Indicateurs manquants : éducation (PISA, dépense par élève), défense (% du PIB), prix du logement et de l'énergie, dépense publique par fonction (COFOG), contribution nette au budget européen, durée annuelle du travail, protection sociale en % du PIB.

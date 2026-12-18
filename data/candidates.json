@@ -504,7 +504,7 @@
     "family": "Gauche",
     "familyNote": null,
     "status": "declaree",
-    "statusNote": "Sources contradictoires : Toute l'Europe (14 décembre 2026) le compte parmi les candidats annoncés ; Wikipedia indique qu'il a soutenu Raphaël Glucksmann le 22 octobre 2026. À vérifier.",
+    "statusNote": "Sources contradictoires : Toute l'Europe (14 décembre 2026) le compte parmi les candidats annoncés ; Wikipedia indique qu'il a soutenu Raphaël Glucksmann le 22 octobre 2026 ; LCP (18 décembre 2026) écrit qu'il « avait un temps envisagé de se présenter » et qu'il soutient la candidature de Raphaël Glucksmann, sans parler de retrait formel. Statut à confirmer.",
     "announced": null,
     "roles": "Ancien Premier ministre.",
     "programme": {
@@ -518,9 +518,10 @@
     "coverage": "essentielle",
     "sources": [
       "SRC-0008",
-      "SRC-0010"
+      "SRC-0010",
+      "SRC-0081"
     ],
-    "verified": "2026-12-14",
+    "verified": "2026-12-18",
     "philosophy": null,
     "priorities": [],
     "record": [],
@@ -1109,7 +1110,7 @@
     "family": "Extrême droite",
     "familyNote": "Public Sénat la range à l'extrême droite ; Toute l'Europe la présente sous l'intitulé « Rassemblement national ».",
     "status": "declaree",
-    "statusNote": "Candidature annoncée le 7 juillet 2026, jour de sa condamnation en appel (inéligibilité de 45 mois dont 30 avec sursis, sans exécution provisoire). Pourvoi en cassation : audience prévue le 4 mars 2027. Des juristes divergent sur son éligibilité ; c'est le Conseil constitutionnel qui arrêtera la liste des candidats.",
+    "statusNote": "Candidature annoncée le 7 juillet 2026, jour de sa condamnation en appel (inéligibilité de 45 mois dont 30 avec sursis, sans exécution provisoire). Le 16 décembre 2026, la Cour de cassation a refusé de transmettre ses questions prioritaires de constitutionnalité au Conseil constitutionnel ; l'audience sur son pourvoi est prévue le 4 mars 2027, avec un arrêt attendu environ quatre semaines plus tard. Des juristes divergent sur son éligibilité ; c'est le Conseil constitutionnel qui arrêtera la liste des candidats.",
     "announced": "2026-07-07",
     "roles": "Candidate du Rassemblement national.",
     "programme": {
@@ -1132,9 +1133,11 @@
       "SRC-0012",
       "SRC-0021",
       "SRC-0038",
-      "SRC-0039"
+      "SRC-0039",
+      "SRC-0079",
+      "SRC-0080"
     ],
-    "verified": "2026-12-14",
+    "verified": "2026-12-18",
     "philosophy": "Les textes consultés défendent une « Europe des nations » où « seuls les gouvernements ont l'autorité et la légitimité démocratique », sans sortie de l'Union.",
     "priorities": [
       "Réforme des retraites avec départ entre 60 et 62 ans",

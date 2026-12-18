@@ -172,7 +172,7 @@
     "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
     "archivedUrl": null,
     "published": "2026-11-10",
-    "accessed": "2026-12-14",
+    "accessed": "2026-12-18",
     "category": "presse",
     "primary": false,
     "candidates": [],
@@ -186,6 +186,10 @@
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2026-12-18",
+        "result": "Relue le 18 décembre 2026 ; page mise à jour le 3 décembre, aucun changement de candidature depuis."
       }
     ]
   },
@@ -197,7 +201,7 @@
     "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
     "archivedUrl": null,
     "published": "2026-12-14",
-    "accessed": "2026-12-14",
+    "accessed": "2026-12-18",
     "category": "presse",
     "primary": false,
     "candidates": [],
@@ -211,6 +215,10 @@
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2026-12-18",
+        "result": "Relue le 18 décembre 2026 ; mise à jour du 14 décembre (retrait de Marine Tondelier) déjà prise en compte."
       }
     ]
   },
@@ -390,7 +398,7 @@
     "url": "https://www.data.gouv.fr/datasets/programmes-presidentielle-2027-qui-a-publie-son-programme-quand-et-les-mesures-par-theme-swipe-your-president",
     "archivedUrl": null,
     "published": "2026-12-11",
-    "accessed": "2026-12-14",
+    "accessed": "2026-12-18",
     "category": "reference",
     "primary": false,
     "candidates": [],
@@ -404,6 +412,10 @@
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2026-12-18",
+        "result": "Relu le 18 décembre 2026 ; jeu de données mis à jour le 14 décembre, aucun nouveau programme daté de décembre."
       }
     ]
   },
@@ -2194,6 +2206,146 @@
     "verificationHistory": [
       {
         "date": "2026-12-14",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0077",
+    "title": "L'intention de vote à l'élection présidentielle 2027",
+    "author": null,
+    "organisation": "Ifop",
+    "url": "https://www.ifopgroup.com/article/lintention-de-vote-a-lelection-presidentielle-2027/",
+    "archivedUrl": null,
+    "published": "2026-12-16",
+    "accessed": "2026-12-18",
+    "category": "sondage",
+    "primary": true,
+    "candidates": [],
+    "themes": [
+      "sondages"
+    ],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "9e vague du baromètre Ifop-Fiducial pour LCI, Le Figaro et Sud Radio ; terrain du 14 au 16 décembre 2026 ; 1 605 inscrits sur les listes électorales, extraits d'un échantillon de 1 703 personnes représentatif des 18 ans et plus ; questionnaire auto-administré en ligne, méthode des quotas.",
+    "limitations": "Page de présentation : elle ne donne pas toutes les hypothèses ; les tableaux complets sont dans le rapport (SRC-0078).",
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2026-12-18",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0078",
+    "title": "L'intention de vote à l'élection présidentielle 2027 – résultats (rapport, PDF)",
+    "author": null,
+    "organisation": "Ifop",
+    "url": "https://www.ifopgroup.com/wp-content/uploads/2026/12/123025-resultats-ensemble.pdf",
+    "archivedUrl": null,
+    "published": "2026-12-16",
+    "accessed": "2026-12-18",
+    "category": "sondage",
+    "primary": true,
+    "candidates": [],
+    "themes": [
+      "sondages"
+    ],
+    "proposalIds": [],
+    "reference": "Méthodologie p. 2, marges d'erreur p. 3, premier tour p. 6-11, second tour p. 13-17.",
+    "excerpt": "Quatre hypothèses de premier tour et quatre duels de second tour, en pourcentage des suffrages exprimés ; terrain du 14 au 16 décembre 2026.",
+    "limitations": "Tableaux lus par extraction automatique du PDF ; dans certaines lignes, le nombre de valeurs ne correspond pas clairement au nombre de vagues. Seule la colonne du 14-16 décembre a été relevée ; chaque hypothèse totalise 100.",
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2026-12-18",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0079",
+    "title": "Affaire des assistants parlementaires du FN : la Cour de cassation rejette la question prioritaire de constitutionnalité",
+    "author": "Simon Barbarit",
+    "organisation": "Public Sénat",
+    "url": "https://www.publicsenat.fr/actualites/politique/affaire-des-assistants-parlementaires-du-fn-la-cour-de-cassation-rejette-la-question-prioritaire-de-constitutionnalite",
+    "archivedUrl": null,
+    "published": "2026-12-16",
+    "accessed": "2026-12-18",
+    "category": "presse",
+    "primary": false,
+    "candidates": [
+      "le-pen"
+    ],
+    "themes": [
+      "institutions"
+    ],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "Le 16 décembre 2026, la Cour de cassation « a jugé irrecevable la question prioritaire de constitutionnalité » ; « Rien ne fait plus obstacle à l'examen de son pourvoi qui aura lieu le 4 mars », avec un arrêt attendu « quatre semaines plus tard ».",
+    "limitations": "Parle d'une question au singulier ; Le Club des juristes (SRC-0080) parle de onze questions. Décision de la Cour de cassation non lue directement.",
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2026-12-18",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0080",
+    "title": "Présidentielle 2027 : la Cour de cassation rejette les onze QPC de Marine Le Pen",
+    "author": null,
+    "organisation": "Le Club des juristes",
+    "url": "https://www.leclubdesjuristes.com/en-bref/presidentielle-2027-la-cour-de-cassation-rejette-les-onze-qpc-de-marine-le-pen-19121/",
+    "archivedUrl": null,
+    "published": "2026-12-17",
+    "accessed": "2026-12-18",
+    "category": "presse",
+    "primary": false,
+    "candidates": [
+      "le-pen"
+    ],
+    "themes": [
+      "institutions"
+    ],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "Le mercredi 16 décembre, la Cour de cassation « a refusé de transmettre au Conseil constitutionnel les onze questions prioritaires » déposées par la défense ; l'audience sur le pourvoi devrait se tenir le 4 mars 2027, avec une décision attendue avant le premier tour.",
+    "limitations": "Article signé « La rédaction ». Décision de la Cour de cassation non lue directement.",
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2026-12-18",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0081",
+    "title": "Présidentielle : Bernard Cazeneuve officialise son soutien à la candidature de Raphaël Glucksmann",
+    "author": "Soizic Bonvarlet",
+    "organisation": "LCP",
+    "url": "https://lcp.fr/actualites/presidentielle-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de-raphael",
+    "archivedUrl": null,
+    "published": "2026-12-18",
+    "accessed": "2026-12-18",
+    "category": "presse",
+    "primary": false,
+    "candidates": [
+      "cazeneuve",
+      "glucksmann"
+    ],
+    "themes": [],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "Bernard Cazeneuve, « celui qui avait un temps envisagé de se présenter à l'élection présidentielle », « a fait part ce vendredi de sa volonté de soutenir la candidature du représentant de Place publique et du Parti socialiste ».",
+    "limitations": "L'article ne parle pas d'un retrait formel de candidature.",
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2026-12-18",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
       }
     ]

@@ -278,6 +278,46 @@
         "SRC-0008"
       ],
       "note": null
+    },
+    {
+      "id": "EVT-0021",
+      "date": "2026-12-16",
+      "type": "justice",
+      "text": "La Cour de cassation refuse de transmettre au Conseil constitutionnel les questions prioritaires de constitutionnalité de Marine Le Pen. L'audience sur son pourvoi reste fixée au 4 mars 2027.",
+      "candidates": [
+        "le-pen"
+      ],
+      "sources": [
+        "SRC-0079",
+        "SRC-0080"
+      ],
+      "note": "Public Sénat parle d'une question jugée irrecevable, Le Club des juristes de onze questions non transmises."
+    },
+    {
+      "id": "EVT-0022",
+      "date": "2026-12-16",
+      "type": "sondage",
+      "text": "Publication de la 9e vague du baromètre Ifop-Fiducial (terrain du 14 au 16 décembre, 1 605 inscrits).",
+      "candidates": [],
+      "sources": [
+        "SRC-0077",
+        "SRC-0078"
+      ],
+      "note": null
+    },
+    {
+      "id": "EVT-0023",
+      "date": "2026-12-18",
+      "type": "investiture",
+      "text": "Bernard Cazeneuve annonce son soutien à la candidature de Raphaël Glucksmann.",
+      "candidates": [
+        "cazeneuve",
+        "glucksmann"
+      ],
+      "sources": [
+        "SRC-0081"
+      ],
+      "note": "L'article ne fait pas état d'un retrait formel de candidature."
     }
   ]
 }

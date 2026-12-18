@@ -17,5 +17,23 @@
       "polling",
       "fact-checks"
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "type": "mise_a_jour",
+    "title": "Mise à jour du 18 décembre 2026",
+    "details": [
+      "Sondages : 9e vague du baromètre Ifop-Fiducial pour LCI, Le Figaro et Sud Radio (terrain du 14 au 16 décembre), quatre hypothèses de premier tour et quatre duels.",
+      "Marine Le Pen : la Cour de cassation refuse le 16 décembre de transmettre ses questions prioritaires de constitutionnalité ; audience sur le pourvoi le 4 mars 2027.",
+      "Bernard Cazeneuve annonce le 18 décembre son soutien à Raphaël Glucksmann ; sa candidature reste au statut « déclarée », faute de source sur un retrait formel.",
+      "Cinq sources ajoutées (SRC-0077 à SRC-0081), trois sources relues."
+    ],
+    "affected": [
+      "polling",
+      "sources",
+      "election",
+      "timeline",
+      "candidates"
+    ]
   }
 ]
