@@ -15,6 +15,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write # créer la version GitHub (tag + fichiers) de chaque mise à jour des données
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -26,6 +28,39 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm run build
+      # Une version par date de données (dernière entrée du journal) : tag « donnees-AAAA-MM-JJ », site complet et données en zip.
+      # Créée une seule fois, à la première publication de cette date, puis jamais modifiée.
+      - name: Version des données
+        continue-on-error: true # un incident sur les archives ne doit jamais bloquer la publication du site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          date=$(node -e 'const c=require("./data/changelog.json");console.log(c.map(e=>e.date).sort().at(-1))')
+          tag="donnees-$date"
+          if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "La version $tag existe déjà : rien à créer."
+            exit 0
+          fi
+          (cd dist && zip -qr "../site-$date.zip" .)
+          zip -qr "donnees-$date.zip" data LICENSE-CONTENT.md
+          npx tsx scripts/archives.ts release-notes "$date" > notes.md
+          gh release create "$tag" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "Données du $date" --notes-file notes.md "site-$date.zip" "donnees-$date.zip"
+      # Versions archivées : chaque instantané est le site tel que publié ce jour-là, repris tel quel des versions GitHub.
+      - name: Versions archivées
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p archives-src
+          gh release list --repo "$GITHUB_REPOSITORY" --limit 500 --json tagName,publishedAt --jq '.[] | select(.tagName | test("^donnees-[0-9]{4}-[0-9]{2}-[0-9]{2}$")) | "\(.tagName) \(.publishedAt)"' |
+          while read -r tag published; do
+            date="${tag#donnees-}"
+            gh release download "$tag" --repo "$GITHUB_REPOSITORY" --pattern "site-$date.zip" --dir "archives-src/zips"
+            mkdir -p "archives-src/$date"
+            unzip -q "archives-src/zips/site-$date.zip" -d "archives-src/$date"
+            printf '{"date":"%s","published":"%s","tag":"%s"}\n' "$date" "$published" "$tag" > "archives-src/$date/archive.json"
+          done
+          npx tsx scripts/archives.ts assemble archives-src dist
       - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
