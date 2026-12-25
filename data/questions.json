@@ -330,6 +330,19 @@
           "SRC-0025"
         ],
         "verified": "2026-12-14"
+      },
+      {
+        "candidate": "retailleau",
+        "summary": "« Stabiliser le prix de l'électricité » ; « Réduire les charges sur l'électricité et revoir le DPE ».",
+        "measures": [
+          "04.10 « Stabiliser et réduire le prix de l'électricité pour l'industrie. »",
+          "Niveau de prix visé : non précisé dans la partie lue"
+        ],
+        "sources": [
+          "SRC-0095",
+          "SRC-0096"
+        ],
+        "verified": "2026-12-25"
       }
     ]
   },
@@ -370,6 +383,26 @@
         "verified": "2026-12-14"
       },
       {
+        "candidate": "le-pen",
+        "summary": "Remplacer l'impôt sur la fortune immobilière par un « impôt sur la fortune financière » ; alléger les droits de donation et de succession.",
+        "measures": [
+          "Résidence principale exclue de l'assiette des donations et successions jusqu'à 850 000 €"
+        ],
+        "sources": [
+          "SRC-0092"
+        ],
+        "verified": "2026-12-25"
+      },
+      {
+        "candidate": "lisnard",
+        "summary": "Supprimer les droits de succession en ligne directe, y compris pour les transmissions d'entreprises.",
+        "measures": [],
+        "sources": [
+          "SRC-0092"
+        ],
+        "verified": "2026-12-25"
+      },
+      {
         "candidate": "melenchon",
         "summary": "Oui : ISF avec volet climatique, héritage plafonné à 12 M€, taxe Zucman.",
         "measures": [
@@ -389,6 +422,18 @@
           "SRC-0027"
         ],
         "verified": "2026-12-14"
+      },
+      {
+        "candidate": "retailleau",
+        "summary": "Donations exonérées par donateur, selon l'âge de la personne qui reçoit.",
+        "measures": [
+          "Jusqu'à 150 000 € pour les moins de 30 ans, 100 000 € pour les moins de 40 ans",
+          "Impôt sur la fortune : non précisé dans les sources consultées"
+        ],
+        "sources": [
+          "SRC-0092"
+        ],
+        "verified": "2026-12-25"
       },
       {
         "candidate": "villepin",
@@ -461,6 +506,17 @@
           "SRC-0025"
         ],
         "verified": "2026-12-14"
+      },
+      {
+        "candidate": "retailleau",
+        "summary": "« Réduire de 60 % le handicap fiscal de nos entreprises. »",
+        "measures": [
+          "Mesure 04.05 ; impôts concernés non précisés dans la partie lue"
+        ],
+        "sources": [
+          "SRC-0096"
+        ],
+        "verified": "2026-12-25"
       },
       {
         "candidate": "villepin",
@@ -774,6 +830,17 @@
         "verified": "2026-12-14"
       },
       {
+        "candidate": "retailleau",
+        "summary": "« Contrôler davantage les importations et exiger la réciprocité » ; créer un « Fonds France Production » pour moderniser les usines.",
+        "measures": [
+          "04.13 « Concentrer la recherche sur 7 priorités industrielles. »"
+        ],
+        "sources": [
+          "SRC-0096"
+        ],
+        "verified": "2026-12-25"
+      },
+      {
         "candidate": "villepin",
         "summary": "« Buy European Act ».",
         "measures": [
@@ -1022,6 +1089,18 @@
         "verified": "2026-12-14"
       },
       {
+        "candidate": "retailleau",
+        "summary": "« Créer mille écoles autonomes dans l'école publique » ; « Tourner la page du collège unique ».",
+        "measures": [
+          "02.03 « Mieux payer les professeurs, sur la fiche de paie. » (montant non précisé)",
+          "02.07 « Rétablir les notes chiffrées. »"
+        ],
+        "sources": [
+          "SRC-0093"
+        ],
+        "verified": "2026-12-25"
+      },
+      {
         "candidate": "villepin",
         "summary": "« Revaloriser les métiers pédagogiques d'au moins 10 % ».",
         "measures": [
@@ -1137,6 +1216,18 @@
           "SRC-0025"
         ],
         "verified": "2026-12-14"
+      },
+      {
+        "candidate": "retailleau",
+        "summary": "« Verser 240 euros par mois par enfant mineur », montant doublé pour le troisième enfant.",
+        "measures": [
+          "07.05 « Prolonger le congé jusqu'aux six mois de l'enfant. »",
+          "07.06 « Ouvrir plus de places de crèche. »"
+        ],
+        "sources": [
+          "SRC-0094"
+        ],
+        "verified": "2026-12-25"
       }
     ]
   },
@@ -1281,6 +1372,18 @@
         "verified": "2026-12-14"
       },
       {
+        "candidate": "retailleau",
+        "summary": "« Prolonger les centrales nucléaires jusqu'à 80 ans » ; « Construire les EPR2 dans les coûts et délais prévus ».",
+        "measures": [
+          "08.04 « Cesser de subventionner les éoliennes qui font monter la facture. »",
+          "08.08 « Préparer les réacteurs nucléaires de quatrième génération. »"
+        ],
+        "sources": [
+          "SRC-0095"
+        ],
+        "verified": "2026-12-25"
+      },
+      {
         "candidate": "villepin",
         "summary": "« Une électricité abondante, bon marché, souveraine et décarbonée ».",
         "measures": [
@@ -1380,6 +1483,18 @@
       "ges"
     ],
     "positions": [
+      {
+        "candidate": "attal",
+        "summary": "Ouvrir le leasing social et le bonus aux voitures électriques d'occasion ; électrifier les poids lourds.",
+        "measures": [
+          "Une voiture électrique « française ou européenne à 10 000 € » (objectif du programme)",
+          "« multiplier les bornes de recharge »"
+        ],
+        "sources": [
+          "SRC-0097"
+        ],
+        "verified": "2026-12-25"
+      },
       {
         "candidate": "glucksmann",
         "summary": "Fin des exonérations de taxe sur le kérosène des vols intérieurs dans les cent jours ; aides à l'achat de véhicules électriques.",

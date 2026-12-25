@@ -108,7 +108,8 @@
       "SRC-0028",
       "SRC-0029",
       "SRC-0018",
-      "SRC-0013"
+      "SRC-0013",
+      "SRC-0097"
     ],
     "verified": "2026-12-14",
     "philosophy": "Le programme s'organise en quatre parties : « Les urgences », « Une France puissante », « Des vies meilleures », « Une autre présidence ». Il associe retour à l'équilibre budgétaire, hausse du salaire net et projet fédéral européen (« États-Unis d'Europe »).",
@@ -193,20 +194,23 @@
     "announced": null,
     "roles": "Ancienne ministre de l'Écologie.",
     "programme": {
-      "status": "non_documente",
-      "title": null,
+      "status": "partiel",
+      "title": "Priorités",
       "date": null,
-      "note": "Aucun programme présidentiel analysé dans cette version.",
-      "sources": []
+      "note": "Premières propositions recensées par le jeu de données data.gouv.fr ; non consultées dans cette version.",
+      "sources": [
+        "SRC-0015"
+      ]
     },
     "website": null,
     "coverage": "essentielle",
     "sources": [
       "SRC-0008",
       "SRC-0007",
-      "SRC-0009"
+      "SRC-0009",
+      "SRC-0015"
     ],
-    "verified": "2026-12-14",
+    "verified": "2026-12-25",
     "philosophy": null,
     "priorities": [],
     "record": [],
@@ -234,19 +238,22 @@
     "announced": "2026-09-24",
     "roles": "Député du Haut-Rhin, ancien ministre délégué au Commerce extérieur (2022-2024).",
     "programme": {
-      "status": "non_documente",
-      "title": null,
+      "status": "publie",
+      "title": "Le Projet France",
       "date": null,
-      "note": "Aucun programme présidentiel analysé dans cette version.",
-      "sources": []
+      "note": "Recensé par le jeu de données data.gouv.fr ; non consulté dans cette version.",
+      "sources": [
+        "SRC-0015"
+      ]
     },
     "website": null,
     "coverage": "essentielle",
     "sources": [
       "SRC-0008",
-      "SRC-0007"
+      "SRC-0007",
+      "SRC-0015"
     ],
-    "verified": "2026-12-14",
+    "verified": "2026-12-25",
     "philosophy": null,
     "priorities": [],
     "record": [],
@@ -270,7 +277,7 @@
     "family": "Droite",
     "familyNote": null,
     "status": "potentielle",
-    "statusNote": "A confirmé le 27 août 2026 son intention d'être candidat et d'officialiser d'ici la fin de l'année ; refuse une primaire. Pas d'officialisation relevée au 14 décembre 2026.",
+    "statusNote": "A confirmé le 27 août 2026 son intention d'être candidat et d'officialiser d'ici la fin de l'année ; refuse une primaire. Pas d'officialisation relevée au 25 décembre 2026.",
     "announced": null,
     "roles": "Président de la région Hauts-de-France.",
     "programme": {
@@ -287,7 +294,7 @@
       "SRC-0007",
       "SRC-0009"
     ],
-    "verified": "2026-12-14",
+    "verified": "2026-12-25",
     "philosophy": null,
     "priorities": [],
     "record": [],
@@ -504,7 +511,7 @@
     "family": "Gauche",
     "familyNote": null,
     "status": "declaree",
-    "statusNote": "Sources contradictoires : Toute l'Europe (14 décembre 2026) le compte parmi les candidats annoncés ; Wikipedia indique qu'il a soutenu Raphaël Glucksmann le 22 octobre 2026 ; LCP (18 décembre 2026) écrit qu'il « avait un temps envisagé de se présenter » et qu'il soutient la candidature de Raphaël Glucksmann, sans parler de retrait formel. Statut à confirmer.",
+    "statusNote": "Sources contradictoires : Toute l'Europe (24 décembre 2026) écrit qu'il « s'était également présenté » et qu'il soutient Raphaël Glucksmann depuis le 18 décembre ; LCP (18 décembre 2026) écrit qu'il « avait un temps envisagé de se présenter » ; Wikipedia datait ce soutien du 22 octobre 2026. Aucune source consultée ne parle d'un retrait formel. Statut à confirmer.",
     "announced": null,
     "roles": "Ancien Premier ministre.",
     "programme": {
@@ -521,7 +528,7 @@
       "SRC-0010",
       "SRC-0081"
     ],
-    "verified": "2026-12-18",
+    "verified": "2026-12-25",
     "philosophy": null,
     "priorities": [],
     "record": [],
@@ -615,20 +622,23 @@
     "announced": "2026-09-19",
     "roles": "Quatrième candidature.",
     "programme": {
-      "status": "non_documente",
-      "title": null,
+      "status": "partiel",
+      "title": "Projet 2027 en cours d'actualisation",
       "date": null,
-      "note": "Aucun programme présidentiel analysé dans cette version.",
-      "sources": []
+      "note": "Premières propositions recensées par le jeu de données data.gouv.fr ; non consultées dans cette version.",
+      "sources": [
+        "SRC-0015"
+      ]
     },
     "website": null,
     "coverage": "essentielle",
     "sources": [
       "SRC-0008",
       "SRC-0007",
-      "SRC-0010"
+      "SRC-0010",
+      "SRC-0015"
     ],
-    "verified": "2026-12-14",
+    "verified": "2026-12-25",
     "philosophy": null,
     "priorities": [],
     "record": [],
@@ -879,20 +889,23 @@
     "announced": "2026-06-01",
     "roles": null,
     "programme": {
-      "status": "non_documente",
-      "title": null,
+      "status": "partiel",
+      "title": "Notre programme, premières mesures",
       "date": null,
-      "note": "Aucun programme présidentiel analysé dans cette version.",
-      "sources": []
+      "note": "Premières propositions recensées par le jeu de données data.gouv.fr ; non consultées dans cette version.",
+      "sources": [
+        "SRC-0015"
+      ]
     },
     "website": null,
     "coverage": "essentielle",
     "sources": [
       "SRC-0008",
       "SRC-0007",
-      "SRC-0010"
+      "SRC-0010",
+      "SRC-0015"
     ],
-    "verified": "2026-12-14",
+    "verified": "2026-12-25",
     "philosophy": null,
     "priorities": [],
     "record": [],
@@ -994,20 +1007,23 @@
     "announced": "2026-08-19",
     "roles": "Chanteur.",
     "programme": {
-      "status": "non_documente",
-      "title": null,
+      "status": "partiel",
+      "title": "Le Projet 2027",
       "date": null,
-      "note": "Aucun programme présidentiel analysé dans cette version.",
-      "sources": []
+      "note": "Premières propositions recensées par le jeu de données data.gouv.fr ; non consultées dans cette version.",
+      "sources": [
+        "SRC-0015"
+      ]
     },
     "website": null,
     "coverage": "essentielle",
     "sources": [
       "SRC-0008",
       "SRC-0007",
-      "SRC-0010"
+      "SRC-0010",
+      "SRC-0015"
     ],
-    "verified": "2026-12-14",
+    "verified": "2026-12-25",
     "philosophy": null,
     "priorities": [],
     "record": [],
@@ -1070,8 +1086,8 @@
     "party": "Sans parti indiqué",
     "family": "Non classé dans les sources consultées",
     "familyNote": null,
-    "status": "potentielle",
-    "statusNote": "A présenté 50 propositions le 12 novembre 2026 ; pas de candidature déclarée.",
+    "status": "retiree",
+    "statusNote": "Avait présenté 50 propositions le 12 novembre 2026, sans déclarer de candidature. Le 22 décembre 2026, il indique : « Je ne suis pas candidat ».",
     "announced": null,
     "roles": "Ancien ministre.",
     "programme": {
@@ -1084,16 +1100,17 @@
     "website": null,
     "coverage": "essentielle",
     "sources": [
-      "SRC-0007"
+      "SRC-0007",
+      "SRC-0085"
     ],
-    "verified": "2026-12-14",
+    "verified": "2026-12-25",
     "philosophy": null,
     "priorities": [],
     "record": [],
     "evolutions": [],
     "analyses": [],
     "openQuestions": [],
-    "withdrawn": null,
+    "withdrawn": "2026-12-22",
     "portrait": {
       "author": "Belgian Presidency of the Council of the EU 2024",
       "year": 2024,
@@ -1135,7 +1152,8 @@
       "SRC-0038",
       "SRC-0039",
       "SRC-0079",
-      "SRC-0080"
+      "SRC-0080",
+      "SRC-0092"
     ],
     "verified": "2026-12-18",
     "philosophy": "Les textes consultés défendent une « Europe des nations » où « seuls les gouvernements ont l'autorité et la légitimité démocratique », sans sortie de l'Union.",
@@ -1225,7 +1243,8 @@
       "SRC-0035",
       "SRC-0022",
       "SRC-0013",
-      "SRC-0014"
+      "SRC-0014",
+      "SRC-0092"
     ],
     "verified": "2026-12-14",
     "philosophy": "Toute l'Europe le décrit comme libéral sur le plan économique. Le programme met en avant la liberté (dont la capitalisation), une « réduction drastique des dépenses publiques », un « choc massif de dérégulation » et une « décentralisation radicale ».",
@@ -1497,19 +1516,22 @@
     "announced": null,
     "roles": null,
     "programme": {
-      "status": "non_documente",
-      "title": null,
+      "status": "partiel",
+      "title": "Renouer avec notre avenir",
       "date": null,
-      "note": "Aucun programme présidentiel analysé dans cette version.",
-      "sources": []
+      "note": "Premières propositions recensées par le jeu de données data.gouv.fr ; non consultées dans cette version.",
+      "sources": [
+        "SRC-0015"
+      ]
     },
     "website": null,
     "coverage": "essentielle",
     "sources": [
       "SRC-0008",
-      "SRC-0007"
+      "SRC-0007",
+      "SRC-0015"
     ],
-    "verified": "2026-12-14",
+    "verified": "2026-12-25",
     "philosophy": null,
     "priorities": [],
     "record": [],
@@ -1638,20 +1660,23 @@
     "announced": "2026-05-09",
     "roles": null,
     "programme": {
-      "status": "non_documente",
-      "title": null,
+      "status": "partiel",
+      "title": "Grandes orientations pour un projet patriote",
       "date": null,
-      "note": "Aucun programme présidentiel analysé dans cette version.",
-      "sources": []
+      "note": "Premières propositions recensées par le jeu de données data.gouv.fr ; non consultées dans cette version.",
+      "sources": [
+        "SRC-0015"
+      ]
     },
     "website": null,
     "coverage": "essentielle",
     "sources": [
       "SRC-0008",
       "SRC-0007",
-      "SRC-0010"
+      "SRC-0010",
+      "SRC-0015"
     ],
-    "verified": "2026-12-14",
+    "verified": "2026-12-25",
     "philosophy": null,
     "priorities": [],
     "record": [],
@@ -1757,19 +1782,22 @@
     "announced": "2026-10-14",
     "roles": "Journaliste et essayiste ; candidature annoncée sur France Inter.",
     "programme": {
-      "status": "non_documente",
-      "title": null,
+      "status": "partiel",
+      "title": "Le Projet « Nous sommes la France »",
       "date": null,
-      "note": "Aucun programme présidentiel analysé dans cette version.",
-      "sources": []
+      "note": "Premières propositions recensées par le jeu de données data.gouv.fr ; non consultées dans cette version.",
+      "sources": [
+        "SRC-0015"
+      ]
     },
     "website": null,
     "coverage": "essentielle",
     "sources": [
       "SRC-0008",
-      "SRC-0007"
+      "SRC-0007",
+      "SRC-0015"
     ],
-    "verified": "2026-12-14",
+    "verified": "2026-12-25",
     "philosophy": null,
     "priorities": [],
     "record": [],
@@ -1798,9 +1826,9 @@
     "roles": "Candidat désigné par les adhérents des Républicains.",
     "programme": {
       "status": "en_cours",
-      "title": "Le projet (3 ambitions, 19 thèmes, 144 mesures)",
+      "title": "Le projet (3 ambitions, 20 thèmes, 150 mesures)",
       "date": null,
-      "note": "Six thèmes sont encore marqués « À venir » : Justice, Sécurité, Culture, Santé, Tourisme, Écologie.",
+      "note": "Six thèmes sont encore marqués « À venir » : Justice, Sécurité, Culture, Santé, Tourisme, Écologie. Le 14 décembre 2026, la page annonçait 19 thèmes et 144 mesures.",
       "sources": [
         "SRC-0030",
         "SRC-0019"
@@ -1816,9 +1844,14 @@
       "SRC-0032",
       "SRC-0033",
       "SRC-0019",
-      "SRC-0013"
+      "SRC-0013",
+      "SRC-0093",
+      "SRC-0094",
+      "SRC-0095",
+      "SRC-0096",
+      "SRC-0092"
     ],
-    "verified": "2026-12-14",
+    "verified": "2026-12-25",
     "philosophy": "Le site présente un projet « radical parce que l'heure l'exige, sérieux parce que je serai prêt le premier jour », articulé autour de la souveraineté populaire (référendum), de la réduction du déficit et du travail.",
     "priorities": [
       "Référendum étendu à toute la matière législative",
@@ -1894,18 +1927,21 @@
     "announced": null,
     "roles": null,
     "programme": {
-      "status": "non_documente",
-      "title": null,
+      "status": "partiel",
+      "title": "Projet politique du MEI pour 2027",
       "date": null,
-      "note": "Aucun programme présidentiel analysé dans cette version.",
-      "sources": []
+      "note": "Premières propositions recensées par le jeu de données data.gouv.fr ; non consultées dans cette version.",
+      "sources": [
+        "SRC-0015"
+      ]
     },
     "website": null,
     "coverage": "essentielle",
     "sources": [
-      "SRC-0007"
+      "SRC-0007",
+      "SRC-0015"
     ],
-    "verified": "2026-12-14",
+    "verified": "2026-12-25",
     "philosophy": null,
     "priorities": [],
     "record": [],
@@ -1933,19 +1969,22 @@
     "announced": "2026-09-06",
     "roles": "Secrétaire national du PCF, maire de Saint-Amand-les-Eaux ; deuxième candidature consécutive.",
     "programme": {
-      "status": "non_documente",
-      "title": null,
+      "status": "partiel",
+      "title": "Vivre mieux ! En 20 mesures",
       "date": null,
-      "note": "Aucun programme présidentiel analysé dans cette version.",
-      "sources": []
+      "note": "Premières propositions recensées par le jeu de données data.gouv.fr ; non consultées dans cette version.",
+      "sources": [
+        "SRC-0015"
+      ]
     },
     "website": null,
     "coverage": "essentielle",
     "sources": [
       "SRC-0008",
-      "SRC-0009"
+      "SRC-0009",
+      "SRC-0015"
     ],
-    "verified": "2026-12-14",
+    "verified": "2026-12-25",
     "philosophy": null,
     "priorities": [],
     "record": [],
@@ -2144,11 +2183,13 @@
     "announced": "2026-11-10",
     "roles": "Président de Reconquête ; deuxième candidature.",
     "programme": {
-      "status": "non_documente",
-      "title": null,
+      "status": "partiel",
+      "title": "Nos priorités pour les Français",
       "date": null,
-      "note": "Aucun programme présidentiel analysé dans cette version.",
-      "sources": []
+      "note": "Premières propositions recensées par le jeu de données data.gouv.fr ; non consultées dans cette version.",
+      "sources": [
+        "SRC-0015"
+      ]
     },
     "website": null,
     "coverage": "essentielle",
@@ -2156,9 +2197,10 @@
       "SRC-0008",
       "SRC-0009",
       "SRC-0013",
-      "SRC-0010"
+      "SRC-0010",
+      "SRC-0015"
     ],
-    "verified": "2026-12-14",
+    "verified": "2026-12-25",
     "philosophy": null,
     "priorities": [],
     "record": [],

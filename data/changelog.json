@@ -35,5 +35,27 @@
       "timeline",
       "candidates"
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "type": "mise_a_jour",
+    "title": "Mise à jour du 25 décembre 2026",
+    "details": [
+      "Scrutin avancé d'une semaine : premier tour le 11 avril, second tour le 25 avril 2027 (annonce de l'Élysée du 23 décembre). Toutes les échéances sont mises à jour, dont l'inscription sur les listes et les parrainages (5 mars) et les procurations (9 et 23 avril).",
+      "Sondages : quatre enquêtes ajoutées, lues dans leur notice (Elabe, OpinionWay, Toluna Harris Interactive, YouGov ; terrains du 9 au 17 décembre).",
+      "Bruno Le Maire annonce le 22 décembre qu'il n'est pas candidat ; sa fiche passe au statut « retirée ».",
+      "Dix positions documentées : Bruno Retailleau (sept), Gabriel Attal, Marine Le Pen et David Lisnard (une chacun).",
+      "Programmes : « Le Projet France » d'Olivier Becht et les premières propositions de dix autres candidats recensés ; projet de Bruno Retailleau porté à 150 mesures.",
+      "Seize sources ajoutées (SRC-0082 à SRC-0097), onze sources relues."
+    ],
+    "affected": [
+      "sources",
+      "election",
+      "timeline",
+      "polling",
+      "candidates",
+      "programmes",
+      "questions"
+    ]
   }
 ]

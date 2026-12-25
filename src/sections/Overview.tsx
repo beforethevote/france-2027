@@ -8,14 +8,14 @@ export function Hero() {
   const days = daysUntil(store.election.firstRound);
   const n = (s: string) => store.candidates.filter((c) => c.status === s).length;
   const counts = [
-    [n("validee"), "validées par le Conseil constitutionnel", "La liste officielle est attendue le 16 mars 2027."],
+    [n("validee"), "validées par le Conseil constitutionnel", "La liste officielle est attendue le 9 mars 2027."],
     [n("declaree") + n("investie"), "déclarées ou investies", `Dont ${n("investie")} investies par un parti.`],
     [n("potentielle"), "potentielles", "Évoquées par la presse, non officialisées."],
     [n("retiree"), "retirées", "Conservées dans le registre, avec leur date."],
   ] as const;
   return (
     <header id="haut" className="pb-10 pt-8 md:pb-14 md:pt-14">
-      <p className="kicker">Élection présidentielle française · 18 avril et 2 mai 2027</p>
+      <p className="kicker">Élection présidentielle française · 11 et 25 avril 2027</p>
       <h1 className="t-display mt-3 max-w-4xl tracking-tight">Comprendre avant de choisir.</h1>
       <p className="prose-fr mt-5">
         France 2027 rassemble ce que l'on sait des candidatures, des programmes et de l'état du pays. Chaque information renvoie à sa source.

@@ -1,17 +1,18 @@
 {
-  "firstRound": "2027-04-18",
-  "secondRound": "2027-05-02",
-  "datesNote": "Dates fixées en Conseil des ministres le 1er juillet 2026. Certains territoires d'outre-mer votent la veille (samedis 17 avril et 1er mai). Un avancement d'une semaine (11 et 25 avril) a été demandé par plusieurs responsables ; le gouvernement a indiqué le 25 novembre 2026 qu'aucun changement n'était prévu.",
+  "firstRound": "2027-04-11",
+  "secondRound": "2027-04-25",
+  "datesNote": "Dates annoncées par l'Élysée le 23 décembre 2026. Le scrutin était d'abord fixé aux 18 avril et 2 mai (Conseil des ministres du 1er juillet 2026) ; il est avancé d'une semaine. Le décret de convocation des électeurs, attendu au plus tard le 31 janvier 2027, fixera définitivement les dates. Certains territoires d'outre-mer votent la veille (samedis 10 et 24 avril).",
   "datesSources": [
     "SRC-0001",
     "SRC-0002",
-    "SRC-0005"
+    "SRC-0082",
+    "SRC-0003"
   ],
-  "verified": "2026-12-18",
+  "verified": "2026-12-25",
   "milestones": [
     {
       "date": "2026-07-01",
-      "label": "Les dates du scrutin sont fixées en Conseil des ministres.",
+      "label": "Le Conseil des ministres fixe le scrutin aux 18 avril et 2 mai 2027 (dates remplacées le 23 décembre 2026).",
       "status": "fait",
       "sources": [
         "SRC-0001",
@@ -37,19 +38,29 @@
       ]
     },
     {
-      "date": "2027-01-04",
-      "label": "Début de la période d'équité des temps de parole, contrôlée par l'Arcom (jusqu'au 15 mars).",
+      "date": "2026-12-23",
+      "label": "L'Élysée annonce les nouvelles dates du scrutin : 11 et 25 avril 2027.",
+      "status": "fait",
+      "sources": [
+        "SRC-0082",
+        "SRC-0001"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "label": "Début de la période d'équité des temps de parole, contrôlée par l'Arcom (jusqu'au 8 mars).",
       "status": "prevu",
       "sources": [
         "SRC-0003"
       ]
     },
     {
-      "date": "2027-02-07",
-      "label": "Date limite de publication du décret convoquant les électeurs ; envoi des formulaires de parrainage.",
+      "date": "2027-01-31",
+      "label": "Date limite de publication du décret convoquant les électeurs.",
       "status": "prevu",
       "sources": [
-        "SRC-0003"
+        "SRC-0003",
+        "SRC-0082"
       ]
     },
     {
@@ -63,40 +74,52 @@
       ]
     },
     {
-      "date": "2027-03-12",
+      "date": "2027-03-05",
       "label": "Date limite d'inscription sur les listes électorales. À 18 h : date limite de réception des parrainages par le Conseil constitutionnel.",
       "status": "prevu",
       "sources": [
         "SRC-0003",
-        "SRC-0004"
+        "SRC-0083"
       ]
     },
     {
-      "date": "2027-03-16",
-      "label": "Publication attendue de la liste officielle des candidats (au plus tard le 26 mars).",
+      "date": "2027-03-09",
+      "label": "Publication attendue de la liste officielle des candidats (au plus tard le quatrième vendredi précédant le premier tour).",
       "status": "prevu",
       "sources": [
         "SRC-0003"
       ]
     },
     {
-      "date": "2027-04-05",
+      "date": "2027-03-29",
       "label": "Début de la campagne officielle : égalité stricte des temps de parole.",
       "status": "prevu",
       "sources": [
-        "SRC-0003"
+        "SRC-0003",
+        "SRC-0083"
       ]
     },
     {
-      "date": "2027-04-08",
+      "date": "2027-04-01",
       "label": "Fin des inscriptions dérogatoires sur les listes électorales (situations particulières).",
       "status": "prevu",
       "sources": [
-        "SRC-0004"
+        "SRC-0003",
+        "SRC-0083"
       ]
     },
     {
-      "date": "2027-04-18",
+      "date": "2027-04-09",
+      "label": "À minuit : date limite pour demander une procuration pour le premier tour.",
+      "status": "prevu",
+      "sources": [
+        "SRC-0003",
+        "SRC-0083",
+        "SRC-0084"
+      ]
+    },
+    {
+      "date": "2027-04-11",
       "label": "Premier tour.",
       "status": "prevu",
       "sources": [
@@ -104,7 +127,17 @@
       ]
     },
     {
-      "date": "2027-05-02",
+      "date": "2027-04-23",
+      "label": "À minuit : date limite pour demander une procuration pour le second tour.",
+      "status": "prevu",
+      "sources": [
+        "SRC-0003",
+        "SRC-0083",
+        "SRC-0084"
+      ]
+    },
+    {
+      "date": "2027-04-25",
       "label": "Second tour.",
       "status": "prevu",
       "sources": [
@@ -112,7 +145,7 @@
       ]
     },
     {
-      "date": "2027-05-12",
+      "date": "2027-05-05",
       "label": "Date limite de proclamation des résultats par le Conseil constitutionnel.",
       "status": "prevu",
       "sources": [
@@ -128,7 +161,7 @@
       ]
     },
     {
-      "date": "2027-07-02",
+      "date": "2027-06-25",
       "label": "Date limite de dépôt des comptes de campagne (18 h).",
       "status": "prevu",
       "sources": [
@@ -146,9 +179,10 @@
     },
     {
       "title": "500 parrainages pour se présenter",
-      "text": "Chaque candidat doit réunir 500 parrainages d'élus, venant d'au moins 30 départements ou collectivités d'outre-mer, sans que plus de 10 % viennent d'un même département. Le Conseil constitutionnel les reçoit jusqu'au 12 mars 2027 à 18 h, puis arrête la liste.",
+      "text": "Chaque candidat doit réunir 500 parrainages d'élus, venant d'au moins 30 départements ou collectivités d'outre-mer, sans que plus de 10 % viennent d'un même département. Le Conseil constitutionnel les reçoit jusqu'au 5 mars 2027 à 18 h, puis arrête la liste.",
       "sources": [
-        "SRC-0003"
+        "SRC-0003",
+        "SRC-0083"
       ]
     },
     {
@@ -169,7 +203,7 @@
     },
     {
       "title": "Des temps de parole encadrés",
-      "text": "Équité du 4 janvier au 15 mars, équité renforcée du 16 mars au 4 avril, puis égalité stricte pendant la campagne officielle à partir du 5 avril.",
+      "text": "Équité du 28 décembre 2026 au 8 mars 2027, étendue au temps d'antenne du 9 au 28 mars, puis égalité stricte pendant la campagne officielle à partir du 29 mars.",
       "sources": [
         "SRC-0003"
       ]
@@ -185,16 +219,20 @@
   "practical": [
     {
       "title": "S'inscrire sur les listes électorales",
-      "text": "Jusqu'au 12 mars 2027 (jusqu'au 8 avril dans certaines situations). L'inscription est automatique pour les jeunes recensés à 16 ans. Il faut être français, avoir 18 ans la veille du scrutin et jouir de ses droits civils.",
+      "text": "Jusqu'au vendredi 5 mars 2027 (jusqu'au 1er avril dans certaines situations), selon les sources publiées après le changement de dates. La page d'info.gouv.fr, en cours de mise à jour, indiquait encore le 12 mars. L'inscription est automatique pour les jeunes recensés à 16 ans. Il faut être français, avoir 18 ans la veille du scrutin et jouir de ses droits civils.",
       "sources": [
+        "SRC-0003",
+        "SRC-0083",
         "SRC-0004"
       ]
     },
     {
       "title": "Voter par procuration",
-      "text": "La demande se fait en ligne (Maprocuration) avec vérification au commissariat ou à la gendarmerie, entièrement en ligne avec une identité numérique certifiée France Identité, ou sur formulaire papier. Un électeur ne peut détenir qu'une procuration établie en France.",
+      "text": "La demande se fait en ligne (Maprocuration) avec vérification au commissariat ou à la gendarmerie, entièrement en ligne avec une identité numérique certifiée France Identité, ou sur formulaire papier. Un électeur ne peut détenir qu'une procuration établie en France. Nouveauté : la demande doit être faite au plus tard le vendredi précédant chaque tour, à minuit (9 avril et 23 avril 2027).",
       "sources": [
-        "SRC-0004"
+        "SRC-0004",
+        "SRC-0084",
+        "SRC-0083"
       ]
     },
     {
