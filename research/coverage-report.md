@@ -1,38 +1,39 @@
 # Rapport de couverture
 
-État au 18 décembre 2026. Session initiale du 14 décembre 2026, puis mise à jour du 18 décembre 2026 ; ce rapport dit ce qui a été vérifié et ce qui reste à faire.
+État au 25 décembre 2026. Session initiale du 14 décembre 2026, puis mises à jour des 18 et 25 décembre 2026 ; ce rapport dit ce qui a été vérifié et ce qui reste à faire.
 
 ## Chiffres clés
 
 | Élément | Nombre |
 | --- | --- |
-| Sources au registre (toutes ouvertes et lues) | 81, dont 55 primaires |
-| Candidatures recensées | 51 : 32 déclarées, 3 investies, 9 potentielles, 7 retirées, 0 validée |
+| Sources au registre (toutes ouvertes et lues) | 97, dont 66 primaires |
+| Candidatures recensées | 51 : 32 déclarées, 3 investies, 8 potentielles, 8 retirées, 0 validée |
 | Fiches détaillées | 8 (Attal, Glucksmann, Le Pen, Lisnard, Mélenchon, Philippe, Retailleau, Villepin) |
 | Propositions phares | 38 |
-| Questions thématiques | 28, sur les 25 thèmes ; 156 positions sourcées |
+| Questions thématiques | 28, sur les 25 thèmes ; 166 positions sourcées |
 | Indicateurs | 23 (8 séries annuelles 2005–2025, 9 comparaisons européennes) |
 | Recoupements d'affirmations | 11 |
-| Tableaux de sondage | 7 (5 enquêtes, 26 hypothèses ou duels) |
-| Événements de chronologie | 23 |
+| Tableaux de sondage | 15 (9 enquêtes, 56 hypothèses ou duels) |
+| Événements de chronologie | 25 |
 
 ## Vérifié
 
-- **Calendrier et règles** : dates du scrutin, parrainages, inscription, procuration, plafonds de dépenses, temps de parole (Service-Public, info.gouv.fr, Toute l'Europe, LCP). Constitution : articles 5 à 16, 20, 24, 34, 39, 45, 47, 49, 52, 55, 61, 72 relus sur Légifrance.
+- **Calendrier et règles** : dates du scrutin (11 et 25 avril 2027, annoncées le 23 décembre 2026), parrainages, inscription, procuration, plafonds de dépenses, temps de parole (Service-Public, info.gouv.fr, Toute l'Europe, LCP). Constitution : articles 5 à 16, 20, 24, 34, 39, 45, 47, 49, 52, 55, 61, 72 relus sur Légifrance.
 - **Candidatures** : statut et date pour 51 personnes, recoupés entre LCP, Toute l'Europe, Public Sénat et Wikipédia.
 - **Situation de Marine Le Pen** : décisions de justice et calendrier (Public Sénat, 2 novembre, 11 et 16 décembre 2026 ; Le Club des juristes, 17 décembre 2026).
 - **Programmes** : sites et documents de campagne des huit candidats détaillés, lus directement ; série « Europe » de Toute l'Europe pour sept d'entre eux.
 - **Statistiques** : Insee, Eurostat (API), COR, Cour des comptes, SSMSI, Citepa, Douanes, Service-Public.
-- **Sondages** : Ipsos bva (rapport complet), Odoxa (notice) et Ifop-Fiducial (rapport, 9e vague, 14-16 décembre) de décembre 2026.
+- **Sondages** : Ipsos bva (rapport complet), Odoxa, Elabe, OpinionWay, Toluna Harris Interactive et YouGov (notices), Ifop-Fiducial (rapport, 9e vague), tous de décembre 2026.
 
 ## Incomplet
 
-- **43 fiches essentielles** : statut et dates seulement. Programmes publiés mais non analysés : Clara Egger, Juan Branco ; Marine Tondelier (retirée).
-- **Programmes partiellement lus** : livre de Jean-Luc Mélenchon (sommaire et compte rendu de LCP, pas le texte intégral) ; PDF de Gabriel Attal (pages citées) ; 258 propositions de Dominique de Villepin (une douzaine relevées) ; projet de Bruno Retailleau (6 thèmes « à venir » sur le site) ; pages thématiques d'Édouard Philippe (2 sur 18 lues en détail).
+- **43 fiches essentielles** : statut et dates seulement. Programmes publiés mais non analysés : Olivier Becht, Juan Branco, Clara Egger ; premières propositions recensées mais non analysées pour dix autres candidats ; Marine Tondelier (retirée).
+- **Programmes partiellement lus** : livre de Jean-Luc Mélenchon (sommaire et compte rendu de LCP, pas le texte intégral) ; PDF de Gabriel Attal (pages citées) ; 258 propositions de Dominique de Villepin (une douzaine relevées) ; projet de Bruno Retailleau (titres des mesures seulement ; 6 thèmes sur 20 « à venir ») ; pages thématiques d'Édouard Philippe (2 sur 18 lues en détail).
 - **Analyse en six dimensions** : toutes les propositions n'ont pas les six angles renseignés ; les cases vides affichent « Non analysé dans cette version ».
 - **Bilan des candidats** : fonctions citées par les sources seulement ; ni votes, ni HATVP, ni financement.
 - **Indicateurs** : 15 sur 23 sans série annuelle régulière ; 14 sans comparaison européenne ; Royaume-Uni absent ; chômage du T3 2026 connu par le seul titre de la publication ; bilan électrique repris d'une source secondaire.
 - **Sondages** : pas d'historique ; enquêtes de juillet 2026 reprises de Wikipédia.
+- **Échéances du scrutin** : calculées par la presse sur les nouvelles dates ; à confirmer sur les pages officielles (info.gouv.fr en cours de mise à jour) et par le décret de convocation, attendu au plus tard le 31 janvier 2027.
 - **Droit** : articles 88-1 et 89 non relus ; conformité européenne des mesures rapportée d'après Toute l'Europe, sans lecture des traités.
 - **Archivage** : aucune copie archivée des sources ; contrôle automatique des liens impossible depuis l'environnement de fabrication (requêtes sortantes bloquées).
 - **Portraits** : 44 sur 51, sous licence libre (Wikimedia Commons). Manquent : Augustin Billetdoux, Joël Chevé, Christian Collovati, Selma Labib, Jean-François Legendre, Mira Markovic, Benoît Mathieu.
@@ -49,7 +50,7 @@
 8. Accord de coalition LFI–Écologistes (document repéré, non ouvert).
 9. Notices de la Commission des sondages ; historique des enquêtes.
 10. Votes au Parlement, déclarations HATVP, comptes de campagne.
-11. Liste officielle des candidats (attendue le 16 mars 2027) : passage au statut « validée ».
+11. Liste officielle des candidats (attendue le 9 mars 2027) : passage au statut « validée ».
 12. Portraits manquants ou de qualité insuffisante : les demander aux équipes de campagne.
 
 ## Contrôles exécutés

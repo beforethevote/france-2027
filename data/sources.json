@@ -7,7 +7,7 @@
     "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15053?lang=fr",
     "archivedUrl": null,
     "published": "2026-07-02",
-    "accessed": "2026-12-14",
+    "accessed": "2026-12-25",
     "category": "officiel",
     "primary": true,
     "candidates": [],
@@ -15,14 +15,18 @@
       "institutions"
     ],
     "proposalIds": [],
-    "reference": null,
-    "excerpt": "« le dimanche 18 avril 2027 pour le premier tour », « le dimanche 2 mai 2027 pour le second tour » ; vote « les samedis 17 avril et 1er mai » en Guadeloupe, Martinique, Guyane, Saint-Pierre-et-Miquelon, Saint-Barthélemy, Saint-Martin et Polynésie française.",
+    "reference": "Page mise à jour le 23 décembre 2026.",
+    "excerpt": "« le dimanche 11 avril 2027, pour le premier tour », « le dimanche 25 avril 2027, pour le second tour » ; vote « les samedis 10 avril et 24 avril » en Guadeloupe, Martinique, Guyane, Saint-Pierre-et-Miquelon, Saint-Barthélemy, Saint-Martin et Polynésie française. Avant cette mise à jour, la page donnait les 18 avril et 2 mai.",
     "limitations": "La page indique le Conseil des ministres du 1er juillet 2026 dans le texte et le 30 juin dans ses métadonnées.",
     "corrections": [],
     "verificationHistory": [
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2026-12-25",
+        "result": "Relue ; page mise à jour le 23 décembre 2026 avec les nouvelles dates (11 et 25 avril)."
       }
     ]
   },
@@ -34,7 +38,7 @@
     "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-et-informations-cles",
     "archivedUrl": null,
     "published": "2026-07-01",
-    "accessed": "2026-12-14",
+    "accessed": "2026-12-25",
     "category": "officiel",
     "primary": true,
     "candidates": [],
@@ -42,14 +46,18 @@
       "institutions"
     ],
     "proposalIds": [],
-    "reference": "Page modifiée le 2 septembre 2026.",
-    "excerpt": "Premier tour dimanche 18 avril, second tour dimanche 2 mai. 500 parrainages d'élus d'au moins 30 départements ou collectivités d'outre-mer. Plafonds de dépenses : 16,851 M€ (premier tour), 22,509 M€ (second tour). Remboursement modulé selon le seuil de 5 % des suffrages exprimés.",
+    "reference": "Page modifiée le 23 décembre 2026.",
+    "excerpt": "Premier tour dimanche 11 avril, second tour dimanche 25 avril (18 avril et 2 mai avant la mise à jour du 23 décembre 2026). 500 parrainages d'élus d'au moins 30 départements ou collectivités d'outre-mer. Plafonds de dépenses : 16,851 M€ (premier tour), 22,509 M€ (second tour). Remboursement modulé selon le seuil de 5 % des suffrages exprimés.",
     "limitations": null,
     "corrections": [],
     "verificationHistory": [
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2026-12-25",
+        "result": "Relue pour les dates : page mise à jour le 23 décembre 2026 (11 et 25 avril). Plafonds de dépenses non revérifiés à cette occasion."
       }
     ]
   },
@@ -60,8 +68,8 @@
     "organisation": "Toute l'Europe",
     "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-calendrier-dates-inscription-candidats-vote/",
     "archivedUrl": null,
-    "published": "2026-12-10",
-    "accessed": "2026-12-14",
+    "published": "2026-12-24",
+    "accessed": "2026-12-25",
     "category": "presse",
     "primary": false,
     "candidates": [],
@@ -70,13 +78,17 @@
     ],
     "proposalIds": [],
     "reference": null,
-    "excerpt": "12 mars 2027 : date limite d'inscription sur les listes électorales et, à 18 h, de réception des parrainages. Publication de la liste des candidats attendue le 16 mars, au plus tard le 26 mars. Campagne officielle à partir du 5 avril. Proclamation au plus tard le 12 mai, passation au plus tard le 13 mai.",
-    "limitations": "Synthèse de presse spécialisée ; le décret de convocation des électeurs n'est pas encore publié (attendu au plus tard le 7 février 2027).",
+    "excerpt": "Nouveau calendrier annoncé par l'Élysée le 23 décembre 2026. 5 mars 2027 : date limite d'inscription sur les listes électorales (1er avril dans certains cas) et, à 18 h, de réception des parrainages. Liste des candidats attendue le 9 mars. Équité des temps de parole du 28 décembre 2026 au 8 mars, étendue au temps d'antenne du 9 au 28 mars, égalité à partir du 29 mars. Proclamation au plus tard le 5 mai, passation au plus tard le 13 mai. Comptes de campagne : 25 juin à 18 h.",
+    "limitations": "Synthèse de presse spécialisée ; décret de convocation des électeurs attendu au plus tard le 31 janvier 2027. La page garde des traces de l'ancien calendrier : un titre indique encore « Mardi 16 mars 2027 » pour la liste, et la limite du 26 mars ne correspond pas au « quatrième vendredi précédant le premier tour » qu'elle cite.",
     "corrections": [],
     "verificationHistory": [
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2026-12-25",
+        "result": "Relue ; page mise à jour le 24 décembre 2026 avec le nouveau calendrier."
       }
     ]
   },
@@ -88,7 +100,7 @@
     "url": "https://www.info.gouv.fr/grand-dossier/chacun-pour-tous/election-presidentielle-2027-comment-participer-au-vote",
     "archivedUrl": null,
     "published": "2026-11-24",
-    "accessed": "2026-12-14",
+    "accessed": "2026-12-25",
     "category": "officiel",
     "primary": true,
     "candidates": [],
@@ -96,14 +108,18 @@
       "institutions"
     ],
     "proposalIds": [],
-    "reference": null,
-    "excerpt": "Inscription jusqu'au 12 mars 2027 (jusqu'au 8 avril dans certains cas). Procuration : en ligne via Maprocuration puis vérification d'identité, entièrement en ligne avec une identité numérique France Identité certifiée, ou sur formulaire papier. Pas de vote par internet pour la présidentielle. Pièce d'identité obligatoire dans les communes de 1 000 habitants et plus. Votes blancs décomptés à part, non comptés dans les suffrages exprimés.",
-    "limitations": null,
+    "reference": "Page mise à jour le 23 décembre 2026, calendrier « En cours de mise à jour ».",
+    "excerpt": "Scrutin les 11 et 25 avril 2027. Inscription jusqu'au 12 mars 2027 (jusqu'au 8 avril dans certains cas). Procuration : en ligne via Maprocuration puis vérification d'identité, entièrement en ligne avec une identité numérique France Identité certifiée, ou sur formulaire papier. Pas de vote par internet pour la présidentielle. Pièce d'identité obligatoire dans les communes de 1 000 habitants et plus. Votes blancs décomptés à part, non comptés dans les suffrages exprimés.",
+    "limitations": "Au 24 décembre 2026, la page mélange ancien et nouveau calendrier : elle indique encore le 12 mars (inscription, parrainages), le 8 avril (inscriptions dérogatoires) et une campagne officielle à partir du 5 avril, dates calculées sur l'ancien scrutin.",
     "corrections": [],
     "verificationHistory": [
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2026-12-25",
+        "result": "Relue ; dates du scrutin mises à jour, échéances encore calculées sur l'ancien calendrier."
       }
     ]
   },
@@ -172,7 +188,7 @@
     "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
     "archivedUrl": null,
     "published": "2026-11-10",
-    "accessed": "2026-12-18",
+    "accessed": "2026-12-25",
     "category": "presse",
     "primary": false,
     "candidates": [],
@@ -190,6 +206,10 @@
       {
         "date": "2026-12-18",
         "result": "Relue le 18 décembre 2026 ; page mise à jour le 3 décembre, aucun changement de candidature depuis."
+      },
+      {
+        "date": "2026-12-25",
+        "result": "Relue ; liste inchangée depuis le 3 décembre 2026."
       }
     ]
   },
@@ -200,8 +220,8 @@
     "organisation": "Toute l'Europe",
     "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
     "archivedUrl": null,
-    "published": "2026-12-14",
-    "accessed": "2026-12-18",
+    "published": "2026-12-24",
+    "accessed": "2026-12-25",
     "category": "presse",
     "primary": false,
     "candidates": [],
@@ -219,6 +239,10 @@
       {
         "date": "2026-12-18",
         "result": "Relue le 18 décembre 2026 ; mise à jour du 14 décembre (retrait de Marine Tondelier) déjà prise en compte."
+      },
+      {
+        "date": "2026-12-25",
+        "result": "Relue ; mise à jour du 24 décembre 2026, qui ajoute le soutien de Bernard Cazeneuve à Raphaël Glucksmann. Aucun autre changement de candidature."
       }
     ]
   },
@@ -398,14 +422,14 @@
     "url": "https://www.data.gouv.fr/datasets/programmes-presidentielle-2027-qui-a-publie-son-programme-quand-et-les-mesures-par-theme-swipe-your-president",
     "archivedUrl": null,
     "published": "2026-12-11",
-    "accessed": "2026-12-18",
+    "accessed": "2026-12-25",
     "category": "reference",
     "primary": false,
     "candidates": [],
     "themes": [],
     "proposalIds": [],
     "reference": null,
-    "excerpt": "Programmes complets recensés au 10 décembre 2026 : Clara Egger (5 novembre 2026), David Lisnard, Dominique de Villepin (20 novembre 2026), Jean-Luc Mélenchon (6 novembre 2026), Juan Branco, Marine Tondelier (13 juillet 2026). Raphaël Glucksmann : premières propositions (9 novembre 2026).",
+    "excerpt": "Au 24 décembre 2026. Programmes publiés : Clara Egger (5 novembre 2026), David Lisnard, Dominique de Villepin (20 novembre 2026), Jean-Luc Mélenchon (6 novembre 2026), Juan Branco, Olivier Becht (« Le Projet France »). Premières propositions : quinze candidats, dont Delphine Batho, Nicolas Dupont-Aignan, Anasse Kazib, Francis Lalanne, Antoine Mikolajczak, Florian Philippot, Natacha Polony, Erwan Rohou, Fabien Roussel et Éric Zemmour.",
     "limitations": "Jeu de données d'un tiers privé hébergé sur data.gouv.fr ; il ne représente pas l'État. Les fichiers CSV n'ont pas pu être téléchargés depuis cet environnement.",
     "corrections": [],
     "verificationHistory": [
@@ -416,6 +440,10 @@
       {
         "date": "2026-12-18",
         "result": "Relu le 18 décembre 2026 ; jeu de données mis à jour le 14 décembre, aucun nouveau programme daté de décembre."
+      },
+      {
+        "date": "2026-12-25",
+        "result": "Relu ; données au 24 décembre 2026, programme d'Olivier Becht et premières propositions de dix autres candidats relevés."
       }
     ]
   },
@@ -859,13 +887,13 @@
   },
   {
     "id": "SRC-0030",
-    "title": "Le projet (3 ambitions, 19 thèmes, 144 mesures)",
+    "title": "Le projet (3 ambitions, 20 thèmes, 150 mesures)",
     "author": null,
     "organisation": "Bruno Retailleau 2027",
     "url": "https://www.avecretailleau.fr/projet?niveau=plan",
     "archivedUrl": null,
     "published": null,
-    "accessed": "2026-12-14",
+    "accessed": "2026-12-25",
     "category": "candidat",
     "primary": true,
     "candidates": [
@@ -875,7 +903,7 @@
     "proposalIds": [
       "PROP-0029"
     ],
-    "reference": "Thèmes Justice, Sécurité, Culture, Santé, Tourisme et Écologie marqués « À venir » le 14 décembre 2026.",
+    "reference": "Thèmes Justice, Sécurité, Culture, Santé, Tourisme et Écologie marqués « À venir » le 25 décembre 2026. Le 14 décembre, la page annonçait 19 thèmes et 144 mesures.",
     "excerpt": "01.01 « Ouvrir le référendum à toute la matière législative. » 01.05 « Supprimer le droit du sol et revenir à l'assimilation. » 01.10 « Conditionner les prestations sociales à cinq ans de séjour et de travail. »",
     "limitations": "Document de campagne : il présente les intentions et les chiffres du candidat, pas une évaluation indépendante.",
     "corrections": [],
@@ -883,6 +911,10 @@
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2026-12-25",
+        "result": "Relue ; le projet compte désormais 20 thèmes et 150 mesures."
       }
     ]
   },
@@ -925,7 +957,7 @@
     "url": "https://www.avecretailleau.fr/projet/theme/comptes-publics",
     "archivedUrl": null,
     "published": null,
-    "accessed": "2026-12-14",
+    "accessed": "2026-12-25",
     "category": "candidat",
     "primary": true,
     "candidates": [
@@ -945,6 +977,10 @@
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2026-12-25",
+        "result": "Relue, montants inchangés."
       }
     ]
   },
@@ -956,7 +992,7 @@
     "url": "https://www.avecretailleau.fr/projet/theme/travail",
     "archivedUrl": null,
     "published": null,
-    "accessed": "2026-12-14",
+    "accessed": "2026-12-25",
     "category": "candidat",
     "primary": true,
     "candidates": [
@@ -977,6 +1013,10 @@
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2026-12-25",
+        "result": "Relue, six mesures inchangées."
       }
     ]
   },
@@ -2067,7 +2107,7 @@
     "url": "https://statistiques.interieur.gouv.fr/ssmsi/publications/insecurite-et-delinquance-en-2025-bilan-statistique-et-atlas-departemental",
     "archivedUrl": null,
     "published": "2026-07-09",
-    "accessed": "2026-12-14",
+    "accessed": "2026-12-25",
     "category": "statistique",
     "primary": true,
     "candidates": [],
@@ -2083,6 +2123,10 @@
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2026-12-25",
+        "result": "Relue le 25 décembre 2026 (page accessible, chiffres présents) ; signalée 403 par le contrôle automatique du 18 décembre."
       }
     ]
   },
@@ -2346,6 +2390,453 @@
     "verificationHistory": [
       {
         "date": "2026-12-18",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0082",
+    "title": "Présidentielle 2027 : les dates de l'élection avancées aux 11 et 25 avril, annonce l'Élysée",
+    "author": "Soizic Bonvarlet",
+    "organisation": "LCP",
+    "url": "https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee",
+    "archivedUrl": null,
+    "published": "2026-12-23",
+    "accessed": "2026-12-25",
+    "category": "presse",
+    "primary": false,
+    "candidates": [],
+    "themes": [
+      "institutions"
+    ],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "Communiqué de l'Élysée, après « nouvelle consultation des forces politiques » : « la date du dimanche 11 avril 2027 a été retenue pour l'organisation du premier tour ». Second tour le 25 avril. « L'exécutif a désormais jusqu'au 31 janvier » pour publier le décret de convocation des électeurs.",
+    "limitations": "Le communiqué de l'Élysée n'a pas été lu directement ; le décret de convocation n'est pas encore publié.",
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2026-12-25",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0083",
+    "title": "Présidentielle 2027 : inscriptions, procurations, parrainages… ce que les nouvelles dates changent pour les électeurs et les candidats",
+    "author": "Cédric Alexis",
+    "organisation": "6Médias avec L'Express (publié par Orange Actualités)",
+    "url": "https://actu.orange.fr/politique/presidentielle-2027-inscriptions-procurations-parrainages-ce-que-les-nouvelles-dates-changent-pour-les-electeurs-et-les-candidats-l-express-via-6medias-CNT000002uiLtO.html",
+    "archivedUrl": null,
+    "published": "2026-12-23",
+    "accessed": "2026-12-25",
+    "category": "presse",
+    "primary": false,
+    "candidates": [],
+    "themes": [
+      "institutions"
+    ],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "Inscription sur les listes et parrainages : vendredi 5 mars 2027 au lieu du 12 mars (18 h pour les parrainages) ; inscriptions dérogatoires jusqu'au jeudi 1er avril. Procurations : au plus tard le vendredi 9 avril à minuit (premier tour) et le vendredi 23 avril à minuit (second tour). Campagne officielle du 29 mars au 9 avril.",
+    "limitations": "Synthèse de presse, antérieure au décret de convocation des électeurs.",
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2026-12-25",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0084",
+    "title": "Présidentielle 2027 : le dépôt d'une procuration désormais soumis à une date limite",
+    "author": "Soizic Bonvarlet",
+    "organisation": "LCP",
+    "url": "https://lcp.fr/actualites/presidentielle-2027-le-depot-d-une-procuration-desormais-soumis-a-une-date-limite-447100",
+    "archivedUrl": null,
+    "published": "2026-12-18",
+    "accessed": "2026-12-25",
+    "category": "presse",
+    "primary": false,
+    "candidates": [],
+    "themes": [
+      "institutions"
+    ],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "Décret du 9 décembre 2026 : la procuration doit être demandée « au plus tard le vendredi précédant chaque tour de scrutin à minuit », en ligne comme au commissariat ou à la gendarmerie, à partir du 1er avril 2027.",
+    "limitations": "Article antérieur au changement de dates du 23 décembre : il donne les 16 et 30 avril. Le décret n'a pas été lu directement.",
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2026-12-25",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0085",
+    "title": "Présidentielle : Bruno Le Maire renonce et défend les positions de Lisnard",
+    "author": null,
+    "organisation": "AFP (publié par Boursorama)",
+    "url": "https://www.boursorama.com/actualite-economique/actualites/presidentielle-bruno-le-maire-renonce-et-defend-les-positions-de-lisnard-a73f2b05eb755549d2f4d0a7ab4b7e15",
+    "archivedUrl": null,
+    "published": "2026-12-22",
+    "accessed": "2026-12-25",
+    "category": "presse",
+    "primary": false,
+    "candidates": [
+      "le-maire",
+      "lisnard"
+    ],
+    "themes": [],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "« Je ne suis pas candidat, je ne veux pas ajouter de la confusion à la confusion ». Sur David Lisnard : « tant mieux qu'il y ait une figure qui émerge » ; il juge que certaines de ses propositions « ne sont pas les bonnes ».",
+    "limitations": "La dépêche ne rapporte pas de soutien formel à David Lisnard.",
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2026-12-25",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0086",
+    "title": "Les intentions de vote à l'élection présidentielle de 2027 (notice)",
+    "author": null,
+    "organisation": "OpinionWay (notice déposée à la Commission des sondages)",
+    "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10433-pres-iv-opinionway-cnews-15-decembre.pdf",
+    "archivedUrl": null,
+    "published": "2026-12-15",
+    "accessed": "2026-12-25",
+    "category": "sondage",
+    "primary": true,
+    "candidates": [],
+    "themes": [
+      "sondages"
+    ],
+    "proposalIds": [],
+    "reference": "Notice n° 10433.",
+    "excerpt": "Enquête pour CNews, terrain des 14 et 15 décembre 2026, 1 001 inscrits dont 757 certains d'aller voter. Une hypothèse de premier tour, trois duels de second tour.",
+    "limitations": "Tableaux lus par extraction automatique du PDF ; la colonne retenue est celle de la base « certains d'aller voter », redressement complet. Le premier tour totalise 100.",
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2026-12-25",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0087",
+    "title": "Toluna Harris Interactive – notice à la Commission des sondages, intentions de vote (n° 10442)",
+    "author": null,
+    "organisation": "Toluna Harris Interactive (notice déposée à la Commission des sondages)",
+    "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10442-pres-iv-toluna-harris-interactive-20-decembre.pdf",
+    "archivedUrl": null,
+    "published": "2026-12-21",
+    "accessed": "2026-12-25",
+    "category": "sondage",
+    "primary": true,
+    "candidates": [],
+    "themes": [
+      "sondages"
+    ],
+    "proposalIds": [],
+    "reference": "Notice n° 10442.",
+    "excerpt": "Enquête pour M6, RTL et L'Express, en ligne du 15 au 17 décembre 2026, 2 059 inscrits issus d'un échantillon de 2 388 personnes. Trois hypothèses de premier tour, deux duels de second tour.",
+    "limitations": "Tableaux lus par extraction automatique du PDF ; chaque hypothèse totalise 100.",
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2026-12-25",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0088",
+    "title": "Baromètre Présidentielle 2027, vague 12 (M6, RTL, L'Express) – rapport",
+    "author": null,
+    "organisation": "Toluna Harris Interactive",
+    "url": "https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-12-M6-RTL-LExpress-21-decembre-2026.pdf",
+    "archivedUrl": null,
+    "published": "2026-12-21",
+    "accessed": "2026-12-25",
+    "category": "sondage",
+    "primary": true,
+    "candidates": [],
+    "themes": [
+      "sondages"
+    ],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "Mêmes résultats que la notice : trois hypothèses de premier tour, deux duels de second tour, en pourcentage des suffrages exprimés.",
+    "limitations": "Tableaux lus par extraction automatique du PDF.",
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2026-12-25",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0089",
+    "title": "Les Français et l'élection présidentielle 2027 – notice technique",
+    "author": null,
+    "organisation": "Elabe (notice déposée à la Commission des sondages)",
+    "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
+    "archivedUrl": null,
+    "published": "2026-12-12",
+    "accessed": "2026-12-25",
+    "category": "sondage",
+    "primary": true,
+    "candidates": [],
+    "themes": [
+      "sondages"
+    ],
+    "proposalIds": [],
+    "reference": "Notice n° 10430.",
+    "excerpt": "Enquête pour BFMTV et La Tribune Dimanche, en ligne les 10 et 11 décembre 2026, 1 506 personnes dont 1 420 inscrites. Cinq hypothèses de premier tour, quatre duels de second tour.",
+    "limitations": "Tableaux lus par extraction automatique du PDF ; chaque hypothèse totalise 100. Terrain antérieur au retrait de Marine Tondelier.",
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2026-12-25",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0090",
+    "title": "Intentions de vote à l'élection présidentielle 2027 – notice technique (n° 10436)",
+    "author": null,
+    "organisation": "YouGov (notice déposée à la Commission des sondages)",
+    "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2464",
+    "archivedUrl": null,
+    "published": "2026-12-17",
+    "accessed": "2026-12-25",
+    "category": "sondage",
+    "primary": true,
+    "candidates": [],
+    "themes": [
+      "sondages"
+    ],
+    "proposalIds": [],
+    "reference": "Notice n° 10436.",
+    "excerpt": "Enquête pour Le HuffPost, en ligne du 9 au 15 décembre 2026, 1 135 personnes dont 1 045 inscrites. Six hypothèses de premier tour, six duels de second tour.",
+    "limitations": "Tableaux lus par extraction automatique du PDF ; totaux de 99 à 101 selon les arrondis. La date est celle de la liste des notices.",
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2026-12-25",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0091",
+    "title": "HuffPost – Intentions de vote à l'élection présidentielle 2027, décembre 2026 (résultats)",
+    "author": null,
+    "organisation": "YouGov",
+    "url": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/R%C3%A9sultats_YouGov_pour_le_HuffPost_Intentions_de_vote_D%C3%A9cembre_2026_16.12.2026_VF.pdf",
+    "archivedUrl": null,
+    "published": null,
+    "accessed": "2026-12-25",
+    "category": "sondage",
+    "primary": true,
+    "candidates": [],
+    "themes": [
+      "sondages"
+    ],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "Six duels de second tour, avec les mêmes pourcentages que la notice.",
+    "limitations": "Date de publication non indiquée. Seuls les duels ont été relevés dans ce document.",
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2026-12-25",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0092",
+    "title": "Faut-il davantage taxer les grandes fortunes et les héritages ? Ce qu'en pensent les candidats à la présidentielle",
+    "author": "LCP.fr",
+    "organisation": "LCP",
+    "url": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
+    "archivedUrl": null,
+    "published": "2026-12-21",
+    "accessed": "2026-12-25",
+    "category": "presse",
+    "primary": false,
+    "candidates": [
+      "le-pen",
+      "lisnard",
+      "retailleau"
+    ],
+    "themes": [
+      "fiscalite"
+    ],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "Marine Le Pen : « remplacer l'impôt sur la fortune immobilière (IFI) par un impôt sur la fortune financière », « en excluant de l'assiette la résidence principale à hauteur de 850 000 euros » (donations et successions). David Lisnard : « supprimer ces droits en ligne directe ». Bruno Retailleau : exonération « allant jusqu'à 150 000 euros pour les moins de 30 ans et 100 000 euros pour les moins de 40 ans ».",
+    "limitations": "Source secondaire : l'article résume les positions, sans renvoyer à un document de campagne pour chacune.",
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2026-12-25",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0093",
+    "title": "Projet – Éducation",
+    "author": null,
+    "organisation": "Bruno Retailleau 2027",
+    "url": "https://www.avecretailleau.fr/projet/theme/education",
+    "archivedUrl": null,
+    "published": null,
+    "accessed": "2026-12-25",
+    "category": "candidat",
+    "primary": true,
+    "candidates": [
+      "retailleau"
+    ],
+    "themes": [
+      "education"
+    ],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "02.02 « Créer mille écoles autonomes dans l'école publique. » 02.03 « Mieux payer les professeurs, sur la fiche de paie. » 02.05 « Tourner la page du collège unique. » 02.07 « Rétablir les notes chiffrées. »",
+    "limitations": "Document de campagne : il présente les intentions et les chiffres du candidat, pas une évaluation indépendante. Seuls les titres des mesures ont été lus.",
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2026-12-25",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0094",
+    "title": "Projet – Famille",
+    "author": null,
+    "organisation": "Bruno Retailleau 2027",
+    "url": "https://www.avecretailleau.fr/projet/theme/famille",
+    "archivedUrl": null,
+    "published": null,
+    "accessed": "2026-12-25",
+    "category": "candidat",
+    "primary": true,
+    "candidates": [
+      "retailleau"
+    ],
+    "themes": [
+      "famille"
+    ],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "07.01 « Verser 240 euros par mois par enfant mineur. » 07.02 « Doubler le Revenu familial pour le troisième enfant. » 07.05 « Prolonger le congé jusqu'aux six mois de l'enfant. » 07.06 « Ouvrir plus de places de crèche. »",
+    "limitations": "Document de campagne : il présente les intentions et les chiffres du candidat, pas une évaluation indépendante. Seuls les titres des mesures ont été lus. Copie de la page datée du 24 novembre 2026 ; le nombre de mesures est le même sur le sommaire du projet relu le 25 décembre.",
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2026-12-25",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0095",
+    "title": "Projet – Électricité",
+    "author": null,
+    "organisation": "Bruno Retailleau 2027",
+    "url": "https://www.avecretailleau.fr/projet/theme/electricite",
+    "archivedUrl": null,
+    "published": null,
+    "accessed": "2026-12-25",
+    "category": "candidat",
+    "primary": true,
+    "candidates": [
+      "retailleau"
+    ],
+    "themes": [
+      "energie"
+    ],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "08.01 « Prolonger les centrales nucléaires jusqu'à 80 ans. » 08.02 « Construire les EPR2 dans les coûts et délais prévus. » 08.04 « Cesser de subventionner les éoliennes qui font monter la facture. » 08.06 « Stabiliser le prix de l'électricité. » 08.07 « Réduire les charges sur l'électricité et revoir le DPE. »",
+    "limitations": "Document de campagne : il présente les intentions et les chiffres du candidat, pas une évaluation indépendante. Seuls les titres des mesures ont été lus. Copie de la page datée du 25 novembre 2026 ; le nombre de mesures est le même sur le sommaire du projet relu le 25 décembre.",
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2026-12-25",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0096",
+    "title": "Projet – Entreprises",
+    "author": null,
+    "organisation": "Bruno Retailleau 2027",
+    "url": "https://www.avecretailleau.fr/projet/theme/industrie-entreprises",
+    "archivedUrl": null,
+    "published": null,
+    "accessed": "2026-12-25",
+    "category": "candidat",
+    "primary": true,
+    "candidates": [
+      "retailleau"
+    ],
+    "themes": [
+      "industrie"
+    ],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "04.05 « Réduire de 60 % le handicap fiscal de nos entreprises. » 04.12 « Contrôler davantage les importations et exiger la réciprocité. » 04.15 « Créer un Fonds France Production pour moderniser nos usines. »",
+    "limitations": "Document de campagne : il présente les intentions et les chiffres du candidat, pas une évaluation indépendante. Seuls les titres des mesures ont été lus. Copie de la page datée du 24 novembre 2026 ; le nombre de mesures est le même sur le sommaire du projet relu le 25 décembre.",
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2026-12-25",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0097",
+    "title": "Électrifier la France : le plan Messmer II de Gabriel Attal",
+    "author": null,
+    "organisation": "Gabriel Attal 2027",
+    "url": "https://attalpresident.fr/actualites/electrifier-la-france-plan-messmer-gabriel-attal",
+    "archivedUrl": null,
+    "published": "2026-12-23",
+    "accessed": "2026-12-25",
+    "category": "candidat",
+    "primary": true,
+    "candidates": [
+      "attal"
+    ],
+    "themes": [
+      "transports"
+    ],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "« amplifier le leasing social et l'ouvrir aux voitures électriques d'occasion, étendre le bonus aux véhicules d'occasion » ; « électrifier les poids lourds et multiplier les bornes de recharge » ; « Le programme vise une voiture électrique française ou européenne à 10 000 €. »",
+    "limitations": "Document de campagne : il présente les intentions et les chiffres du candidat, pas une évaluation indépendante.",
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2026-12-25",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
       }
     ]

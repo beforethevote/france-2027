@@ -1,6 +1,6 @@
 # Questions non résolues et contradictions
 
-État au 14 décembre 2026.
+État au 25 décembre 2026.
 
 ## Contradictions entre sources (les deux valeurs sont affichées sur le site)
 
@@ -20,14 +20,18 @@
 | Coût de la suppression de la CSG (Attal) | environ 40 Md€ (programme) | 40 à 50 Md€ (site) |
 | Trajectoire Retailleau | 197 Md€ annoncés | 96 Md€ de postes détaillés |
 | Cour de cassation, 16 décembre 2026 | Une question prioritaire de constitutionnalité « jugée irrecevable » (Public Sénat, SRC-0079) | Onze questions non transmises au Conseil constitutionnel (Le Club des juristes, SRC-0080) |
-| Statut de Bernard Cazeneuve | Candidat annoncé (Toute l'Europe, SRC-0008) | Soutient la candidature de Raphaël Glucksmann ; avait « un temps envisagé » de se présenter (LCP, 18 décembre 2026, SRC-0081) |
+| Statut de Bernard Cazeneuve | S'était « également présenté » (Toute l'Europe, 24 décembre 2026, SRC-0008) | Soutient la candidature de Raphaël Glucksmann ; avait « un temps envisagé » de se présenter (LCP, 18 décembre 2026, SRC-0081) |
+| Date limite d'inscription et de parrainage | 5 mars 2027 (Toute l'Europe, SRC-0003 ; 6Médias, SRC-0083) | 12 mars 2027 (info.gouv.fr, SRC-0004, page « En cours de mise à jour ») |
+| Liste officielle des candidats | Attendue le 9 mars, au plus tard « le quatrième vendredi précédant le premier tour » (texte de Toute l'Europe, SRC-0003) | « Mardi 16 mars » (titre) et 26 mars (limite) dans la même page, restes de l'ancien calendrier |
+| Programme de Gabriel Attal et d'Édouard Philippe | Programme publié (sites des candidats, SRC-0028 et SRC-0025) | « Premières propositions », en cours d'écriture (jeu de données, SRC-0015) |
 
 ## Questions ouvertes
 
 - Marine Le Pen sera-t-elle sur la liste arrêtée par le Conseil constitutionnel ? Les juristes cités par Public Sénat divergent. Les QPC ne sont pas transmises (16 décembre 2026) ; audience sur le pourvoi le 4 mars 2027.
 - Bernard Cazeneuve a-t-il formellement renoncé à sa candidature ? LCP (18 décembre 2026) ne le dit pas.
 - Y aura-t-il une primaire de la droite et du centre en janvier 2027, et avec qui ?
-- Le scrutin sera-t-il avancé d'une semaine ? Le gouvernement disait non le 25 novembre 2026.
+- Le décret de convocation (au plus tard le 31 janvier 2027) confirmera-t-il les 11 et 25 avril et les échéances qui en découlent ? L'Élysée a annoncé ces dates le 23 décembre 2026.
+- L'arrêt sur le pourvoi de Marine Le Pen, attendu environ quatre semaines après l'audience du 4 mars, a été annoncé avant le changement de dates : le calendrier de la Cour changera-t-il ?
 - Xavier Bertrand officialisera-t-il sa candidature ?
 - Sur quel périmètre Bruno Retailleau chiffre-t-il « au moins 40 milliards » de déficit des retraites (le COR donne 5,1 Md€) ?
 - Quelle durée de cotisation dans le système sans âge légal de Gabriel Attal ?

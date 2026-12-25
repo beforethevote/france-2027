@@ -4,7 +4,7 @@
 
 Site : **https://beforethevote.github.io/france-2027/**
 
-Observatoire neutre et sourcé de l'élection présidentielle française de 2027 (premier tour le 18 avril, second tour le 2 mai). Site en six pages et un carnet personnel, en français, sans serveur : toutes les données sont des fichiers JSON publics, vérifiés à chaque publication. Chaque information renvoie à sa source ; quand une information manque, c'est écrit. Le site ne note personne et ne recommande aucun vote.
+Observatoire neutre et sourcé de l'élection présidentielle française de 2027 (premier tour le 11 avril, second tour le 25 avril). Site en six pages et un carnet personnel, en français, sans serveur : toutes les données sont des fichiers JSON publics, vérifiés à chaque publication. Chaque information renvoie à sa source ; quand une information manque, c'est écrit. Le site ne note personne et ne recommande aucun vote.
 
 **Mise à jour chaque vendredi à 18 h (heure de Paris)**, et aussi le mardi du 1er mars au second tour. Chaque mise à jour est relue avant publication : rien ne se met à jour automatiquement. La date de l'état des données est affichée sur le site et dans le journal des mises à jour (voir « Mettre à jour »).
 

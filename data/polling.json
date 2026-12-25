@@ -1,13 +1,252 @@
 {
   "intro": "Un sondage décrit des intentions de vote à une date donnée, pour une liste de candidats donnée. Ce n'est pas une prévision. Les hypothèses qui ne testent pas les mêmes candidats ne se comparent pas entre elles : chaque tableau se lit séparément.",
   "caveats": [
-    "À quatre mois du scrutin, la liste officielle des candidats n'existe pas : elle sera arrêtée par le Conseil constitutionnel en mars 2027.",
-    "Marine Tondelier, testée dans les enquêtes Ipsos bva et Odoxa, a retiré sa candidature le 13 décembre 2026, après leur terrain. L'enquête Ifop du 14 au 16 décembre ne la teste plus.",
+    "La liste officielle des candidats n'existe pas encore : elle sera arrêtée par le Conseil constitutionnel en mars 2027.",
+    "Marine Tondelier a retiré sa candidature le 13 décembre 2026 : elle est encore testée dans les enquêtes Ipsos bva, Odoxa, Elabe et YouGov, dont le terrain a commencé avant cette date.",
     "Une marge d'erreur s'applique à chaque score ; deux scores proches ne sont pas forcément différents.",
-    "Seules trois enquêtes ont été lues dans leur notice d'origine. Ce relevé n'est pas un historique complet."
+    "Sept enquêtes ont été lues dans leur notice ou leur rapport d'origine. Ce relevé n'est pas un historique complet."
   ],
-  "verified": "2026-12-18",
+  "verified": "2026-12-25",
   "polls": [
+    {
+      "id": "harris-2026-12",
+      "institute": "Toluna Harris Interactive",
+      "sponsors": "M6, RTL, L'Express",
+      "round": 1,
+      "fieldStart": "2026-12-15",
+      "fieldEnd": "2026-12-17",
+      "published": "2026-12-21",
+      "sample": 2059,
+      "sampleNote": "2 059 personnes inscrites sur les listes électorales, issues d'un échantillon de 2 388 personnes représentatif des 18 ans et plus ; scores en pourcentage des suffrages exprimés.",
+      "method": "Enquête en ligne, quotas et redressement (sexe, âge, catégorie socioprofessionnelle, région, comportement électoral antérieur).",
+      "margin": "De ±1,4 à ±3,1 points selon le score et la base.",
+      "sources": [
+        "SRC-0087",
+        "SRC-0088"
+      ],
+      "limits": "Tableaux lus par extraction automatique du PDF. Bruno Retailleau et David Lisnard figurent dans les trois hypothèses.",
+      "hypotheses": [
+        {
+          "id": "harris-12-h1",
+          "label": "Attal et Philippe candidats",
+          "base": 1347,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 31
+            },
+            {
+              "candidate": "melenchon",
+              "v": 19
+            },
+            {
+              "candidate": "lisnard",
+              "v": 17
+            },
+            {
+              "candidate": "glucksmann",
+              "v": 10
+            },
+            {
+              "candidate": "philippe",
+              "v": 6
+            },
+            {
+              "candidate": "attal",
+              "v": 5
+            },
+            {
+              "candidate": "retailleau",
+              "v": 3
+            },
+            {
+              "candidate": "zemmour",
+              "v": 3
+            },
+            {
+              "candidate": "villepin",
+              "v": 2
+            },
+            {
+              "candidate": "arthaud",
+              "v": 1
+            },
+            {
+              "candidate": "roussel",
+              "v": 1
+            },
+            {
+              "candidate": "dupont-aignan",
+              "v": 1
+            },
+            {
+              "candidate": "riner",
+              "v": 1
+            }
+          ]
+        },
+        {
+          "id": "harris-12-h2",
+          "label": "Philippe candidat, sans Attal",
+          "base": 1345,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 31
+            },
+            {
+              "candidate": "melenchon",
+              "v": 19
+            },
+            {
+              "candidate": "lisnard",
+              "v": 18
+            },
+            {
+              "candidate": "glucksmann",
+              "v": 10
+            },
+            {
+              "candidate": "philippe",
+              "v": 8
+            },
+            {
+              "candidate": "zemmour",
+              "v": 4
+            },
+            {
+              "candidate": "retailleau",
+              "v": 3
+            },
+            {
+              "candidate": "roussel",
+              "v": 2
+            },
+            {
+              "candidate": "villepin",
+              "v": 2
+            },
+            {
+              "candidate": "arthaud",
+              "v": 1
+            },
+            {
+              "candidate": "dupont-aignan",
+              "v": 1
+            },
+            {
+              "candidate": "riner",
+              "v": 1
+            }
+          ]
+        },
+        {
+          "id": "harris-12-h3",
+          "label": "Attal candidat, sans Philippe",
+          "base": 1341,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 32
+            },
+            {
+              "candidate": "melenchon",
+              "v": 18
+            },
+            {
+              "candidate": "lisnard",
+              "v": 18
+            },
+            {
+              "candidate": "glucksmann",
+              "v": 11
+            },
+            {
+              "candidate": "attal",
+              "v": 6
+            },
+            {
+              "candidate": "retailleau",
+              "v": 4
+            },
+            {
+              "candidate": "zemmour",
+              "v": 4
+            },
+            {
+              "candidate": "roussel",
+              "v": 2
+            },
+            {
+              "candidate": "villepin",
+              "v": 2
+            },
+            {
+              "candidate": "arthaud",
+              "v": 1
+            },
+            {
+              "candidate": "dupont-aignan",
+              "v": 1
+            },
+            {
+              "candidate": "riner",
+              "v": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "harris-2026-12-t2",
+      "institute": "Toluna Harris Interactive",
+      "sponsors": "M6, RTL, L'Express",
+      "round": 2,
+      "fieldStart": "2026-12-15",
+      "fieldEnd": "2026-12-17",
+      "published": "2026-12-21",
+      "sample": 2059,
+      "sampleNote": "2 059 personnes inscrites sur les listes électorales, issues d'un échantillon de 2 388 personnes représentatif des 18 ans et plus ; scores en pourcentage des suffrages exprimés.",
+      "method": "Enquête en ligne, quotas et redressement (sexe, âge, catégorie socioprofessionnelle, région, comportement électoral antérieur).",
+      "margin": "De ±1,4 à ±3,1 points selon le score et la base.",
+      "sources": [
+        "SRC-0087",
+        "SRC-0088"
+      ],
+      "limits": "Duels hypothétiques : rien n'indique quels candidats seront au second tour.",
+      "hypotheses": [
+        {
+          "id": "harris-12-t2-a",
+          "label": "Le Pen – Mélenchon",
+          "base": 1135,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 66
+            },
+            {
+              "candidate": "melenchon",
+              "v": 34
+            }
+          ]
+        },
+        {
+          "id": "harris-12-t2-b",
+          "label": "Le Pen – Lisnard",
+          "base": 1103,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 50
+            },
+            {
+              "candidate": "lisnard",
+              "v": 50
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "ifop-2026-12",
       "institute": "Ifop-Fiducial",
@@ -283,6 +522,921 @@
             {
               "candidate": "lisnard",
               "v": 49
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "opinionway-2026-12",
+      "institute": "OpinionWay",
+      "sponsors": "CNews",
+      "round": 1,
+      "fieldStart": "2026-12-14",
+      "fieldEnd": "2026-12-15",
+      "published": "2026-12-15",
+      "sample": 1001,
+      "sampleNote": "1 001 personnes inscrites sur les listes électorales, issues d'un échantillon de 1 032 personnes de 18 ans et plus ; scores calculés sur les 757 personnes certaines d'aller voter, parmi celles qui expriment un choix.",
+      "method": "Questionnaire en ligne, méthode des quotas ; redressement sociodémographique et sur les votes de 2022 et 2024.",
+      "margin": "Environ ±3,1 points pour 1 001 personnes et ±3,6 points pour 757 personnes, pour un score de 50 %.",
+      "sources": [
+        "SRC-0086"
+      ],
+      "limits": "Tableaux lus par extraction automatique du PDF. Une seule liste de candidats testée. 11 % des personnes certaines d'aller voter n'expriment pas d'intention de vote.",
+      "hypotheses": [
+        {
+          "id": "ow-h1",
+          "label": "Liste unique testée",
+          "base": 703,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 32
+            },
+            {
+              "candidate": "melenchon",
+              "v": 19
+            },
+            {
+              "candidate": "lisnard",
+              "v": 18
+            },
+            {
+              "candidate": "glucksmann",
+              "v": 12
+            },
+            {
+              "candidate": "philippe",
+              "v": 7
+            },
+            {
+              "candidate": "retailleau",
+              "v": 3
+            },
+            {
+              "candidate": "villepin",
+              "v": 2
+            },
+            {
+              "candidate": "attal",
+              "v": 2
+            },
+            {
+              "candidate": "zemmour",
+              "v": 2
+            },
+            {
+              "candidate": "roussel",
+              "v": 1
+            },
+            {
+              "candidate": "riner",
+              "v": 1
+            },
+            {
+              "candidate": "dupont-aignan",
+              "v": 1
+            },
+            {
+              "candidate": "arthaud",
+              "v": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "opinionway-2026-12-t2",
+      "institute": "OpinionWay",
+      "sponsors": "CNews",
+      "round": 2,
+      "fieldStart": "2026-12-14",
+      "fieldEnd": "2026-12-15",
+      "published": "2026-12-15",
+      "sample": 1001,
+      "sampleNote": "1 001 personnes inscrites sur les listes électorales, issues d'un échantillon de 1 032 personnes de 18 ans et plus ; scores calculés sur les 757 personnes certaines d'aller voter, parmi celles qui expriment un choix.",
+      "method": "Questionnaire en ligne, méthode des quotas ; redressement sociodémographique et sur les votes de 2022 et 2024.",
+      "margin": "Environ ±3,1 points pour 1 001 personnes et ±3,6 points pour 757 personnes, pour un score de 50 %.",
+      "sources": [
+        "SRC-0086"
+      ],
+      "limits": "Duels hypothétiques : rien n'indique quels candidats seront au second tour.",
+      "hypotheses": [
+        {
+          "id": "ow-t2-a",
+          "label": "Le Pen – Mélenchon",
+          "base": null,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 68
+            },
+            {
+              "candidate": "melenchon",
+              "v": 32
+            }
+          ]
+        },
+        {
+          "id": "ow-t2-b",
+          "label": "Le Pen – Glucksmann",
+          "base": null,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 55
+            },
+            {
+              "candidate": "glucksmann",
+              "v": 45
+            }
+          ]
+        },
+        {
+          "id": "ow-t2-c",
+          "label": "Lisnard – Le Pen",
+          "base": null,
+          "results": [
+            {
+              "candidate": "lisnard",
+              "v": 51
+            },
+            {
+              "candidate": "le-pen",
+              "v": 49
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yougov-2026-12",
+      "institute": "YouGov",
+      "sponsors": "Le HuffPost",
+      "round": 1,
+      "fieldStart": "2026-12-09",
+      "fieldEnd": "2026-12-15",
+      "published": null,
+      "sample": 1045,
+      "sampleNote": "1 045 personnes inscrites sur les listes électorales, issues d'un échantillon de 1 135 personnes de 18 ans et plus ; scores calculés sur les personnes qui comptent voter et choisissent un candidat testé.",
+      "method": "Enquête en ligne (panel YouGov), redressement sociodémographique et sur le vote de 2022.",
+      "margin": "De ±1,4 à ±3,1 points selon le score, pour 1 000 personnes.",
+      "sources": [
+        "SRC-0090",
+        "SRC-0091"
+      ],
+      "limits": "Tableaux lus par extraction automatique du PDF. Totaux de 99 à 101 selon les arrondis. Date de publication non relevée.",
+      "hypotheses": [
+        {
+          "id": "yougov-h1",
+          "label": "Attal, Lisnard, Philippe et Retailleau candidats",
+          "base": null,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 31
+            },
+            {
+              "candidate": "melenchon",
+              "v": 15
+            },
+            {
+              "candidate": "lisnard",
+              "v": 15
+            },
+            {
+              "candidate": "glucksmann",
+              "v": 12
+            },
+            {
+              "candidate": "philippe",
+              "v": 5
+            },
+            {
+              "candidate": "retailleau",
+              "v": 4
+            },
+            {
+              "candidate": "attal",
+              "v": 4
+            },
+            {
+              "candidate": "zemmour",
+              "v": 3
+            },
+            {
+              "candidate": "roussel",
+              "v": 3
+            },
+            {
+              "candidate": "dupont-aignan",
+              "v": 3
+            },
+            {
+              "candidate": "tondelier",
+              "v": 2
+            },
+            {
+              "candidate": "arthaud",
+              "v": 2
+            },
+            {
+              "candidate": "villepin",
+              "v": 2
+            }
+          ]
+        },
+        {
+          "id": "yougov-h2",
+          "label": "Attal et Lisnard candidats, sans Philippe ni Retailleau",
+          "base": null,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 34
+            },
+            {
+              "candidate": "lisnard",
+              "v": 18
+            },
+            {
+              "candidate": "melenchon",
+              "v": 15
+            },
+            {
+              "candidate": "glucksmann",
+              "v": 12
+            },
+            {
+              "candidate": "attal",
+              "v": 5
+            },
+            {
+              "candidate": "zemmour",
+              "v": 4
+            },
+            {
+              "candidate": "roussel",
+              "v": 3
+            },
+            {
+              "candidate": "tondelier",
+              "v": 3
+            },
+            {
+              "candidate": "villepin",
+              "v": 3
+            },
+            {
+              "candidate": "dupont-aignan",
+              "v": 2
+            },
+            {
+              "candidate": "arthaud",
+              "v": 1
+            }
+          ]
+        },
+        {
+          "id": "yougov-h3",
+          "label": "Lisnard et Philippe candidats, sans Attal ni Retailleau",
+          "base": null,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 33
+            },
+            {
+              "candidate": "lisnard",
+              "v": 17
+            },
+            {
+              "candidate": "melenchon",
+              "v": 14
+            },
+            {
+              "candidate": "glucksmann",
+              "v": 12
+            },
+            {
+              "candidate": "philippe",
+              "v": 7
+            },
+            {
+              "candidate": "zemmour",
+              "v": 4
+            },
+            {
+              "candidate": "villepin",
+              "v": 4
+            },
+            {
+              "candidate": "roussel",
+              "v": 3
+            },
+            {
+              "candidate": "tondelier",
+              "v": 2
+            },
+            {
+              "candidate": "arthaud",
+              "v": 2
+            },
+            {
+              "candidate": "dupont-aignan",
+              "v": 2
+            }
+          ]
+        },
+        {
+          "id": "yougov-h4",
+          "label": "Lisnard candidat, sans Attal, Philippe ni Retailleau",
+          "base": null,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 35
+            },
+            {
+              "candidate": "lisnard",
+              "v": 20
+            },
+            {
+              "candidate": "melenchon",
+              "v": 16
+            },
+            {
+              "candidate": "glucksmann",
+              "v": 14
+            },
+            {
+              "candidate": "villepin",
+              "v": 5
+            },
+            {
+              "candidate": "zemmour",
+              "v": 4
+            },
+            {
+              "candidate": "roussel",
+              "v": 3
+            },
+            {
+              "candidate": "dupont-aignan",
+              "v": 3
+            },
+            {
+              "candidate": "arthaud",
+              "v": 1
+            }
+          ]
+        },
+        {
+          "id": "yougov-h5",
+          "label": "Philippe candidat, sans Attal, Lisnard ni Retailleau",
+          "base": null,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 39
+            },
+            {
+              "candidate": "melenchon",
+              "v": 16
+            },
+            {
+              "candidate": "glucksmann",
+              "v": 15
+            },
+            {
+              "candidate": "philippe",
+              "v": 12
+            },
+            {
+              "candidate": "zemmour",
+              "v": 5
+            },
+            {
+              "candidate": "villepin",
+              "v": 5
+            },
+            {
+              "candidate": "dupont-aignan",
+              "v": 4
+            },
+            {
+              "candidate": "roussel",
+              "v": 3
+            },
+            {
+              "candidate": "arthaud",
+              "v": 2
+            }
+          ]
+        },
+        {
+          "id": "yougov-h6",
+          "label": "Liste complète, avec Polony et Riner",
+          "base": null,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 32
+            },
+            {
+              "candidate": "lisnard",
+              "v": 14
+            },
+            {
+              "candidate": "melenchon",
+              "v": 13
+            },
+            {
+              "candidate": "glucksmann",
+              "v": 12
+            },
+            {
+              "candidate": "philippe",
+              "v": 6
+            },
+            {
+              "candidate": "retailleau",
+              "v": 4
+            },
+            {
+              "candidate": "zemmour",
+              "v": 4
+            },
+            {
+              "candidate": "attal",
+              "v": 3
+            },
+            {
+              "candidate": "roussel",
+              "v": 2
+            },
+            {
+              "candidate": "tondelier",
+              "v": 2
+            },
+            {
+              "candidate": "dupont-aignan",
+              "v": 2
+            },
+            {
+              "candidate": "villepin",
+              "v": 2
+            },
+            {
+              "candidate": "arthaud",
+              "v": 1
+            },
+            {
+              "candidate": "riner",
+              "v": 1
+            },
+            {
+              "candidate": "polony",
+              "v": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yougov-2026-12-t2",
+      "institute": "YouGov",
+      "sponsors": "Le HuffPost",
+      "round": 2,
+      "fieldStart": "2026-12-09",
+      "fieldEnd": "2026-12-15",
+      "published": null,
+      "sample": 1045,
+      "sampleNote": "1 045 personnes inscrites sur les listes électorales, issues d'un échantillon de 1 135 personnes de 18 ans et plus ; scores calculés sur les personnes qui comptent voter et choisissent un candidat testé.",
+      "method": "Enquête en ligne (panel YouGov), redressement sociodémographique et sur le vote de 2022.",
+      "margin": "De ±1,4 à ±3,1 points selon le score, pour 1 000 personnes.",
+      "sources": [
+        "SRC-0090",
+        "SRC-0091"
+      ],
+      "limits": "Duels hypothétiques : rien n'indique quels candidats seront au second tour.",
+      "hypotheses": [
+        {
+          "id": "yougov-t2-a",
+          "label": "Le Pen – Philippe",
+          "base": null,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 58
+            },
+            {
+              "candidate": "philippe",
+              "v": 42
+            }
+          ]
+        },
+        {
+          "id": "yougov-t2-b",
+          "label": "Le Pen – Glucksmann",
+          "base": null,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 56
+            },
+            {
+              "candidate": "glucksmann",
+              "v": 44
+            }
+          ]
+        },
+        {
+          "id": "yougov-t2-c",
+          "label": "Le Pen – Mélenchon",
+          "base": null,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 67
+            },
+            {
+              "candidate": "melenchon",
+              "v": 33
+            }
+          ]
+        },
+        {
+          "id": "yougov-t2-d",
+          "label": "Le Pen – Attal",
+          "base": null,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 60
+            },
+            {
+              "candidate": "attal",
+              "v": 40
+            }
+          ]
+        },
+        {
+          "id": "yougov-t2-e",
+          "label": "Philippe – Mélenchon",
+          "base": null,
+          "results": [
+            {
+              "candidate": "philippe",
+              "v": 62
+            },
+            {
+              "candidate": "melenchon",
+              "v": 38
+            }
+          ]
+        },
+        {
+          "id": "yougov-t2-f",
+          "label": "Le Pen – Lisnard",
+          "base": null,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 53
+            },
+            {
+              "candidate": "lisnard",
+              "v": 47
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "elabe-2026-12",
+      "institute": "Elabe",
+      "sponsors": "BFMTV, La Tribune Dimanche",
+      "round": 1,
+      "fieldStart": "2026-12-10",
+      "fieldEnd": "2026-12-11",
+      "published": "2026-12-12",
+      "sample": 1420,
+      "sampleNote": "1 420 personnes inscrites sur les listes électorales, issues d'un échantillon de 1 506 personnes de 18 ans et plus en France métropolitaine ; scores en pourcentage des suffrages exprimés.",
+      "method": "Enquête en ligne, méthode des quotas (sexe, âge, profession, région, catégorie d'agglomération) ; redressement sociodémographique et sur les votes de 2022 et 2024.",
+      "margin": "De 1,1 à 3,4 points selon le score et la base.",
+      "sources": [
+        "SRC-0089"
+      ],
+      "limits": "Tableaux lus par extraction automatique du PDF. Selon l'hypothèse, de 12 à 16 % des personnes interrogées n'expriment pas d'intention de vote. Marine Tondelier, Natacha Polony, Teddy Riner, Dominique de Villepin, Gabriel Attal et Bruno Retailleau ne figurent que dans la première hypothèse.",
+      "hypotheses": [
+        {
+          "id": "elabe-h1",
+          "label": "Offre élargie, avec Attal, Lisnard, Philippe et Retailleau",
+          "base": null,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 30
+            },
+            {
+              "candidate": "melenchon",
+              "v": 17
+            },
+            {
+              "candidate": "lisnard",
+              "v": 14.5
+            },
+            {
+              "candidate": "glucksmann",
+              "v": 11.5
+            },
+            {
+              "candidate": "philippe",
+              "v": 6.5
+            },
+            {
+              "candidate": "attal",
+              "v": 3
+            },
+            {
+              "candidate": "dupont-aignan",
+              "v": 3
+            },
+            {
+              "candidate": "zemmour",
+              "v": 3
+            },
+            {
+              "candidate": "retailleau",
+              "v": 2.5
+            },
+            {
+              "candidate": "villepin",
+              "v": 2
+            },
+            {
+              "candidate": "roussel",
+              "v": 1.5
+            },
+            {
+              "candidate": "tondelier",
+              "v": 1.5
+            },
+            {
+              "candidate": "polony",
+              "v": 1.5
+            },
+            {
+              "candidate": "riner",
+              "v": 1.5
+            },
+            {
+              "candidate": "arthaud",
+              "v": 1
+            }
+          ]
+        },
+        {
+          "id": "elabe-h2",
+          "label": "Lisnard et Philippe candidats, avec Glucksmann",
+          "base": null,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 31
+            },
+            {
+              "candidate": "melenchon",
+              "v": 18.5
+            },
+            {
+              "candidate": "lisnard",
+              "v": 18
+            },
+            {
+              "candidate": "glucksmann",
+              "v": 13
+            },
+            {
+              "candidate": "philippe",
+              "v": 9.5
+            },
+            {
+              "candidate": "zemmour",
+              "v": 3.5
+            },
+            {
+              "candidate": "dupont-aignan",
+              "v": 3
+            },
+            {
+              "candidate": "roussel",
+              "v": 2
+            },
+            {
+              "candidate": "arthaud",
+              "v": 1.5
+            }
+          ]
+        },
+        {
+          "id": "elabe-h3",
+          "label": "Lisnard et Philippe candidats, avec Hollande",
+          "base": null,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 32
+            },
+            {
+              "candidate": "melenchon",
+              "v": 20
+            },
+            {
+              "candidate": "lisnard",
+              "v": 19.5
+            },
+            {
+              "candidate": "philippe",
+              "v": 10.5
+            },
+            {
+              "candidate": "hollande",
+              "v": 8
+            },
+            {
+              "candidate": "roussel",
+              "v": 3
+            },
+            {
+              "candidate": "dupont-aignan",
+              "v": 3
+            },
+            {
+              "candidate": "zemmour",
+              "v": 3
+            },
+            {
+              "candidate": "arthaud",
+              "v": 1
+            }
+          ]
+        },
+        {
+          "id": "elabe-h4",
+          "label": "Lisnard candidat, sans Philippe",
+          "base": null,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 33
+            },
+            {
+              "candidate": "lisnard",
+              "v": 21
+            },
+            {
+              "candidate": "melenchon",
+              "v": 19
+            },
+            {
+              "candidate": "glucksmann",
+              "v": 17
+            },
+            {
+              "candidate": "dupont-aignan",
+              "v": 3.5
+            },
+            {
+              "candidate": "zemmour",
+              "v": 3
+            },
+            {
+              "candidate": "roussel",
+              "v": 2.5
+            },
+            {
+              "candidate": "arthaud",
+              "v": 1
+            }
+          ]
+        },
+        {
+          "id": "elabe-h5",
+          "label": "Philippe candidat, sans Lisnard",
+          "base": null,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 38.5
+            },
+            {
+              "candidate": "melenchon",
+              "v": 19
+            },
+            {
+              "candidate": "glucksmann",
+              "v": 15.5
+            },
+            {
+              "candidate": "philippe",
+              "v": 15.5
+            },
+            {
+              "candidate": "zemmour",
+              "v": 4
+            },
+            {
+              "candidate": "dupont-aignan",
+              "v": 3.5
+            },
+            {
+              "candidate": "roussel",
+              "v": 3
+            },
+            {
+              "candidate": "arthaud",
+              "v": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "elabe-2026-12-t2",
+      "institute": "Elabe",
+      "sponsors": "BFMTV, La Tribune Dimanche",
+      "round": 2,
+      "fieldStart": "2026-12-10",
+      "fieldEnd": "2026-12-11",
+      "published": "2026-12-12",
+      "sample": 1420,
+      "sampleNote": "1 420 personnes inscrites sur les listes électorales, issues d'un échantillon de 1 506 personnes de 18 ans et plus en France métropolitaine ; scores en pourcentage des suffrages exprimés.",
+      "method": "Enquête en ligne, méthode des quotas (sexe, âge, profession, région, catégorie d'agglomération) ; redressement sociodémographique et sur les votes de 2022 et 2024.",
+      "margin": "De 1,1 à 3,4 points selon le score et la base.",
+      "sources": [
+        "SRC-0089"
+      ],
+      "limits": "Duels hypothétiques : rien n'indique quels candidats seront au second tour.",
+      "hypotheses": [
+        {
+          "id": "elabe-t2-a",
+          "label": "Le Pen – Mélenchon",
+          "base": null,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 67.5
+            },
+            {
+              "candidate": "melenchon",
+              "v": 32.5
+            }
+          ]
+        },
+        {
+          "id": "elabe-t2-b",
+          "label": "Le Pen – Glucksmann",
+          "base": null,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 56
+            },
+            {
+              "candidate": "glucksmann",
+              "v": 44
+            }
+          ]
+        },
+        {
+          "id": "elabe-t2-c",
+          "label": "Le Pen – Philippe",
+          "base": null,
+          "results": [
+            {
+              "candidate": "le-pen",
+              "v": 56
+            },
+            {
+              "candidate": "philippe",
+              "v": 44
+            }
+          ]
+        },
+        {
+          "id": "elabe-t2-d",
+          "label": "Lisnard – Le Pen",
+          "base": null,
+          "results": [
+            {
+              "candidate": "lisnard",
+              "v": 50.5
+            },
+            {
+              "candidate": "le-pen",
+              "v": 49.5
             }
           ]
         }

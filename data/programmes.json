@@ -33,23 +33,27 @@
   },
   {
     "candidate": "batho",
-    "status": "non_documente",
-    "title": null,
+    "status": "partiel",
+    "title": "Priorités",
     "date": null,
-    "note": "Aucun programme présidentiel analysé dans cette version.",
+    "note": "Premières propositions recensées par le jeu de données data.gouv.fr ; non consultées dans cette version.",
     "website": null,
-    "sources": [],
-    "verified": "2026-12-14"
+    "sources": [
+      "SRC-0015"
+    ],
+    "verified": "2026-12-25"
   },
   {
     "candidate": "becht",
-    "status": "non_documente",
-    "title": null,
+    "status": "publie",
+    "title": "Le Projet France",
     "date": null,
-    "note": "Aucun programme présidentiel analysé dans cette version.",
+    "note": "Recensé par le jeu de données data.gouv.fr ; non consulté dans cette version.",
     "website": null,
-    "sources": [],
-    "verified": "2026-12-14"
+    "sources": [
+      "SRC-0015"
+    ],
+    "verified": "2026-12-25"
   },
   {
     "candidate": "billetdoux",
@@ -105,13 +109,15 @@
   },
   {
     "candidate": "dupont-aignan",
-    "status": "non_documente",
-    "title": null,
+    "status": "partiel",
+    "title": "Projet 2027 en cours d'actualisation",
     "date": null,
-    "note": "Aucun programme présidentiel analysé dans cette version.",
+    "note": "Premières propositions recensées par le jeu de données data.gouv.fr ; non consultées dans cette version.",
     "website": null,
-    "sources": [],
-    "verified": "2026-12-14"
+    "sources": [
+      "SRC-0015"
+    ],
+    "verified": "2026-12-25"
   },
   {
     "candidate": "durif",
@@ -161,13 +167,15 @@
   },
   {
     "candidate": "kazib",
-    "status": "non_documente",
-    "title": null,
+    "status": "partiel",
+    "title": "Notre programme, premières mesures",
     "date": null,
-    "note": "Aucun programme présidentiel analysé dans cette version.",
+    "note": "Premières propositions recensées par le jeu de données data.gouv.fr ; non consultées dans cette version.",
     "website": null,
-    "sources": [],
-    "verified": "2026-12-14"
+    "sources": [
+      "SRC-0015"
+    ],
+    "verified": "2026-12-25"
   },
   {
     "candidate": "labib",
@@ -181,13 +189,15 @@
   },
   {
     "candidate": "lalanne",
-    "status": "non_documente",
-    "title": null,
+    "status": "partiel",
+    "title": "Le Projet 2027",
     "date": null,
-    "note": "Aucun programme présidentiel analysé dans cette version.",
+    "note": "Premières propositions recensées par le jeu de données data.gouv.fr ; non consultées dans cette version.",
     "website": null,
-    "sources": [],
-    "verified": "2026-12-14"
+    "sources": [
+      "SRC-0015"
+    ],
+    "verified": "2026-12-25"
   },
   {
     "candidate": "le-pen",
@@ -262,13 +272,15 @@
   },
   {
     "candidate": "mikolajczak",
-    "status": "non_documente",
-    "title": null,
+    "status": "partiel",
+    "title": "Renouer avec notre avenir",
     "date": null,
-    "note": "Aucun programme présidentiel analysé dans cette version.",
+    "note": "Premières propositions recensées par le jeu de données data.gouv.fr ; non consultées dans cette version.",
     "website": null,
-    "sources": [],
-    "verified": "2026-12-14"
+    "sources": [
+      "SRC-0015"
+    ],
+    "verified": "2026-12-25"
   },
   {
     "candidate": "mlekuz",
@@ -294,36 +306,40 @@
   },
   {
     "candidate": "philippot",
-    "status": "non_documente",
-    "title": null,
+    "status": "partiel",
+    "title": "Grandes orientations pour un projet patriote",
     "date": null,
-    "note": "Aucun programme présidentiel analysé dans cette version.",
+    "note": "Premières propositions recensées par le jeu de données data.gouv.fr ; non consultées dans cette version.",
     "website": null,
-    "sources": [],
-    "verified": "2026-12-14"
+    "sources": [
+      "SRC-0015"
+    ],
+    "verified": "2026-12-25"
   },
   {
     "candidate": "polony",
-    "status": "non_documente",
-    "title": null,
+    "status": "partiel",
+    "title": "Le Projet « Nous sommes la France »",
     "date": null,
-    "note": "Aucun programme présidentiel analysé dans cette version.",
+    "note": "Premières propositions recensées par le jeu de données data.gouv.fr ; non consultées dans cette version.",
     "website": null,
-    "sources": [],
-    "verified": "2026-12-14"
+    "sources": [
+      "SRC-0015"
+    ],
+    "verified": "2026-12-25"
   },
   {
     "candidate": "retailleau",
     "status": "en_cours",
-    "title": "Le projet (3 ambitions, 19 thèmes, 144 mesures)",
+    "title": "Le projet (3 ambitions, 20 thèmes, 150 mesures)",
     "date": null,
-    "note": "Six thèmes sont encore marqués « À venir » : Justice, Sécurité, Culture, Santé, Tourisme, Écologie.",
+    "note": "Six thèmes sont encore marqués « À venir » : Justice, Sécurité, Culture, Santé, Tourisme, Écologie. Le 14 décembre 2026, la page annonçait 19 thèmes et 144 mesures.",
     "website": "https://www.avecretailleau.fr/projet",
     "sources": [
       "SRC-0030",
       "SRC-0019"
     ],
-    "verified": "2026-12-14"
+    "verified": "2026-12-25"
   },
   {
     "candidate": "riner",
@@ -337,23 +353,27 @@
   },
   {
     "candidate": "rohou",
-    "status": "non_documente",
-    "title": null,
+    "status": "partiel",
+    "title": "Projet politique du MEI pour 2027",
     "date": null,
-    "note": "Aucun programme présidentiel analysé dans cette version.",
+    "note": "Premières propositions recensées par le jeu de données data.gouv.fr ; non consultées dans cette version.",
     "website": null,
-    "sources": [],
-    "verified": "2026-12-14"
+    "sources": [
+      "SRC-0015"
+    ],
+    "verified": "2026-12-25"
   },
   {
     "candidate": "roussel",
-    "status": "non_documente",
-    "title": null,
+    "status": "partiel",
+    "title": "Vivre mieux ! En 20 mesures",
     "date": null,
-    "note": "Aucun programme présidentiel analysé dans cette version.",
+    "note": "Premières propositions recensées par le jeu de données data.gouv.fr ; non consultées dans cette version.",
     "website": null,
-    "sources": [],
-    "verified": "2026-12-14"
+    "sources": [
+      "SRC-0015"
+    ],
+    "verified": "2026-12-25"
   },
   {
     "candidate": "villepin",
@@ -370,12 +390,14 @@
   },
   {
     "candidate": "zemmour",
-    "status": "non_documente",
-    "title": null,
+    "status": "partiel",
+    "title": "Nos priorités pour les Français",
     "date": null,
-    "note": "Aucun programme présidentiel analysé dans cette version.",
+    "note": "Premières propositions recensées par le jeu de données data.gouv.fr ; non consultées dans cette version.",
     "website": null,
-    "sources": [],
-    "verified": "2026-12-14"
+    "sources": [
+      "SRC-0015"
+    ],
+    "verified": "2026-12-25"
   }
 ]

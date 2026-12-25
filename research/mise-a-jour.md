@@ -1,6 +1,6 @@
 # Mise à jour hebdomadaire
 
-Rythme : chaque vendredi à 18 h (heure de Paris). Du 1er mars 2027 au second tour (2 mai 2027), aussi le mardi.
+Rythme : chaque vendredi à 18 h (heure de Paris). Du 1er mars 2027 au second tour (25 avril 2027), aussi le mardi.
 
 Personne ne publie sans relecture : la mise à jour est proposée sous forme de *pull request* ; la publication a lieu à la fusion dans `main`.
 
@@ -24,7 +24,7 @@ Personne ne publie sans relecture : la mise à jour est proposée sous forme de 
 | `proposals.json`, `questions.json` | Chaque semaine pour les candidats qui ont du nouveau, sinon chaque mois | Positions nouvelles ou modifiées : ajout dans `evolutions`, historique conservé |
 | `sources.json` | Sources utilisées dans la semaine : chaque semaine. Liens : contrôle automatique chaque vendredi. Relecture complète : chaque mois | Pages disparues ou modifiées, corrections datées (`--stamp`, `--correct`) |
 | `changelog.json` | À chaque mise à jour | Une entrée par mise à jour ; les corrections restent visibles |
-| `election.json` | Chaque mois, puis chaque semaine à partir de mars | Dates officielles, parrainages, décisions du Conseil constitutionnel, liste officielle (attendue le 16 mars 2027) |
+| `election.json` | Chaque mois, puis chaque semaine à partir de mars | Dates officielles, parrainages, décisions du Conseil constitutionnel, liste officielle (attendue le 9 mars 2027) |
 | `france-indicators.json` | Chaque mois, selon les calendriers de publication INSEE et Eurostat | Inflation (mensuelle), chômage, croissance, dette (trimestriels) |
 | `public-finances.json` | Chaque mois, et après chaque loi de finances ou rapport de la Cour des comptes | Déficit, dette, budget |
 | `fact-checks.json` | Quand une affirmation le demande | Nouvelle entrée `FC-…` seulement avec des sources lues |

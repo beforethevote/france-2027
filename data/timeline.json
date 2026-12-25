@@ -309,7 +309,7 @@
       "id": "EVT-0023",
       "date": "2026-12-18",
       "type": "investiture",
-      "text": "Bernard Cazeneuve annonce son soutien à la candidature de Raphaël Glucksmann.",
+      "text": "Bernard Cazeneuve annonce son soutien à la candidature de Raphaël Glucksmann. L'article cité ne parle pas de retrait formel.",
       "candidates": [
         "cazeneuve",
         "glucksmann"
@@ -317,7 +317,32 @@
       "sources": [
         "SRC-0081"
       ],
-      "note": "L'article ne fait pas état d'un retrait formel de candidature."
+      "note": null
+    },
+    {
+      "id": "EVT-0024",
+      "date": "2026-12-22",
+      "type": "retrait",
+      "text": "Bruno Le Maire, qui n'avait pas déclaré de candidature, annonce qu'il n'est pas candidat.",
+      "candidates": [
+        "le-maire"
+      ],
+      "sources": [
+        "SRC-0085"
+      ],
+      "note": null
+    },
+    {
+      "id": "EVT-0025",
+      "date": "2026-12-23",
+      "type": "calendrier",
+      "text": "L'Élysée avance le scrutin d'une semaine : premier tour le 11 avril, second tour le 25 avril 2027, au lieu des 18 avril et 2 mai. Le décret de convocation des électeurs reste à publier.",
+      "candidates": [],
+      "sources": [
+        "SRC-0082",
+        "SRC-0001"
+      ],
+      "note": null
     }
   ]
 }
