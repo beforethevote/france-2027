@@ -1,5 +1,5 @@
 import { ArrowRight, CalendarDays } from "lucide-react";
-import { Cites, Section, CandidateName } from "@/components/ui";
+import { Cites, KeyLine, Section, CandidateName } from "@/components/ui";
 import { useApp } from "@/state/app";
 import { daysUntil, frDate, frNumber } from "@/lib/format";
 
@@ -58,11 +58,11 @@ export function Overview() {
         <div>
           <h3 className="font-serif text-xl font-bold">Derniers faits marquants</h3>
           <ol className="mt-4 space-y-4">
-            {recent.map((e) => (
-              <li key={e.id} className="grid grid-cols-[5.5rem_1fr] gap-3">
-                <time dateTime={e.date} className="num pt-0.5 text-sm text-muted">{frDate(e.date, true)}</time>
+            {recent.map((e, i) => (
+              <li key={e.id} className={i === 0 ? "border-y border-ink py-4" : "grid grid-cols-[5.5rem_1fr] gap-3"}>
+                <time dateTime={e.date} className={i === 0 ? "label" : "num pt-0.5 text-sm text-muted"}>{i === 0 ? `Dernier fait · ${frDate(e.date)}` : frDate(e.date, true)}</time>
                 <div>
-                  <p className="text-[0.95rem]">{e.text}</p>
+                  <p className={i === 0 ? "t-h3 mt-1" : "text-[0.95rem]"}>{e.text}</p>
                   {e.note && <p className="mt-1 text-xs text-muted">Sources divergentes : {e.note}</p>}
                   <div className="mt-1.5"><Cites ids={e.sources} label={null} /></div>
                 </div>
@@ -74,11 +74,12 @@ export function Overview() {
         <div>
           <h3 className="font-serif text-xl font-bold">Prochaines échéances</h3>
           <ol className="mt-4 space-y-4">
-            {next.map((m) => (
-              <li key={m.date + m.label} className="grid grid-cols-[5.5rem_1fr] gap-3">
-                <time dateTime={m.date} className="num pt-0.5 text-sm font-medium text-ink">{frDate(m.date, true)}</time>
+            {next.map((m, i) => (
+              <li key={m.date + m.label} className={i === 0 ? "border-y border-ink py-4" : "grid grid-cols-[5.5rem_1fr] gap-3"}>
+                <time dateTime={m.date} className={i === 0 ? "label" : "num pt-0.5 text-sm font-medium text-ink"}>{i === 0 ? `Prochaine échéance · dans ${frNumber(daysUntil(m.date))} jour${daysUntil(m.date) > 1 ? "s" : ""}` : frDate(m.date, true)}</time>
                 <div>
-                  <p className="text-[0.95rem]">{m.label}</p>
+                  {i === 0 && <p className="num mt-1 font-serif text-4xl font-extrabold leading-none">{frDate(m.date)}</p>}
+                  <p className={i === 0 ? "mt-2 font-medium" : "text-[0.95rem]"}>{m.label}</p>
                   <div className="mt-1.5"><Cites ids={m.sources} label={null} /></div>
                 </div>
               </li>
@@ -91,7 +92,8 @@ export function Overview() {
       <div className="mt-4 grid gap-px overflow-hidden rounded-md border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
         {store.election.howItWorks.map((h) => (
           <article key={h.title} className="flex flex-col gap-2 bg-surface p-5">
-            <h4 className="font-medium">{h.title}</h4>
+            <h4 className="label">{h.title}</h4>
+            {h.key && <KeyLine>{h.key}</KeyLine>}
             <p className="text-sm text-ink-2">{h.text}</p>
             <div className="mt-auto pt-2"><Cites ids={h.sources} label={null} /></div>
           </article>

@@ -85,6 +85,33 @@ export function CandidateName({ id, withParty = false }: { id: string; withParty
   );
 }
 
+/** « L'essentiel » : les deux à quatre points à retenir d'une partie, calculés à partir des données. */
+export function KeyPoints({ items }: { items: { figure: ReactNode; text: ReactNode }[] }) {
+  return (
+    <div className="mb-8">
+      <p className="label">L'essentiel</p>
+      <dl className={`mt-2 grid grid-cols-2 gap-px overflow-hidden border-y border-ink bg-line ${items.length > 3 ? "lg:grid-cols-4" : "lg:grid-cols-3"}`}>
+        {items.map((k, i) => (
+          <div key={i} className="flex flex-col-reverse justify-end bg-surface p-4 md:p-5">
+            <dt className="mt-2 text-sm text-ink-2">{k.text}</dt>
+            <dd className="num font-serif text-3xl font-extrabold leading-none md:text-4xl">{k.figure}</dd>
+          </div>
+        ))}
+      </dl>
+    </div>
+  );
+}
+
+/** Le fait à retenir d'un bloc de texte, sorti du paragraphe et placé au-dessus. */
+export function KeyLine({ children }: { children: ReactNode }) {
+  return <p className="num font-serif text-2xl font-extrabold leading-tight">{children}</p>;
+}
+
+/** Une limite ou une condition : filet d'encre à gauche, pour qu'elle ne se perde pas dans le texte. */
+export function Limit({ label = "Limite", children }: { label?: string; children: ReactNode }) {
+  return <p className="border-l-2 border-ink pl-3 text-sm text-ink"><span className="font-bold">{label}. </span>{children}</p>;
+}
+
 export function Verified({ date }: { date: string }) {
   return <span className="text-xs text-muted">Vérifié le {frDate(date)}</span>;
 }

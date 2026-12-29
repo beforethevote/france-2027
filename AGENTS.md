@@ -27,7 +27,7 @@ Run `validate`, `test`, `design-audit` and `build` before every pull request.
 1. Never invent information, figures, quotes, sources or URLs. A source enters `data/sources.json` only once it has been opened and read.
 2. A missing position reads exactly « Aucune position documentée à ce jour. » (component `NoPosition`). Never infer it from the party.
 3. No scores, rankings, credibility ratings, forecasts or totals of costings.
-4. Candidates in alphabetical order everywhere, all given the same space. No colour for a candidate or a party.
+4. Candidates in alphabetical order everywhere. Within a list, all get the same space. The only allowed split is by documentation level (`coverage`): detailed files first, essential files in a shorter list (D-22). Never by polls, party size or supposed importance. No colour for a candidate or a party.
 5. Never claim the site updates itself. Updates are reviewed by a person.
 6. Never overwrite history: a withdrawn candidacy gets status `retiree` with its date; a changed position goes in `evolutions`.
 

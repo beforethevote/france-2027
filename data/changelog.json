@@ -57,5 +57,19 @@
       "programmes",
       "questions"
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "type": "ajout",
+    "title": "Six grands entretiens ajoutés au registre",
+    "details": [
+      "Série « Comment … veut présider la France » du Grand Continent, entretiens menés par Benjamin Morel et parus du 9 au 28 décembre 2026 : Raphaël Glucksmann, Marine Le Pen, David Lisnard, Jean-Luc Mélenchon, Édouard Philippe et Bruno Retailleau. Le choix de ces six candidats est celui de la revue.",
+      "Six sources ajoutées (SRC-0098 à SRC-0103), reliées aux fiches des candidats. Aucune position n'a encore été tirée de ces entretiens.",
+      "Page « Les candidats » : les huit fiches détaillées sont présentées en premier, les autres candidatures dans une liste plus courte. Les pages candidats, sondages, propositions et vérifications s'ouvrent sur un encadré « L'essentiel » ; les dates et chiffres clés sont sortis du texte."
+    ],
+    "affected": [
+      "sources",
+      "candidates"
+    ]
   }
 ]

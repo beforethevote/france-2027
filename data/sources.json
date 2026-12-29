@@ -2840,5 +2840,185 @@
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
       }
     ]
+  },
+  {
+    "id": "SRC-0098",
+    "title": "Comment Marine Le Pen veut présider la France. Entretien exclusif",
+    "author": "Benjamin Morel",
+    "organisation": "Le Grand Continent",
+    "url": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/",
+    "archivedUrl": null,
+    "published": "2026-12-09",
+    "accessed": "2026-12-29",
+    "category": "presse",
+    "primary": true,
+    "candidates": [
+      "le-pen"
+    ],
+    "themes": [
+      "institutions"
+    ],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "Premier épisode. La revue annonce un grand entretien avec « l’un des six principaux candidats à l’élection présidentielle de 2027 » tous les deux jours. Marine Le Pen : « Je crois que la Ve République mérite d’être restaurée, car elle a été en partie dénaturée » ; « La révision constitutionnelle doit rester à l’initiative du président de la République ».",
+    "limitations": "Entretien : il rapporte les propos du candidat, que l'observatoire n'a pas recoupés. Le choix des six candidats interrogés est celui de la revue. Le téléchargement en PDF est réservé aux abonnés.",
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2026-12-29",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ],
+    "series": "grand-continent-presider"
+  },
+  {
+    "id": "SRC-0099",
+    "title": "Comment Édouard Philippe veut présider la France. Entretien exclusif",
+    "author": "Benjamin Morel",
+    "organisation": "Le Grand Continent",
+    "url": "https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/",
+    "archivedUrl": null,
+    "published": "2026-12-11",
+    "accessed": "2026-12-29",
+    "category": "presse",
+    "primary": true,
+    "candidates": [
+      "philippe"
+    ],
+    "themes": [
+      "institutions"
+    ],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "Deuxième épisode. Édouard Philippe : « Il faut accepter l’idée que le président préside et que le gouvernement gouverne. » ; « La Constitution n’est pas un recueil de symboles politiques ».",
+    "limitations": "Entretien : il rapporte les propos du candidat, que l'observatoire n'a pas recoupés. Le choix des six candidats interrogés est celui de la revue. Le téléchargement en PDF est réservé aux abonnés.",
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2026-12-29",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ],
+    "series": "grand-continent-presider"
+  },
+  {
+    "id": "SRC-0100",
+    "title": "Comment Bruno Retailleau veut présider la France. Entretien exclusif",
+    "author": "Benjamin Morel",
+    "organisation": "Le Grand Continent",
+    "url": "https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/",
+    "archivedUrl": null,
+    "published": "2026-12-14",
+    "accessed": "2026-12-29",
+    "category": "presse",
+    "primary": true,
+    "candidates": [
+      "retailleau"
+    ],
+    "themes": [
+      "institutions"
+    ],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "Troisième épisode. Bruno Retailleau : « Je serai un président qui préside, avec un Premier ministre et un gouvernement qui gouvernent. » ; « Je ne soumettrai au référendum que des questions qui touchent vraiment à l’essentiel. »",
+    "limitations": "Entretien : il rapporte les propos du candidat, que l'observatoire n'a pas recoupés. Le choix des six candidats interrogés est celui de la revue. Le téléchargement en PDF est réservé aux abonnés.",
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2026-12-29",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ],
+    "series": "grand-continent-presider"
+  },
+  {
+    "id": "SRC-0101",
+    "title": "Comment Raphaël Glucksmann veut présider la France. Entretien exclusif",
+    "author": "Benjamin Morel",
+    "organisation": "Le Grand Continent",
+    "url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+    "archivedUrl": null,
+    "published": "2026-12-18",
+    "accessed": "2026-12-29",
+    "category": "presse",
+    "primary": true,
+    "candidates": [
+      "glucksmann"
+    ],
+    "themes": [
+      "institutions"
+    ],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "Raphaël Glucksmann : « Le président est chef de l’État. Il n’est pas chef de la majorité. » ; « Mon élection devra marquer une rupture dans l’organisation du pouvoir. »",
+    "limitations": "Entretien : il rapporte les propos du candidat, que l'observatoire n'a pas recoupés. Le choix des six candidats interrogés est celui de la revue. Le téléchargement en PDF est réservé aux abonnés. Les 9 800 derniers caractères de la page n'ont pas été relus.",
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2026-12-29",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ],
+    "series": "grand-continent-presider"
+  },
+  {
+    "id": "SRC-0102",
+    "title": "Comment Jean-Luc Mélenchon veut présider la France. Entretien exclusif",
+    "author": "Benjamin Morel",
+    "organisation": "Le Grand Continent",
+    "url": "https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/",
+    "archivedUrl": null,
+    "published": "2026-12-21",
+    "accessed": "2026-12-29",
+    "category": "presse",
+    "primary": true,
+    "candidates": [
+      "melenchon"
+    ],
+    "themes": [
+      "institutions"
+    ],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "Jean-Luc Mélenchon : « Nous utiliserons l’article 11 de la Constitution pour convoquer l’Assemblée constituante » ; « Jusqu’à ce que de nouvelles institutions soient là, les précédentes s’appliquent, avec tous leurs pouvoirs. »",
+    "limitations": "Entretien : il rapporte les propos du candidat, que l'observatoire n'a pas recoupés. Le choix des six candidats interrogés est celui de la revue. Le téléchargement en PDF est réservé aux abonnés.",
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2026-12-29",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ],
+    "series": "grand-continent-presider"
+  },
+  {
+    "id": "SRC-0103",
+    "title": "Comment David Lisnard veut présider la France. Entretien exclusif",
+    "author": "Benjamin Morel",
+    "organisation": "Le Grand Continent",
+    "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+    "archivedUrl": null,
+    "published": "2026-12-28",
+    "accessed": "2026-12-29",
+    "category": "presse",
+    "primary": true,
+    "candidates": [
+      "lisnard"
+    ],
+    "themes": [
+      "institutions"
+    ],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "Présenté par la revue comme « le dernier épisode » de la série. David Lisnard : « Je réviserai la Constitution par référendum. » ; « Je gouvernerai largement par ordonnances, comme l’a fait le Général, dès l’été 2027 ».",
+    "limitations": "Entretien : il rapporte les propos du candidat, que l'observatoire n'a pas recoupés. Le choix des six candidats interrogés est celui de la revue. Le téléchargement en PDF est réservé aux abonnés.",
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2026-12-29",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ],
+    "series": "grand-continent-presider"
   }
 ]
