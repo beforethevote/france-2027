@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { BookmarkButton, Cites, Field, Note, Section, Verified } from "@/components/ui";
+import { BookmarkButton, Cites, Field, KeyPoints, Note, Section, Verified } from "@/components/ui";
 import { ProposalWall } from "@/graphics/ProposalWall";
 import { useApp } from "@/state/app";
 import { MARKER_LABEL, TYPE_LABEL } from "@/lib/format";
@@ -35,8 +35,8 @@ export function ProposalCard({ p, index }: { p: Proposal; index?: number }) {
         <Field label="Le problème visé, selon le candidat">{p.problem}</Field>
         <Field label="Comment cela fonctionnerait">{p.how}</Field>
         <Field label="Qui est concerné">{p.who}</Field>
-        <Field label="Ce qu'il faut pour l'appliquer">{p.requires}</Field>
-        <Field label="Coût et financement annoncés">{p.cost}</Field>
+        <Field label="Ce qu'il faut pour l'appliquer"><span className="block border-l-2 border-ink pl-3 text-ink">{p.requires}</span></Field>
+        <Field label="Coût et financement annoncés"><span className="block border-l-2 border-ink pl-3 text-ink">{p.cost}</span></Field>
         <Field label="Ce que l'on ne sait pas">{p.unknown.length ? <ul className="list-disc space-y-1 pl-5">{p.unknown.map((u) => <li key={u}>{u}</li>)}</ul> : "Rien de particulier relevé."}</Field>
         <Field label="Sources"><Cites ids={p.sources} showId label={null} /></Field>
       </dl>
@@ -58,6 +58,11 @@ export function Flagship() {
   const c = store.candidate(cand);
   return (
     <Section id="propositions" title="Les cinq propositions phares" lead={<p>Pour chaque candidat documenté, jusqu'à cinq mesures centrales, décrites avec les mêmes huit rubriques. Quand moins de cinq mesures sont documentées, la liste s'arrête là.</p>}>
+      <KeyPoints items={[
+        { figure: store.proposals.length, text: "mesures décrites avec les mêmes huit rubriques." },
+        { figure: withProps.length, text: "candidats ont au moins une proposition documentée." },
+        { figure: store.active.length - withProps.length, text: "candidatures sans proposition documentée à ce jour." },
+      ]} />
       <ProposalWall />
       <h3 className="mb-3 font-serif text-xl font-bold">Les fiches complètes</h3>
       <div className="no-print flex flex-wrap gap-1.5" role="tablist" aria-label="Choisir un candidat">

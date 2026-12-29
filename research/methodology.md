@@ -30,7 +30,7 @@ Version du 14 décembre 2026.
 
 ## Candidatures
 
-Cinq statuts : validée par le Conseil constitutionnel (aucune avant mars 2027), déclarée, investie par un parti, potentielle, retirée. Les retraits restent au registre avec leur date. Deux niveaux de fiche : « détaillée » quand des éléments de programme ont été lus à la source (8 candidats), « essentielle » sinon. Ce niveau dépend de la disponibilité des documents, pas de l'importance supposée d'une candidature.
+Cinq statuts : validée par le Conseil constitutionnel (aucune avant mars 2027), déclarée, investie par un parti, potentielle, retirée. Les retraits restent au registre avec leur date. Deux niveaux de fiche : « détaillée » quand des éléments de programme ont été lus à la source (8 candidats), « essentielle » sinon. Ce niveau dépend de la disponibilité des documents, pas de l'importance supposée d'une candidature. Depuis le 29 décembre 2026, la page « Les candidats » présente les fiches détaillées en premier et les fiches essentielles dans une liste plus courte ; l'ordre reste alphabétique dans chaque liste.
 
 ## Propositions phares
 

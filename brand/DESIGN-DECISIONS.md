@@ -26,6 +26,8 @@ Every brand and design decision, with its status, date, who decided and why.
 | D-19 | Candidate portraits, « Out of frame » style: cut out, black and white, head rising above an ink panel; same size, eye line and treatment for everyone; initials on the hatch when no free photo exists | APPROVED | 2026-12-15 | Maintainer | Replaces D-04. Faces make 51 people easier to recognise; one treatment keeps them equal |
 | D-20 | A public « Marque et système de design » page (`marque.html`), linked from the footer, rendered with the production components | APPROVED | 2026-12-16 | Maintainer (proposed by Claude) | One living reference for contributors and agents; shows the rules in use instead of describing them |
 | D-21 | Token `scrim` (ink, black in dark mode) at 40 % behind dialogs and drawers | APPROVED | 2026-12-16 | Maintainer (proposed by Claude) | Replaces a hard-coded black found by the design audit; no visible change |
+| D-22 | Candidate page in two lists split by documentation level: the detailed files in large tiles, the others in a compact list folded by default. Alphabetical in both | APPROVED | 2026-12-29 | Maintainer | The maintainer wanted the main candidates to stand out; documentation level is a factual criterion already used by the site. Options « the six of an outlet's interview series » and « candidates tested in polls » not chosen |
+| D-23 | Key information first: `KeyPoints` (« L'essentiel ») at the top of a section, `KeyLine` above a paragraph, `Limit` for limits, newest feed item set larger | PROPOSED | 2026-12-29 | Claude, at the maintainer's request | Pages read as plain text and key facts were not visible at once; built from existing tokens and the `.figure` idea |
 
 ## Rejected options (for the record)
 

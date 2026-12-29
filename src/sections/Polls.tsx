@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Download } from "lucide-react";
-import { Cites, Note, Section, Verified } from "@/components/ui";
+import { Cites, KeyPoints, Note, Section, Verified } from "@/components/ui";
 import { HBars } from "@/charts";
 import { useApp } from "@/state/app";
 import { frDate, frNumber } from "@/lib/format";
@@ -23,7 +23,12 @@ export function Polls() {
   };
   return (
     <Section id="sondages" title="Les sondages" lead={<p>{pol.intro}</p>} aside={<button type="button" className="btn btn-sm" onClick={csv}><Download size={15} aria-hidden="true" /> Toutes les enquêtes (CSV)</button>}>
-      <ul className="mb-6 grid gap-2 text-sm text-ink-2 md:grid-cols-2">{pol.caveats.map((c) => <li key={c} className="border-l-2 border-line-strong pl-3">{c}</li>)}</ul>
+      <KeyPoints items={[
+        { figure: pol.polls.length, text: "tableaux d'enquête, chacun lu séparément." },
+        { figure: frDate([...pol.polls].map((p) => p.fieldEnd).sort().at(-1)!, true), text: "fin du terrain de l'enquête la plus récente." },
+        { figure: 0, text: "moyenne, courbe ou projection : les listes testées diffèrent." },
+      ]} />
+      <ul className="mb-6 grid gap-2 text-sm text-ink md:grid-cols-2">{pol.caveats.map((c) => <li key={c} className="border-l-2 border-ink pl-3">{c}</li>)}</ul>
       <div className="grid gap-6 lg:grid-cols-[19rem_1fr]">
         <div className="no-print">
           <p className="label">Enquête</p>

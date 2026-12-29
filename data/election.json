@@ -172,6 +172,7 @@
   "howItWorks": [
     {
       "title": "Un scrutin à deux tours",
+      "key": "Majorité absolue",
       "text": "Le président est élu pour cinq ans au suffrage universel direct, à la majorité absolue des suffrages exprimés. Si personne ne l'obtient au premier tour, un second tour oppose les deux candidats arrivés en tête.",
       "sources": [
         "SRC-0006"
@@ -179,6 +180,7 @@
     },
     {
       "title": "500 parrainages pour se présenter",
+      "key": "Jusqu'au 5 mars 2027, 18 h",
       "text": "Chaque candidat doit réunir 500 parrainages d'élus, venant d'au moins 30 départements ou collectivités d'outre-mer, sans que plus de 10 % viennent d'un même département. Le Conseil constitutionnel les reçoit jusqu'au 5 mars 2027 à 18 h, puis arrête la liste.",
       "sources": [
         "SRC-0003",
@@ -187,6 +189,7 @@
     },
     {
       "title": "Pas plus de deux mandats consécutifs",
+      "key": "2 mandats",
       "text": "Emmanuel Macron, élu en 2017 et réélu en 2022, ne peut pas se représenter.",
       "sources": [
         "SRC-0006",
@@ -195,6 +198,7 @@
     },
     {
       "title": "Des dépenses plafonnées",
+      "key": "16,851 M€ au premier tour",
       "text": "16,851 M€ pour un candidat présent au premier tour, 22,509 M€ pour un finaliste. Les comptes sont contrôlés par la Commission nationale des comptes de campagne.",
       "sources": [
         "SRC-0002",
@@ -203,6 +207,7 @@
     },
     {
       "title": "Des temps de parole encadrés",
+      "key": "Égalité stricte dès le 29 mars",
       "text": "Équité du 28 décembre 2026 au 8 mars 2027, étendue au temps d'antenne du 9 au 28 mars, puis égalité stricte pendant la campagne officielle à partir du 29 mars.",
       "sources": [
         "SRC-0003"
@@ -210,6 +215,7 @@
     },
     {
       "title": "Le vote blanc",
+      "key": "Compté à part",
       "text": "Il est compté à part et n'entre pas dans les suffrages exprimés.",
       "sources": [
         "SRC-0004"
@@ -219,6 +225,7 @@
   "practical": [
     {
       "title": "S'inscrire sur les listes électorales",
+      "key": "Jusqu'au 5 mars 2027",
       "text": "Jusqu'au vendredi 5 mars 2027 (jusqu'au 1er avril dans certaines situations), selon les sources publiées après le changement de dates. La page d'info.gouv.fr, en cours de mise à jour, indiquait encore le 12 mars. L'inscription est automatique pour les jeunes recensés à 16 ans. Il faut être français, avoir 18 ans la veille du scrutin et jouir de ses droits civils.",
       "sources": [
         "SRC-0003",
@@ -228,6 +235,7 @@
     },
     {
       "title": "Voter par procuration",
+      "key": "Avant le 9 et le 23 avril, minuit",
       "text": "La demande se fait en ligne (Maprocuration) avec vérification au commissariat ou à la gendarmerie, entièrement en ligne avec une identité numérique certifiée France Identité, ou sur formulaire papier. Un électeur ne peut détenir qu'une procuration établie en France. Nouveauté : la demande doit être faite au plus tard le vendredi précédant chaque tour, à minuit (9 avril et 23 avril 2027).",
       "sources": [
         "SRC-0004",
@@ -237,6 +245,7 @@
     },
     {
       "title": "Voter depuis l'étranger",
+      "key": "Pas de vote par internet",
       "text": "Au bureau de vote consulaire ou par procuration. Le vote par internet n'est pas prévu pour l'élection présidentielle.",
       "sources": [
         "SRC-0004"
@@ -244,6 +253,7 @@
     },
     {
       "title": "Le jour du vote",
+      "key": "Pièce d'identité dès 1 000 habitants",
       "text": "Une pièce d'identité est obligatoire dans les communes de 1 000 habitants et plus.",
       "sources": [
         "SRC-0004"

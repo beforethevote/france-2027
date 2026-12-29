@@ -24,9 +24,17 @@ A number is always given with its unit, its period, and its source. French forma
 
 ## Candidate list
 
-- Always alphabetical. Same tile size, same portrait size, same eye line (D-19).
-- Each tile shows: portrait or initials on the hatch, name, party or « Sans parti indiqué », status badge.
+- Always alphabetical. Within a list: same tile size, same portrait size, same eye line (D-19).
+- Two lists, split by documentation level only (D-22): detailed files in large tiles (portrait, name, party, status, programme state, what is documented), then essential files in a compact list (small portrait, name, party, status), folded by default and opened by a search.
+- The page says why: the split follows the documents available, not a judgement on the candidacies.
 - No colour, no order by polls, size or importance.
+
+## Key points first
+
+- A section may open with `KeyPoints` (« L'essentiel »): two to four figures counted from `data/`, each with one line of text. No sentence that is not already backed by the data.
+- In a card of text, the fact to remember (a date, an amount, a rule) goes above the paragraph in `KeyLine`; it is the `key` field of the item and repeats the paragraph's own words.
+- A limit or a condition uses `Limit` (ink rule on the left), so it never reads as a footnote.
+- In a dated feed, the newest item may be set larger (`.t-h3`) between two ink rules.
 
 ## Comparison table
 

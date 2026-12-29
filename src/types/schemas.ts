@@ -17,6 +17,8 @@ export const SourceSchema = z.object({
   candidates: z.array(z.string()), themes: z.array(z.string()), proposalIds: z.array(z.string()), reference: z.string().nullable(),
   excerpt: z.string().nullable(), limitations: z.string().nullable(), corrections: z.array(z.object({ date, text })),
   verificationHistory: z.array(z.object({ date, result: text })).min(1),
+  /** Série éditoriale à laquelle la source appartient (par exemple une suite d'entretiens). */
+  series: z.string().optional(),
 });
 
 /** Crédit du portrait. L'image détourée est dans src/assets/portraits/<id>.webp. */
@@ -97,7 +99,8 @@ export const FactChecksSchema = z.object({
 
 export const ChangelogSchema = z.array(z.object({ date, type: z.enum(["creation", "ajout", "mise_a_jour", "correction", "retrait"]), title: text, details: z.array(text), affected: z.array(z.string()) }));
 
-const cited = z.object({ title: text, text, sources: srcIds.min(1) });
+/** `key` : le fait à retenir, repris tel quel du texte. */
+const cited = z.object({ title: text, key: z.string().optional(), text, sources: srcIds.min(1) });
 export const ElectionSchema = z.object({
   firstRound: date, secondRound: date, datesNote: text, datesSources: srcIds.min(1), verified: date,
   milestones: z.array(z.object({ date, label: text, status: z.enum(["fait", "prevu"]), sources: srcIds.min(1) })),

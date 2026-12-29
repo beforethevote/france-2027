@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { Search } from "lucide-react";
-import { CandidateName, Cites, Empty, Note, Section, Segmented, Select, Verified } from "@/components/ui";
+import { CandidateName, Cites, Empty, KeyLine, KeyPoints, Limit, Note, Section, Segmented, Select, Verified } from "@/components/ui";
 import { VerdictWall } from "@/graphics/VerdictWall";
 import { useApp } from "@/state/app";
 import { frDate, norm } from "@/lib/format";
@@ -17,6 +17,11 @@ export function FactChecks() {
   const list = fc.items.filter((f) => (verdict === "tous" || f.verdict === verdict) && (cand === "tous" || f.candidate === cand) && (!q.trim() || norm(`${f.claim} ${f.finding}`).includes(norm(q.trim()))));
   return (
     <Section id="verifications" title="Affirmations vérifiées" lead={<p>Des chiffres avancés en campagne, confrontés aux sources publiques. Le résultat décrit ce que montre la comparaison, sans étiquette « vrai » ou « faux ».</p>}>
+      <KeyPoints items={[
+        { figure: fc.items.length, text: "affirmations de campagne recoupées avec une source publique." },
+        { figure: fc.items.filter((f) => f.verdict === "concorde").length, text: "concordent avec la source publique." },
+        { figure: fc.items.filter((f) => f.verdict !== "concorde").length, text: "appellent une réserve : périmètre, chiffrage ou vérification impossible." },
+      ]} />
       <Note>{fc.note}</Note>
       <div className="mt-8"><VerdictWall /></div>
       <h3 className="font-serif text-xl font-bold">Les vérifications complètes</h3>
@@ -38,7 +43,7 @@ export function FactChecks() {
               <p className="mt-2 text-sm">Affirmation de <CandidateName id={f.candidate} /></p>
               <p className="mt-3"><span className="tag tag-warn">{fc.verdicts[f.verdict]}</span></p>
               <p className="mt-2 max-w-[70ch] text-[0.95rem] text-ink-2">{f.finding}</p>
-              <p className="mt-2 text-sm text-muted">Limite : {f.limits}</p>
+              <div className="mt-3 max-w-[70ch]"><Limit>{f.limits}</Limit></div>
               <div className="mt-3 flex flex-wrap items-center gap-x-6 gap-y-2"><Cites ids={f.claimSources} label="Affirmation" showId /><Cites ids={f.evidenceSources} label="Recoupement" showId /></div>
               <div className="mt-2"><Verified date={f.verified} /></div>
             </li>
@@ -102,7 +107,7 @@ export function Powers() {
             <h3 className="font-serif text-lg font-bold">{a.label}</h3>
             <p className="text-sm text-ink-2">{a.role}</p>
             <ul className="space-y-1 text-[0.8125rem] italic text-muted">{a.quotes.map((q) => <li key={q}>{q}</li>)}</ul>
-            <p className="text-sm"><span className="label">Limite · </span>{a.limits}</p>
+            <Limit>{a.limits}</Limit>
             <div className="mt-auto pt-1"><Cites ids={a.sources} label={null} /></div>
           </article>
         ))}
@@ -125,7 +130,7 @@ export function Powers() {
             </li>
           ))}
         </ol>
-        <p className="mt-4 text-sm"><span className="label">Ce dont dépend l'issue · </span>{p.depends}</p>
+        <div className="mt-4"><Limit label="Ce dont dépend l'issue">{p.depends}</Limit></div>
         {p.verifiedNote && <div className="mt-3"><Note tone="warn">Vérification partielle. {p.verifiedNote}</Note></div>}
         <div className="mt-3"><Cites ids={p.sources} showId /></div>
         <h4 className="mt-6 label">Propositions concernées ({linked.length})</h4>
@@ -147,7 +152,7 @@ export function Practical() {
   return (
     <Section id="pratique" title="Informations pratiques" lead={<p>S'inscrire, voter, donner procuration. Ces informations viennent des sites officiels consultés ; en cas de doute, la mairie ou le consulat font foi.</p>}>
       <div className="grid gap-px overflow-hidden rounded-md border border-line bg-line md:grid-cols-2">
-        {e.practical.map((p) => <article key={p.title} className="flex flex-col gap-2 bg-surface p-5"><h3 className="font-serif text-lg font-bold">{p.title}</h3><p className="text-sm text-ink-2">{p.text}</p><div className="mt-auto pt-1"><Cites ids={p.sources} label={null} /></div></article>)}
+        {e.practical.map((p) => <article key={p.title} className="flex flex-col gap-2 bg-surface p-5"><h3 className="label">{p.title}</h3>{p.key && <KeyLine>{p.key}</KeyLine>}<p className="text-sm text-ink-2">{p.text}</p><div className="mt-auto pt-1"><Cites ids={p.sources} label={null} /></div></article>)}
       </div>
       <h3 className="mt-8 font-serif text-xl font-bold">Liens officiels et de référence</h3>
       <ul className="mt-3 divide-y divide-line border-y border-line">

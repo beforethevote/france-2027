@@ -1,6 +1,6 @@
 import { useRef, useState } from "react";
 import { ExternalLink, Search } from "lucide-react";
-import { Avatar, BookmarkButton, Cites, Drawer, Empty, Field, Note, PortraitCredit, Section, Segmented, StatusBadge, Verified } from "@/components/ui";
+import { Avatar, BookmarkButton, CandidateName, Cite, Cites, Drawer, Empty, Field, KeyPoints, Note, PortraitCredit, Section, Segmented, StatusBadge, Verified } from "@/components/ui";
 import { useFlip } from "@/hooks/useMotion";
 import { useApp } from "@/state/app";
 import { filterCandidates, MAX_COMPARE, toggleCompare } from "@/lib/filters";
@@ -14,6 +14,7 @@ export function CandidateDrawer({ id, onClose }: { id: string | null; onClose: (
   const positions = store.questions.filter((q) => q.positions.some((p) => p.candidate === c.id));
   const checks = store.factChecks.items.filter((f) => f.candidate === c.id);
   const events = store.timeline.events.filter((e) => e.candidates.includes(c.id)).sort((a, b) => b.date.localeCompare(a.date));
+  const interviews = store.sources.filter((s) => s.series && s.candidates.includes(c.id));
   const jump = (anchor: string, focus?: { kind: string; id: string }) => { onClose(); setTimeout(() => go(anchor, focus), 50); };
   return (
     <Drawer open onClose={onClose} title={c.name} eyebrow={c.party ?? "Sans parti indiqué"} wide>
@@ -37,6 +38,8 @@ export function CandidateDrawer({ id, onClose }: { id: string | null; onClose: (
         {c.priorities.length > 0 && <Field label="Priorités affichées"><ul className="list-disc space-y-1 pl-5">{c.priorities.map((p) => <li key={p}>{p}</li>)}</ul></Field>}
       </dl>
 
+      {interviews.length > 0 && <><h3 className="mt-8 font-serif text-lg font-bold">Grand entretien</h3><ul className="mt-2 space-y-3">{interviews.map((s) => <li key={s.id} className="border-l-2 border-ink pl-3 text-sm"><p className="font-medium">{s.organisation}, {frDate(s.published)}</p><p className="text-ink-2">Entretien mené par {s.author} sur sa manière de présider. Ses propos ne sont pas recoupés par l'observatoire.</p><p className="mt-1.5 flex flex-wrap items-center gap-3"><a className="link inline-flex items-center gap-1" href={s.url} target="_blank" rel="noopener noreferrer">Lire l'entretien <ExternalLink size={14} aria-hidden="true" /></a><Cite id={s.id} showId /></p></li>)}</ul></>}
+
       <h3 className="mt-8 font-serif text-lg font-bold">Propositions phares documentées ({props.length})</h3>
       {props.length ? <ul className="mt-2 divide-y divide-line border-y border-line">{props.map((p) => <li key={p.id}><button type="button" className="flex w-full items-baseline justify-between gap-3 py-2.5 text-left hover:underline underline-offset-4" onClick={() => jump("propositions", { kind: "proposition", id: p.id })}><span className="text-sm">{p.title}</span><span className="font-mono text-xs text-muted">{p.id}</span></button></li>)}</ul> : <p className="mt-2 text-sm text-muted">Aucune proposition documentée à ce jour.</p>}
 
@@ -54,43 +57,107 @@ export function CandidateDrawer({ id, onClose }: { id: string | null; onClose: (
   );
 }
 
+/** Série d'entretiens : les candidats interrogés, par ordre alphabétique. */
+function Interviews() {
+  const { store } = useApp();
+  const list = store.sources.filter((s) => s.series === "grand-continent-presider")
+    .map((s) => ({ s, c: store.candidate(s.candidates[0]) }))
+    .filter((x) => x.c).sort((a, b) => a.c!.sortKey.localeCompare(b.c!.sortKey, "fr"));
+  if (!list.length) return null;
+  const dates = list.map((x) => x.s.published ?? "").sort();
+  return (
+    <div className="mt-12">
+      <h3 className="t-h3">À lire : {list.length} grands entretiens sur la manière de présider</h3>
+      <p className="prose-fr mt-2">Du {frDate(dates[0])} au {frDate(dates[dates.length - 1])}, la revue Le Grand Continent a publié une série d'entretiens menés par le constitutionnaliste Benjamin Morel. Chaque candidat y explique comment il exercerait le pouvoir : Constitution, référendum, Parlement, État de droit.</p>
+      <ul className="mt-4 grid border-l border-t border-line sm:grid-cols-2 xl:grid-cols-3">
+        {list.map(({ s, c }) => (
+          <li key={s.id} className="flex flex-col gap-1.5 border-b border-r border-line bg-surface p-4">
+            <p className="eyebrow">Paru le {frDate(s.published)}</p>
+            <p className="font-serif text-lg font-bold leading-snug"><CandidateName id={c!.id} /></p>
+            <p className="mt-auto flex flex-wrap items-center gap-3 pt-1 text-sm"><a className="link inline-flex items-center gap-1" href={s.url} target="_blank" rel="noopener noreferrer" aria-label={`Lire l'entretien de ${c!.name} sur le site du Grand Continent`}>Lire l'entretien <ExternalLink size={14} aria-hidden="true" /></a><Cite id={s.id} showId /></p>
+          </li>
+        ))}
+      </ul>
+      <p className="mt-3 max-w-[75ch] text-xs text-muted">Le choix des candidats interrogés est celui de la revue, qui les présente comme « les principaux candidats ». Ce sont leurs propos : l'observatoire ne les a pas recoupés et n'en a pas encore tiré de positions pour le comparateur.</p>
+    </div>
+  );
+}
+
 export function Candidates() {
   const { store, openCandidate } = useApp();
   const [status, setStatus] = useState("en_lice");
-  const [coverage, setCoverage] = useState("toutes");
   const [query, setQuery] = useState("");
+  const [open, setOpen] = useState(false);
   const grid = useRef<HTMLDivElement>(null);
   const capture = useFlip(grid);
-  const list = filterCandidates(store.candidates, { status, coverage, query });
+  const list = filterCandidates(store.candidates, { status, coverage: "toutes", query });
+  const main = list.filter((c) => c.coverage === "detaillee");
+  const others = list.filter((c) => c.coverage !== "detaillee");
+  const showOthers = open || query.trim() !== "" || main.length === 0;
+  const n = (s: string) => store.candidates.filter((c) => c.status === s).length;
+  const interviews = store.sources.filter((s) => s.series === "grand-continent-presider").length;
+  const count = (c: { id: string }) => {
+    const props = store.proposals.filter((p) => p.candidate === c.id).length;
+    const pos = store.questions.filter((q) => q.positions.some((p) => p.candidate === c.id)).length;
+    return `${props} proposition${props > 1 ? "s" : ""} · ${pos} position${pos > 1 ? "s" : ""}`;
+  };
   return (
-    <Section id="candidats" title="Les candidats" lead={<p>{store.candidates.length} candidatures recensées, classées par ordre alphabétique. Aucune n'est encore validée par le Conseil constitutionnel : la liste officielle sera publiée en mars 2027.</p>}>
+    <Section id="candidats" title="Les candidats" lead={<p>{store.candidates.length} candidatures recensées. Les {store.detailed.length} dont le programme a pu être lu à la source viennent en premier ; les autres suivent dans une liste plus courte. Ordre alphabétique partout.</p>}>
+      <KeyPoints items={[
+        { figure: n("validee"), text: "candidature validée par le Conseil constitutionnel. La liste officielle est attendue en mars 2027." },
+        { figure: n("declaree") + n("investie"), text: `candidatures déclarées ou investies, dont ${n("investie")} investies par un parti.` },
+        { figure: store.detailed.length, text: "fiches détaillées : des éléments de programme ont été lus à la source." },
+        { figure: interviews, text: "grands entretiens sur la manière de présider, à lire plus bas." },
+      ]} />
       <div className="no-print mb-5 grid gap-3 md:grid-cols-[1fr_auto] md:items-end">
         <label className="relative block">
           <span className="sr-only">Chercher un candidat ou un parti</span>
           <Search size={16} className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-muted" aria-hidden="true" />
           <input className="input pl-9" type="search" placeholder="Chercher un nom ou un parti" value={query} onChange={(e) => setQuery(e.target.value)} />
         </label>
-        <Segmented label="Niveau de documentation" value={coverage} onChange={(v) => { capture(); setCoverage(v); }} options={[{ value: "toutes", label: "Toutes les fiches" }, { value: "detaillee", label: "Fiches détaillées" }]} />
+        <Segmented label="Statut de la candidature" value={status} onChange={(v) => { capture(); setStatus(v); }} options={[{ value: "en_lice", label: "Déclarées et investies" }, { value: "potentielle", label: "Potentielles" }, { value: "retiree", label: "Retirées" }, { value: "tous", label: "Toutes" }]} />
       </div>
-      <div className="no-print mb-5"><Segmented label="Statut de la candidature" value={status} onChange={(v) => { capture(); setStatus(v); }} options={[{ value: "en_lice", label: "Déclarées et investies" }, { value: "potentielle", label: "Potentielles" }, { value: "retiree", label: "Retirées" }, { value: "tous", label: "Toutes" }]} /></div>
-      <p className="mb-3 text-sm text-muted" aria-live="polite">{list.length} candidature{list.length > 1 ? "s" : ""} affichée{list.length > 1 ? "s" : ""}.</p>
+      <p className="sr-only" aria-live="polite">{list.length} candidature{list.length > 1 ? "s" : ""} trouvée{list.length > 1 ? "s" : ""}.</p>
       <div ref={grid}>{list.length === 0 ? <Empty>Aucune candidature ne correspond à ces critères.</Empty> : (
-        <ul className="grid overflow-hidden rounded-md border-l border-t border-line sm:grid-cols-2 xl:grid-cols-3">
-          {list.map((c) => (
-            <li key={c.id} data-flip={c.id} className="border-b border-r border-line bg-surface">
-              <button type="button" onClick={() => openCandidate(c.id)} className="flex h-full w-full items-start gap-3 p-4 text-left transition-colors hover:bg-surface-2">
-                <Avatar c={c} lazy />
-                <span className="min-w-0 flex-1">
-                  <span className="block font-serif text-lg font-bold leading-snug">{c.name}</span>
-                  <span className="block truncate text-sm text-muted">{c.party ?? "Sans parti indiqué"}</span>
-                  <span className="mt-2 flex flex-wrap gap-1.5"><StatusBadge status={c.status} /><span className="tag">{c.coverage === "detaillee" ? PROGRAMME_LABEL[c.programme.status] : "Fiche essentielle"}</span></span>
-                </span>
-              </button>
-            </li>
-          ))}
-        </ul>
+        <>
+          {main.length > 0 && <>
+            <h3 className="t-h3">Les candidatures les plus documentées <span className="num text-muted">({main.length})</span></h3>
+            <p className="mt-1 max-w-[75ch] text-sm text-ink-2">Des éléments de programme ont été lus à la source. Ce choix tient aux documents disponibles, pas à un jugement sur les candidatures.</p>
+            <ul className="mt-4 grid grid-cols-2 border-l border-t border-ink lg:grid-cols-4">
+              {main.map((c) => (
+                <li key={c.id} data-flip={c.id} className="border-b border-r border-ink bg-surface">
+                  <button type="button" onClick={() => openCandidate(c.id)} className="flex h-full w-full flex-col items-start gap-1 p-4 text-left transition-colors hover:bg-surface-2">
+                    <Avatar c={c} size={136} lazy />
+                    <span className="t-h3 mt-3 block">{c.name}</span>
+                    <span className="block text-sm text-muted">{c.party ?? "Sans parti indiqué"}</span>
+                    <span className="mt-2 flex flex-wrap gap-1.5"><StatusBadge status={c.status} /><span className="tag">{PROGRAMME_LABEL[c.programme.status]}</span></span>
+                    <span className="mt-auto block pt-2 text-xs text-muted">Documenté : {count(c)}</span>
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </>}
+          {others.length > 0 && <>
+            <h3 className={`font-serif text-lg font-bold ${main.length > 0 ? "mt-10" : ""}`}>{main.length > 0 ? "Autres candidatures recensées" : "Candidatures recensées"} <span className="num font-normal text-muted">({others.length})</span></h3>
+            <p className="mt-1 max-w-[75ch] text-sm text-ink-2">Fiches essentielles : seuls le statut et les dates de candidature sont documentés.</p>
+            {!showOthers ? <button type="button" className="btn no-print mt-3" aria-expanded="false" onClick={() => { capture(); setOpen(true); }}>Afficher les {others.length} autres candidatures</button> : (
+              <ul className="mt-3 grid border-l border-t border-line sm:grid-cols-2 xl:grid-cols-3">
+                {others.map((c) => (
+                  <li key={c.id} data-flip={c.id} className="border-b border-r border-line bg-surface">
+                    <button type="button" onClick={() => openCandidate(c.id)} className="flex min-h-11 w-full items-center gap-3 px-3 py-2 text-left transition-colors hover:bg-surface-2">
+                      <Avatar c={c} size={40} lazy />
+                      <span className="min-w-0 flex-1"><span className="block truncate text-[0.95rem] font-medium">{c.name}</span><span className="block truncate text-xs text-muted">{c.party ?? "Sans parti indiqué"}</span></span>
+                      <StatusBadge status={c.status} />
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            )}
+            {open && query.trim() === "" && main.length > 0 && <button type="button" className="btn btn-sm no-print mt-3" aria-expanded="true" onClick={() => setOpen(false)}>Replier la liste</button>}
+          </>}
+        </>
       )}</div>
-      <p className="mt-4 text-xs text-muted">Les fiches détaillées concernent les huit candidats dont des éléments de programme ont pu être lus à la source. Ce choix tient à la disponibilité des documents au 14 décembre 2026, pas à un jugement sur les candidatures.</p>
+      <Interviews />
     </Section>
   );
 }

@@ -23,6 +23,9 @@ Reuse these before writing new markup. All of them read the tokens only (`design
 | `NoPosition` | A candidate has no documented position | Shows exactly « Aucune position documentée à ce jour. » on the hatch. The only way to show a gap (D-14) |
 | `.hatch` | Not documented / no data | Only for absence of information, always with words |
 | `.figure` | Big number | Spectral 800, tabular, with a one-line caption and a source |
+| `KeyPoints` | « L'essentiel » at the top of a section | Two to four figures counted from the data, one line of text each. Never a ranking of candidates |
+| `KeyLine` | The fact to remember above a paragraph | Repeats words of the paragraph (field `key`); Spectral 800 |
+| `Limit` | A limit or a condition | Ink rule on the left, bold label. Not for caveats about the data (use `Note`) |
 | `Note` (`tone="warn"`) | Caveats | `warn` only for « à revérifier », partial checks, limits |
 | `Empty` | Empty state of a tool (nothing selected) | Dashed border. Not the hatch: an empty tool is not missing information |
 
@@ -30,7 +33,7 @@ Reuse these before writing new markup. All of them read the tokens only (`design
 
 | Component | Use | Rules |
 |---|---|---|
-| `Avatar` | Candidate portrait « Out of frame » | Same size for everyone in a given list, no colour. Initials on the hatch when there is no free photo (D-19) |
+| `Avatar` | Candidate portrait « Out of frame » | Same size for everyone in a given list (136 px detailed files, 40 px compact list, D-22), no colour. Initials on the hatch when there is no free photo (D-19) |
 | `PortraitCredit` | Credit of a portrait | Author, year, licence and original page. Required wherever a portrait is shown large |
 | `CandidateName` | Name that opens the candidate drawer | `.link` style |
 | `Field` | A label and its value in a detail list (`<dl>`) | Label in `.label`, value in `ink-2`; only inside a `<dl>` |
