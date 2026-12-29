@@ -78,6 +78,8 @@ Détail dans `research/methodology.md`.
 
 Il n'y a pas de mise à jour automatique : chaque donnée est relue à sa source avant d'être publiée. Rythme : chaque vendredi à 18 h (heure de Paris), et aussi le mardi du 1er mars au second tour. Le détail du processus et ce qu'il faut revérifier à chaque passage sont dans [`research/mise-a-jour.md`](research/mise-a-jour.md).
 
+Chaque mise à jour des données reste consultable telle qu'elle a été publiée, sur la page [Versions archivées](https://beforethevote.github.io/france-2027/archives/), et téléchargeable (site et données en zip) dans les [versions GitHub](https://github.com/beforethevote/france-2027/releases). Le fonctionnement est décrit dans `research/mise-a-jour.md`.
+
 1. `npm run refresh` liste les sources consultées il y a plus de 30 jours, les échéances dont la date est passée et l'âge du dernier sondage.
 2. Relire les sources, puis modifier les fichiers de `data/`. Nouvelle source : ajouter une entrée avec l'identifiant `SRC-` suivant (ne jamais réutiliser ni renuméroter un identifiant).
 3. Dater la vérification : `npm run refresh -- --stamp SRC-0012 "Relue, inchangée"`. Pour une correction : `npm run refresh -- --correct SRC-0012 "Chiffre corrigé : …"` (la correction reste visible dans la fiche de la source).
