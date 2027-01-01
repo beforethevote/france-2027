@@ -4,22 +4,22 @@
     "candidate": "attal",
     "theme": "pouvoir-achat",
     "title": "« Droit au brut » : supprimer la CSG sur les revenus d'activité",
-    "short": "Supprimer la CSG sur les salaires, dans la limite de 270 € par mois, pour augmenter le salaire net sans coût pour l'employeur.",
+    "short": "Supprimer la CSG sur les 3 000 premiers euros bruts de salaire, jusqu'à 270 € par mois, pour augmenter le salaire net sans coût pour l'employeur.",
     "type": "baisse_prelevement",
     "path": "loi_finances",
     "flagship": true,
     "datePublished": "2026-12-14",
-    "verified": "2026-12-14",
-    "what": "Suppression de la CSG sur les revenus d'activité, jusqu'à 270 € par mois. Exemple du candidat : un salaire de 2 200 € net gagnerait 270 € par mois, soit 3 240 € par an.",
+    "verified": "2027-01-01",
+    "what": "Suppression de la CSG sur les revenus d'activité, « sur les 3 000 premiers euros bruts », jusqu'à 270 € par mois. Exemple du candidat : un salaire de 2 200 € net gagnerait 270 € par mois, soit 3 240 € par an.",
     "problem": "Selon le candidat : l'écart entre salaire brut et salaire net (« Je veux que le travail paie davantage et tout de suite »).",
-    "how": "L'employeur « ne paie pas un euro de plus » ; la baisse de recettes serait compensée par des économies sur la dépense sociale, « en commençant par l'assurance chômage et les indemnités journalières ».",
+    "how": "L'employeur « ne paie pas un euro de plus » ; la baisse de recettes serait compensée par des économies : gel des dépenses de l'État, fin du « mille-feuille administratif », réforme de l'assurance chômage, gel des prestations sociales pendant un an.",
     "who": "Les salariés ; le programme chiffre la mesure pour les salaires inférieurs à 3 000 € bruts.",
     "requires": "Une loi de financement de la sécurité sociale (la CSG finance la protection sociale) et des économies équivalentes votées en parallèle.",
-    "cost": "Environ 40 Md€ par an selon le programme (p. 17), « environ 40 à 50 milliards d'euros » selon le site (14 décembre 2026). Chiffrage du candidat.",
+    "cost": "Environ 40 Md€ par an selon le programme (p. 17). Le site indiquait « environ 40 à 50 milliards d'euros » le 14 décembre 2026 ; la page modifiée le 17 décembre n'affiche plus de montant. Chiffrage du candidat.",
     "unknown": [
-      "Date d'entrée en vigueur : « dès l'été 2027 » dans le programme, non précisée sur le site.",
+      "Pourquoi le site n'affiche plus de coût total depuis le 17 décembre 2026.",
       "Gain exact pour chaque niveau de salaire, notamment au Smic.",
-      "Détail des économies sur l'assurance chômage et les indemnités journalières."
+      "Montant de chaque économie annoncée."
     ],
     "markers": [
       "chiffrage_candidat",
@@ -27,7 +27,7 @@
       "estimations_divergentes"
     ],
     "analysis": {
-      "financier": "Deux ordres de grandeur circulent dans les documents du candidat (40 Md€, puis 40 à 50 Md€). Aucune évaluation indépendante trouvée. À titre de repère, la dépense publique totale était de 1 694 Md€ en 2025 selon la Cour des comptes.",
+      "financier": "Deux ordres de grandeur ont circulé dans les documents du candidat (40 Md€, puis 40 à 50 Md€ sur une page du site modifiée depuis). Aucune évaluation indépendante trouvée. À titre de repère, la dépense publique totale était de 1 694 Md€ en 2025 selon la Cour des comptes.",
       "effets": "Effet direct visé : hausse du salaire net. Les effets indirects dépendent des économies retenues pour compenser, qui ne sont pas détaillées.",
       "preuves": "Aucune évaluation indépendante consultée dans cette version."
     },
@@ -46,9 +46,9 @@
     "path": "revision_constitutionnelle",
     "flagship": true,
     "datePublished": null,
-    "verified": "2026-12-14",
+    "verified": "2027-01-01",
     "what": "« Passer sous les 3 % de déficit avant 2032, et avoir un budget à l'équilibre en 2037. » Plan de 150 Md€ d'économies, dont les deux tiers sur les dépenses sociales, avec un « frein d'urgence » de 20 Md€ dès l'été 2027 et 100 000 postes de fonctionnaires en moins (3 Md€).",
-    "problem": "Le déficit public (5,1 % du PIB en 2025) et la dette (119,0 % du PIB fin juin 2026).",
+    "problem": "Le déficit public (5,1 % du PIB en 2025) et la dette (119,6 % du PIB fin septembre 2026).",
     "how": "Règle d'or inscrite dans la Constitution par référendum, effective en 2037 ; le gouvernement devrait démissionner si la trajectoire n'est pas tenue trois ans de suite hors crise.",
     "who": "Bénéficiaires de prestations sociales (deux tiers de l'effort), agents publics, usagers des services publics.",
     "requires": "Une révision constitutionnelle pour la règle d'or ; des lois de finances et de financement de la sécurité sociale chaque année.",
@@ -71,7 +71,8 @@
     "sources": [
       "SRC-0028",
       "SRC-0018",
-      "SRC-0074"
+      "SRC-0074",
+      "SRC-0118"
     ]
   },
   {
@@ -598,20 +599,19 @@
     "path": "loi_finances",
     "flagship": true,
     "datePublished": null,
-    "verified": "2026-12-14",
+    "verified": "2027-01-01",
     "what": "Baisse de la dépense publique recentrée sur les missions essentielles de l'État, transfert de compétences aux collectivités, dérégulation.",
     "problem": "Selon le mouvement : des dépenses sociales à 34 % du PIB contre 29 % en moyenne dans l'Union.",
-    "how": "Non précisé dans les sources consultées.",
+    "how": "Règle d'or sur les dépenses de fonctionnement, hors investissement, selon LCP.",
     "who": "Non précisé dans les sources consultées.",
     "requires": "Lois de finances ; lois de décentralisation.",
-    "cost": "Montant global non précisé sur les pages consultées.",
+    "cost": "Économies annoncées : 80 Md€ la première année, au moins 200 Md€ par an en fin de mandat, selon LCP (chiffrage du candidat).",
     "unknown": [
-      "Montant et calendrier des économies.",
+      "Dépenses concernées par les économies annoncées.",
       "Compétences transférées."
     ],
     "markers": [
-      "financement_non_precise",
-      "calendrier_non_precise",
+      "chiffrage_candidat",
       "donnees_insuffisantes"
     ],
     "analysis": {
@@ -619,7 +619,8 @@
     },
     "sources": [
       "SRC-0034",
-      "SRC-0035"
+      "SRC-0035",
+      "SRC-0107"
     ]
   },
   {
@@ -668,7 +669,7 @@
     "path": "decret",
     "flagship": true,
     "datePublished": "2026-11-06",
-    "verified": "2026-12-14",
+    "verified": "2027-01-01",
     "what": "Smic à 1 700 € net immédiatement ; hausse de 10 % du point d'indice des fonctionnaires et des APL ; « garantie d'autonomie » au niveau du seuil de pauvreté (1 337 €).",
     "problem": "Non précisé dans les sources consultées.",
     "how": "Non précisé dans les sources consultées.",
@@ -684,12 +685,12 @@
       "donnees_insuffisantes"
     ],
     "analysis": {
-      "financier": "Le Smic net est de 1 477,93 € depuis le 1er juin 2026 : la hausse serait de 222,07 € par mois, soit 15,0 %.",
+      "financier": "Le Smic net est de 1 501,94 € depuis le 1er décembre 2026 : la hausse serait de 198,06 € par mois, soit 13,2 %.",
       "institutionnel": "Le Smic est fixé par décret en Conseil des ministres : la mesure relève du gouvernement, donc de la majorité issue des législatives."
     },
     "sources": [
       "SRC-0024",
-      "SRC-0076"
+      "SRC-0119"
     ]
   },
   {

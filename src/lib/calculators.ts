@@ -37,8 +37,8 @@ export function retirementDiff(rule: RetirementRule, currentMonths: number): { m
   return { min: rule.minMonths - currentMonths, max: rule.maxMonths - currentMonths };
 }
 
-/** Smic : montant net mensuel en vigueur depuis le 1er juin 2026 et montant proposé. */
-export const SMIC_NET = 1477.93;
+/** Smic : montant net mensuel en vigueur depuis le 1er décembre 2026 et montant proposé. */
+export const SMIC_NET = 1501.94;
 export const SMIC_PROPOSED = 1700;
 export function smicScenario(workShare: number, current = SMIC_NET, proposed = SMIC_PROPOSED) {
   const f = Math.min(1, Math.max(0, workShare));

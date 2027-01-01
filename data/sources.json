@@ -7,7 +7,7 @@
     "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15053?lang=fr",
     "archivedUrl": null,
     "published": "2026-07-02",
-    "accessed": "2026-12-25",
+    "accessed": "2027-01-01",
     "category": "officiel",
     "primary": true,
     "candidates": [],
@@ -27,6 +27,10 @@
       {
         "date": "2026-12-25",
         "result": "Relue ; page mise à jour le 23 décembre 2026 avec les nouvelles dates (11 et 25 avril)."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue ; inchangée (mise à jour du 23 décembre 2026)."
       }
     ]
   },
@@ -38,7 +42,7 @@
     "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-et-informations-cles",
     "archivedUrl": null,
     "published": "2026-07-01",
-    "accessed": "2026-12-25",
+    "accessed": "2027-01-01",
     "category": "officiel",
     "primary": true,
     "candidates": [],
@@ -58,6 +62,10 @@
       {
         "date": "2026-12-25",
         "result": "Relue pour les dates : page mise à jour le 23 décembre 2026 (11 et 25 avril). Plafonds de dépenses non revérifiés à cette occasion."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue ; dates du scrutin conformes ; la page ne donne plus de date d'inscription ni de parrainage."
       }
     ]
   },
@@ -69,7 +77,7 @@
     "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-calendrier-dates-inscription-candidats-vote/",
     "archivedUrl": null,
     "published": "2026-12-24",
-    "accessed": "2026-12-25",
+    "accessed": "2027-01-01",
     "category": "presse",
     "primary": false,
     "candidates": [],
@@ -89,6 +97,10 @@
       {
         "date": "2026-12-25",
         "result": "Relue ; page mise à jour le 24 décembre 2026 avec le nouveau calendrier."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue ; calendrier inchangé, la limite du 26 mars pour la liste est toujours affichée."
       }
     ]
   },
@@ -100,7 +112,7 @@
     "url": "https://www.info.gouv.fr/grand-dossier/chacun-pour-tous/election-presidentielle-2027-comment-participer-au-vote",
     "archivedUrl": null,
     "published": "2026-11-24",
-    "accessed": "2026-12-25",
+    "accessed": "2027-01-01",
     "category": "officiel",
     "primary": true,
     "candidates": [],
@@ -108,10 +120,15 @@
       "institutions"
     ],
     "proposalIds": [],
-    "reference": "Page mise à jour le 23 décembre 2026, calendrier « En cours de mise à jour ».",
-    "excerpt": "Scrutin les 11 et 25 avril 2027. Inscription jusqu'au 12 mars 2027 (jusqu'au 8 avril dans certains cas). Procuration : en ligne via Maprocuration puis vérification d'identité, entièrement en ligne avec une identité numérique France Identité certifiée, ou sur formulaire papier. Pas de vote par internet pour la présidentielle. Pièce d'identité obligatoire dans les communes de 1 000 habitants et plus. Votes blancs décomptés à part, non comptés dans les suffrages exprimés.",
-    "limitations": "Au 24 décembre 2026, la page mélange ancien et nouveau calendrier : elle indique encore le 12 mars (inscription, parrainages), le 8 avril (inscriptions dérogatoires) et une campagne officielle à partir du 5 avril, dates calculées sur l'ancien scrutin.",
-    "corrections": [],
+    "reference": "Page modifiée le 30 décembre 2026 ; rubrique sur la campagne encore « En cours de mise à jour ».",
+    "excerpt": "Scrutin les 11 et 25 avril 2027. Inscription jusqu'au 5 mars 2027 (jusqu'au 1er avril dans certains cas). Demande de procuration au plus tard les 9 et 23 avril à minuit. Procuration : en ligne via Maprocuration puis vérification d'identité, entièrement en ligne avec une identité numérique France Identité certifiée, ou sur formulaire papier. Pas de vote par internet pour la présidentielle. Pièce d'identité obligatoire dans les communes de 1 000 habitants et plus. Votes blancs décomptés à part, non comptés dans les suffrages exprimés.",
+    "limitations": "Au 1er janvier 2027, des restes de l'ancien calendrier subsistent : la transcription de la vidéo cite les 18 avril et 2 mai, et la foire aux questions donne le 26 avril pour le vote outre-mer du second tour (24 avril ailleurs dans la page).",
+    "corrections": [
+      {
+        "date": "2027-01-01",
+        "text": "Date limite d'inscription : 12 mars 2027 (lu le 25 décembre 2026) → 5 mars 2027 (page modifiée le 30 décembre)."
+      }
+    ],
     "verificationHistory": [
       {
         "date": "2026-12-14",
@@ -120,6 +137,10 @@
       {
         "date": "2026-12-25",
         "result": "Relue ; dates du scrutin mises à jour, échéances encore calculées sur l'ancien calendrier."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue ; page modifiée le 30 décembre 2026 : l'inscription est désormais indiquée jusqu'au 5 mars 2027."
       }
     ]
   },
@@ -188,15 +209,15 @@
     "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
     "archivedUrl": null,
     "published": "2026-11-10",
-    "accessed": "2026-12-25",
+    "accessed": "2027-01-01",
     "category": "presse",
     "primary": false,
     "candidates": [],
     "themes": [],
     "proposalIds": [],
     "reference": null,
-    "excerpt": "Liste mise à jour le 3 décembre 2026 : candidats déclarés, bloc central et droite encore partagés sur une primaire, candidatures potentielles (Bertrand, Hollande, Breton, Borne, Le Maire, Lagarde, Pigasse) et candidats moins connus.",
-    "limitations": "L'article annonce 26 déclarés mais en nomme 24 ; il ne donne presque aucune date de déclaration.",
+    "excerpt": "Liste mise à jour le 30 décembre 2026 : 35 candidatures annoncées. N'ont pas officialisé leur choix : Xavier Bertrand, François Hollande (qui « devrait en dire davantage en début d'année 2027 »), Thierry Breton et Élisabeth Borne. Matthieu Pigasse « a renoncé à se présenter » ; Christine Lagarde « vient d'être nommée à la présidence du Forum économique mondial ».",
+    "limitations": "L'article ne donne presque aucune date de déclaration.",
     "corrections": [],
     "verificationHistory": [
       {
@@ -210,6 +231,10 @@
       {
         "date": "2026-12-25",
         "result": "Relue ; liste inchangée depuis le 3 décembre 2026."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue ; liste mise à jour le 30 décembre 2026 : 35 candidatures annoncées, dont Gilles Platret et Jean Lassalle ; Matthieu Pigasse et Bruno Le Maire ont renoncé."
       }
     ]
   },
@@ -221,7 +246,7 @@
     "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
     "archivedUrl": null,
     "published": "2026-12-24",
-    "accessed": "2026-12-25",
+    "accessed": "2027-01-01",
     "category": "presse",
     "primary": false,
     "candidates": [],
@@ -243,6 +268,10 @@
       {
         "date": "2026-12-25",
         "result": "Relue ; mise à jour du 24 décembre 2026, qui ajoute le soutien de Bernard Cazeneuve à Raphaël Glucksmann. Aucun autre changement de candidature."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue ; version du 24 décembre 2026, inchangée."
       }
     ]
   },
@@ -254,7 +283,7 @@
     "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-dernier-decompte-des-candidats-deja-sur-la-ligne-de-depart",
     "archivedUrl": null,
     "published": "2026-09-18",
-    "accessed": "2026-12-14",
+    "accessed": "2027-01-01",
     "category": "presse",
     "primary": false,
     "candidates": [],
@@ -268,6 +297,10 @@
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue ; contenu conforme à l'extrait enregistré."
       }
     ]
   },
@@ -279,7 +312,7 @@
     "url": "https://en.wikipedia.org/wiki/2027_French_presidential_election",
     "archivedUrl": null,
     "published": null,
-    "accessed": "2026-12-14",
+    "accessed": "2027-01-01",
     "category": "reference",
     "primary": false,
     "candidates": [],
@@ -293,6 +326,10 @@
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue en partie (copie du 28 décembre 2026) ; aucun changement de candidature après le 20 décembre dans la partie lue."
       }
     ]
   },
@@ -304,7 +341,7 @@
     "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-debat-sur-lineligibilite-de-marine-le-pen-relance",
     "archivedUrl": null,
     "published": "2026-11-02",
-    "accessed": "2026-12-14",
+    "accessed": "2027-01-01",
     "category": "presse",
     "primary": false,
     "candidates": [
@@ -322,6 +359,10 @@
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue ; contenu conforme à l'extrait enregistré."
       }
     ]
   },
@@ -333,7 +374,7 @@
     "url": "https://publicsenat.fr/actualites/politique/presidentielle-2027-le-calendrier-judiciaire-de-marine-le-pen-laisse-au-conseil-constitutionnel-le-soin-de-trancher-la-question-de-son-ineligibilite",
     "archivedUrl": null,
     "published": "2026-12-11",
-    "accessed": "2026-12-14",
+    "accessed": "2027-01-01",
     "category": "presse",
     "primary": false,
     "candidates": [
@@ -351,6 +392,10 @@
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue ; contenu conforme à l'extrait enregistré."
       }
     ]
   },
@@ -362,7 +407,7 @@
     "url": "https://www.publicsenat.fr/actualites/politique/primaire-les-equipes-dattal-retailleau-et-lisnard-salignent-sur-un-vote-en-janvier-moins-sur-le-cas-deric-zemmour",
     "archivedUrl": null,
     "published": "2026-11-17",
-    "accessed": "2026-12-14",
+    "accessed": "2027-01-01",
     "category": "presse",
     "primary": false,
     "candidates": [
@@ -381,6 +426,10 @@
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue ; contenu conforme à l'extrait enregistré."
       }
     ]
   },
@@ -392,7 +441,7 @@
     "url": "https://lcp.fr/actualites/presidentielle-2027-entre-gabriel-attal-bruno-retailleau-et-david-lisnard-une-primaire",
     "archivedUrl": null,
     "published": "2026-11-18",
-    "accessed": "2026-12-14",
+    "accessed": "2027-01-01",
     "category": "presse",
     "primary": false,
     "candidates": [
@@ -411,6 +460,10 @@
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue ; contenu conforme à l'extrait enregistré."
       }
     ]
   },
@@ -422,7 +475,7 @@
     "url": "https://www.data.gouv.fr/datasets/programmes-presidentielle-2027-qui-a-publie-son-programme-quand-et-les-mesures-par-theme-swipe-your-president",
     "archivedUrl": null,
     "published": "2026-12-11",
-    "accessed": "2026-12-25",
+    "accessed": "2027-01-01",
     "category": "reference",
     "primary": false,
     "candidates": [],
@@ -444,6 +497,10 @@
       {
         "date": "2026-12-25",
         "result": "Relu ; données au 24 décembre 2026, programme d'Olivier Becht et premières propositions de dix autres candidats relevés."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue ; jeu de données mis à jour le 28 décembre 2026 : 6 programmes publiés, 15 « premières propositions »."
       }
     ]
   },
@@ -455,7 +512,7 @@
     "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-en-confrontation-de-jean-luc-melenchon/",
     "archivedUrl": null,
     "published": "2026-12-02",
-    "accessed": "2026-12-14",
+    "accessed": "2027-01-01",
     "category": "presse",
     "primary": false,
     "candidates": [
@@ -473,6 +530,10 @@
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue ; conforme. L'article précise que LFI a réaffirmé l'intégrité territoriale de l'Ukraine après la controverse sur un vote des populations."
       }
     ]
   },
@@ -484,7 +545,7 @@
     "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-combative-d-edouard-philippe/",
     "archivedUrl": null,
     "published": "2026-12-01",
-    "accessed": "2026-12-14",
+    "accessed": "2027-01-01",
     "category": "presse",
     "primary": false,
     "candidates": [
@@ -505,6 +566,10 @@
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue ; contenu conforme à l'extrait enregistré."
       }
     ]
   },
@@ -516,7 +581,7 @@
     "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-souveraine-dans-le-programme-de-gabriel-attal/",
     "archivedUrl": null,
     "published": "2026-12-03",
-    "accessed": "2026-12-14",
+    "accessed": "2027-01-01",
     "category": "presse",
     "primary": false,
     "candidates": [
@@ -537,6 +602,10 @@
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue ; contenu conforme à l'extrait enregistré."
       }
     ]
   },
@@ -548,7 +617,7 @@
     "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-l-europe-des-etats-dans-le-programme-de-bruno-retailleau/",
     "archivedUrl": null,
     "published": "2026-12-04",
-    "accessed": "2026-12-14",
+    "accessed": "2027-01-01",
     "category": "presse",
     "primary": false,
     "candidates": [
@@ -568,6 +637,10 @@
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue ; conforme (mise à jour du 21 décembre 2026)."
       }
     ]
   },
@@ -579,7 +652,7 @@
     "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
     "archivedUrl": null,
     "published": "2026-12-08",
-    "accessed": "2026-12-14",
+    "accessed": "2027-01-01",
     "category": "presse",
     "primary": false,
     "candidates": [
@@ -599,6 +672,10 @@
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue ; contenu conforme à l'extrait enregistré."
       }
     ]
   },
@@ -610,7 +687,7 @@
     "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-nations-de-marine-le-pen/",
     "archivedUrl": null,
     "published": "2026-12-09",
-    "accessed": "2026-12-14",
+    "accessed": "2027-01-01",
     "category": "presse",
     "primary": false,
     "candidates": [
@@ -632,6 +709,10 @@
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue ; contenu conforme à l'extrait enregistré."
       }
     ]
   },
@@ -643,7 +724,7 @@
     "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-projets-de-david-lisnard/",
     "archivedUrl": null,
     "published": "2026-12-10",
-    "accessed": "2026-12-14",
+    "accessed": "2027-01-01",
     "category": "presse",
     "primary": false,
     "candidates": [
@@ -664,6 +745,10 @@
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue ; contenu conforme à l'extrait enregistré."
       }
     ]
   },
@@ -702,7 +787,7 @@
     "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
     "archivedUrl": null,
     "published": "2026-11-06",
-    "accessed": "2026-12-14",
+    "accessed": "2027-01-01",
     "category": "presse",
     "primary": false,
     "candidates": [
@@ -724,6 +809,10 @@
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue ; contenu conforme à l'extrait enregistré."
       }
     ]
   },
@@ -735,7 +824,7 @@
     "url": "https://www.edouardphilippe.fr/programme",
     "archivedUrl": null,
     "published": "2026-11-30",
-    "accessed": "2026-12-14",
+    "accessed": "2027-01-01",
     "category": "candidat",
     "primary": true,
     "candidates": [
@@ -747,7 +836,7 @@
       "PROP-0027",
       "PROP-0028"
     ],
-    "reference": "Page mise à jour le 30 novembre 2026.",
+    "reference": "Page mise à jour le 21 décembre 2026.",
     "excerpt": "Diviser par deux l'immigration légale ; 50 milliards d'euros d'impôts de production en moins ; aucun nouvel impôt pendant cinq ans ; +20 % sur les salaires des enseignants ; allocation familiale de 350 € dès le premier enfant.",
     "limitations": "Document de campagne : il présente les intentions et les chiffres du candidat, pas une évaluation indépendante.",
     "corrections": [],
@@ -755,6 +844,10 @@
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue ; page mise à jour le 21 décembre 2026, mesures citées inchangées."
       }
     ]
   },
@@ -766,7 +859,7 @@
     "url": "https://www.edouardphilippe.fr/programme/retraites",
     "archivedUrl": null,
     "published": "2026-11-18",
-    "accessed": "2026-12-14",
+    "accessed": "2027-01-01",
     "category": "candidat",
     "primary": true,
     "candidates": [
@@ -786,6 +879,10 @@
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue ; contenu conforme à l'extrait enregistré."
       }
     ]
   },
@@ -797,7 +894,7 @@
     "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
     "archivedUrl": null,
     "published": "2026-11-18",
-    "accessed": "2026-12-14",
+    "accessed": "2027-01-01",
     "category": "candidat",
     "primary": true,
     "candidates": [
@@ -818,6 +915,10 @@
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue ; contenu conforme à l'extrait enregistré."
       }
     ]
   },
@@ -829,7 +930,7 @@
     "url": "https://doc.attal.app/programme.pdf",
     "archivedUrl": null,
     "published": null,
-    "accessed": "2026-12-14",
+    "accessed": "2027-01-01",
     "category": "candidat",
     "primary": true,
     "candidates": [
@@ -850,6 +951,10 @@
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue ; contenu conforme à l'extrait enregistré."
       }
     ]
   },
@@ -861,7 +966,7 @@
     "url": "https://attalpresident.fr/actualites/gabriel-attal-plan-salaires-travail",
     "archivedUrl": null,
     "published": "2026-12-14",
-    "accessed": "2026-12-14",
+    "accessed": "2027-01-01",
     "category": "candidat",
     "primary": true,
     "candidates": [
@@ -875,13 +980,22 @@
       "PROP-0001"
     ],
     "reference": null,
-    "excerpt": "Suppression de la CSG sur les revenus d'activité, jusqu'à 270 € par mois ; exemple donné : un salaire de 2 200 € net gagne 270 € par mois. Coût annoncé : environ 40 à 50 milliards d'euros, financé par des économies sur la dépense sociale.",
-    "limitations": "Document de campagne : il présente les intentions et les chiffres du candidat, pas une évaluation indépendante.",
-    "corrections": [],
+    "excerpt": "Page modifiée le 17 décembre 2026 : supprimer la CSG sur les revenus d'activité, « sur les 3 000 premiers euros bruts », « dès l'été 2027 », jusqu'à 270 € nets par mois. Financement annoncé : gel des dépenses de l'État, fin du « mille-feuille administratif », réforme de l'assurance chômage, gel des prestations sociales pendant un an. Aucun coût total affiché.",
+    "limitations": "La version lue le 14 décembre 2026 annonçait un coût d'« environ 40 à 50 milliards d'euros », qui n'apparaît plus.",
+    "corrections": [
+      {
+        "date": "2027-01-01",
+        "text": "Coût « environ 40 à 50 milliards d'euros » (lu le 14 décembre 2026) : absent de la page modifiée le 17 décembre 2026."
+      }
+    ],
     "verificationHistory": [
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue ; page modifiée le 17 décembre 2026 : suppression limitée aux « 3 000 premiers euros bruts » ; le coût de 40 à 50 milliards n'y figure plus."
       }
     ]
   },
@@ -893,7 +1007,7 @@
     "url": "https://www.avecretailleau.fr/projet?niveau=plan",
     "archivedUrl": null,
     "published": null,
-    "accessed": "2026-12-25",
+    "accessed": "2027-01-01",
     "category": "candidat",
     "primary": true,
     "candidates": [
@@ -915,6 +1029,10 @@
       {
         "date": "2026-12-25",
         "result": "Relue ; le projet compte désormais 20 thèmes et 150 mesures."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue ; 20 thèmes, 150 mesures ; les six mêmes thèmes restent « À venir »."
       }
     ]
   },
@@ -926,7 +1044,7 @@
     "url": "https://www.avecretailleau.fr/projet/theme/retraites",
     "archivedUrl": null,
     "published": null,
-    "accessed": "2026-12-14",
+    "accessed": "2027-01-01",
     "category": "candidat",
     "primary": true,
     "candidates": [
@@ -946,6 +1064,10 @@
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue ; contenu conforme à l'extrait enregistré."
       }
     ]
   },
@@ -957,7 +1079,7 @@
     "url": "https://www.avecretailleau.fr/projet/theme/comptes-publics",
     "archivedUrl": null,
     "published": null,
-    "accessed": "2026-12-25",
+    "accessed": "2027-01-01",
     "category": "candidat",
     "primary": true,
     "candidates": [
@@ -981,6 +1103,10 @@
       {
         "date": "2026-12-25",
         "result": "Relue, montants inchangés."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue ; contenu conforme à l'extrait enregistré."
       }
     ]
   },
@@ -992,7 +1118,7 @@
     "url": "https://www.avecretailleau.fr/projet/theme/travail",
     "archivedUrl": null,
     "published": null,
-    "accessed": "2026-12-25",
+    "accessed": "2027-01-01",
     "category": "candidat",
     "primary": true,
     "candidates": [
@@ -1017,6 +1143,10 @@
       {
         "date": "2026-12-25",
         "result": "Relue, six mesures inchangées."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue ; contenu conforme à l'extrait enregistré."
       }
     ]
   },
@@ -1028,7 +1158,7 @@
     "url": "https://www.unenouvelleenergie.fr/notre-programme/",
     "archivedUrl": null,
     "published": null,
-    "accessed": "2026-12-14",
+    "accessed": "2027-01-01",
     "category": "candidat",
     "primary": true,
     "candidates": [
@@ -1047,6 +1177,10 @@
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue ; contenu conforme à l'extrait enregistré."
       }
     ]
   },
@@ -1058,7 +1192,7 @@
     "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
     "archivedUrl": null,
     "published": null,
-    "accessed": "2026-12-14",
+    "accessed": "2027-01-01",
     "category": "candidat",
     "primary": true,
     "candidates": [
@@ -1083,6 +1217,10 @@
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue ; contenu conforme à l'extrait enregistré."
       }
     ]
   },
@@ -1094,7 +1232,7 @@
     "url": "https://glucks2027.fr/revolution-ecologique/",
     "archivedUrl": null,
     "published": "2026-11-09",
-    "accessed": "2026-12-14",
+    "accessed": "2027-01-01",
     "category": "candidat",
     "primary": true,
     "candidates": [
@@ -1115,6 +1253,10 @@
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue ; contenu conforme à l'extrait enregistré."
       }
     ]
   },
@@ -1126,7 +1268,7 @@
     "url": "https://glucks2027.fr/revolution-ecologique/200-milliards/",
     "archivedUrl": null,
     "published": "2026-11-09",
-    "accessed": "2026-12-14",
+    "accessed": "2027-01-01",
     "category": "candidat",
     "primary": true,
     "candidates": [
@@ -1150,6 +1292,10 @@
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue ; contenu conforme à l'extrait enregistré."
       }
     ]
   },
@@ -1161,7 +1307,7 @@
     "url": "https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
     "archivedUrl": null,
     "published": "2026-10-14",
-    "accessed": "2026-12-14",
+    "accessed": "2027-01-01",
     "category": "candidat",
     "primary": true,
     "candidates": [
@@ -1183,6 +1329,10 @@
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue ; contenu conforme à l'extrait enregistré."
       }
     ]
   },
@@ -1194,7 +1344,7 @@
     "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen",
     "archivedUrl": null,
     "published": "2026-11-17",
-    "accessed": "2026-12-14",
+    "accessed": "2027-01-01",
     "category": "presse",
     "primary": false,
     "candidates": [
@@ -1214,6 +1364,10 @@
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue ; contenu conforme à l'extrait enregistré."
       }
     ]
   },
@@ -1225,7 +1379,7 @@
     "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
     "archivedUrl": null,
     "published": "2026-11-20",
-    "accessed": "2026-12-14",
+    "accessed": "2027-01-01",
     "category": "candidat",
     "primary": true,
     "candidates": [
@@ -1247,6 +1401,10 @@
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue ; contenu conforme à l'extrait enregistré."
       }
     ]
   },
@@ -1339,7 +1497,7 @@
     "url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_2027_French_presidential_election",
     "archivedUrl": null,
     "published": null,
-    "accessed": "2026-12-14",
+    "accessed": "2027-01-01",
     "category": "reference",
     "primary": false,
     "candidates": [],
@@ -1355,6 +1513,10 @@
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue (copie du 28 décembre 2026) ; les deux enquêtes de juillet y figurent toujours."
       }
     ]
   },
@@ -1752,7 +1914,7 @@
     "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?format=JSON&na_item=B9&sector=S13&unit=PC_GDP&sinceTimePeriod=2005&geo=FR",
     "archivedUrl": null,
     "published": null,
-    "accessed": "2026-12-14",
+    "accessed": "2027-01-01",
     "category": "statistique",
     "primary": true,
     "candidates": [],
@@ -1768,6 +1930,10 @@
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue (copie du 23 décembre 2026, données Eurostat du 21 octobre 2026), inchangée"
       }
     ]
   },
@@ -1806,7 +1972,7 @@
     "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?format=JSON&na_item=TE&sector=S13&unit=PC_GDP&sinceTimePeriod=2005&geo=FR",
     "archivedUrl": null,
     "published": null,
-    "accessed": "2026-12-14",
+    "accessed": "2027-01-01",
     "category": "statistique",
     "primary": true,
     "candidates": [],
@@ -1815,13 +1981,22 @@
     ],
     "proposalIds": [],
     "reference": "Jeu de données gov_10a_main, interrogé par l'API de diffusion.",
-    "excerpt": "France : 54,3 % en 2005, 61,7 % en 2020, 57,2 % en 2025 (57,3 % dans l'extraction d'octobre 2026). En 2025 : Allemagne 50,1 %, Italie 51,1 %, Espagne 45,3 %, Belgique 54,4 %, UE 49,4 %.",
+    "excerpt": "France : 54,3 % en 2005, 61,7 % en 2020, 57,3 % en 2025. En 2025 : Allemagne 50,1 %, Italie 51,1 %, Espagne 45,3 %, Belgique 54,4 %, UE 49,4 %.",
     "limitations": "Les millésimes diffèrent selon la date d'extraction ; le Royaume-Uni n'est plus couvert.",
-    "corrections": [],
+    "corrections": [
+      {
+        "date": "2027-01-01",
+        "text": "Valeur 2025 pour la France : 57,2 % (extraction de juillet 2026) → 57,3 % (données du 21 octobre 2026)."
+      }
+    ],
     "verificationHistory": [
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue (données Eurostat du 21 octobre 2026) ; série 2005–2025 conforme, 2025 : 57,3 %."
       }
     ]
   },
@@ -1833,7 +2008,7 @@
     "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?format=JSON&na_item=TR&sector=S13&unit=PC_GDP&sinceTimePeriod=2005&geo=FR",
     "archivedUrl": null,
     "published": null,
-    "accessed": "2026-12-14",
+    "accessed": "2027-01-01",
     "category": "statistique",
     "primary": true,
     "candidates": [],
@@ -1843,13 +2018,22 @@
     ],
     "proposalIds": [],
     "reference": "Jeu de données gov_10a_main, interrogé par l'API de diffusion.",
-    "excerpt": "France : 50,8 % en 2005, 54,3 % en 2017, 52,1 % en 2025. En 2025 : Belgique 49,2 %, Italie 48,0 %, Allemagne 47,2 %, Espagne 42,9 %, UE 46,3 %.",
+    "excerpt": "France : 50,8 % en 2005, 54,3 % en 2017, 52,2 % en 2025. En 2025 : Belgique 49,2 %, Italie 48,0 %, Allemagne 47,2 %, Espagne 42,9 %, UE 46,3 %.",
     "limitations": "Les millésimes diffèrent selon la date d'extraction ; le Royaume-Uni n'est plus couvert.",
-    "corrections": [],
+    "corrections": [
+      {
+        "date": "2027-01-01",
+        "text": "Valeur 2025 pour la France : 52,1 % (extraction de juillet 2026) → 52,2 % (données du 21 octobre 2026)."
+      }
+    ],
     "verificationHistory": [
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue (données Eurostat du 21 octobre 2026) ; série 2005–2025 conforme, 2025 : 52,2 %."
       }
     ]
   },
@@ -1861,7 +2045,7 @@
     "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?format=JSON&na_item=D41PAY&sector=S13&unit=PC_GDP&sinceTimePeriod=2005&geo=FR",
     "archivedUrl": null,
     "published": null,
-    "accessed": "2026-12-14",
+    "accessed": "2027-01-01",
     "category": "statistique",
     "primary": true,
     "candidates": [],
@@ -1877,6 +2061,10 @@
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue (données Eurostat du 21 octobre 2026), inchangée"
       }
     ]
   },
@@ -1888,7 +2076,7 @@
     "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_a?format=JSON&age=Y15-74&sex=T&unit=PC_ACT&sinceTimePeriod=2005&geo=FR",
     "archivedUrl": null,
     "published": null,
-    "accessed": "2026-12-14",
+    "accessed": "2027-01-01",
     "category": "statistique",
     "primary": true,
     "candidates": [],
@@ -1904,6 +2092,10 @@
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue (données du 10 décembre 2026), valeurs inchangées ; rupture de définition signalée par Eurostat"
       }
     ]
   },
@@ -2202,7 +2394,7 @@
     "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18825?lang=en",
     "archivedUrl": null,
     "published": "2026-02-27",
-    "accessed": "2026-12-14",
+    "accessed": "2027-01-01",
     "category": "statistique",
     "primary": true,
     "candidates": [],
@@ -2221,6 +2413,10 @@
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue ; contenu conforme à l'extrait enregistré."
       }
     ]
   },
@@ -2232,7 +2428,7 @@
     "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18916?lang=en",
     "archivedUrl": null,
     "published": "2026-05-18",
-    "accessed": "2026-12-14",
+    "accessed": "2027-01-01",
     "category": "statistique",
     "primary": true,
     "candidates": [],
@@ -2245,12 +2441,16 @@
     ],
     "reference": null,
     "excerpt": "Smic horaire brut : 12,31 € ; mensuel brut : 1 867,02 € ; mensuel net : 1 477,93 € pour un temps plein, à compter du 1er juin 2026 (+2,41 %, revalorisation automatique liée à l'inflation).",
-    "limitations": null,
+    "limitations": "Montants en vigueur du 1er juin au 30 novembre 2026 ; voir SRC-0119 pour la suite.",
     "corrections": [],
     "verificationHistory": [
       {
         "date": "2026-12-14",
         "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      },
+      {
+        "date": "2027-01-01",
+        "result": "Relue ; montants du 1er juin 2026 conformes, remplacés depuis le 1er décembre 2026 (voir SRC-0119)."
       }
     ]
   },
@@ -3020,5 +3220,660 @@
       }
     ],
     "series": "grand-continent-presider"
+  },
+  {
+    "id": "SRC-0104",
+    "title": "Faut-il faire payer davantage les retraités les plus aisés ? Ce qu'en pensent les candidats à la présidentielle",
+    "author": null,
+    "organisation": "LCP – Assemblée nationale",
+    "url": "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les",
+    "archivedUrl": null,
+    "published": "2026-12-20",
+    "accessed": "2027-01-01",
+    "category": "presse",
+    "primary": false,
+    "candidates": [
+      "attal",
+      "glucksmann",
+      "le-pen",
+      "lisnard",
+      "melenchon",
+      "philippe",
+      "retailleau",
+      "villepin",
+      "zemmour"
+    ],
+    "themes": [
+      "retraites"
+    ],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "Raphaël Glucksmann : « les retraités les plus aisés […] devront contribuer à la solidarité nationale ». Jean-Luc Mélenchon : « Je suis d'accord pour payer davantage si les petites retraites ne sont pas taxées ». Dominique de Villepin : une retraite minimale garantie par l'État.",
+    "limitations": "Synthèse de presse : les documents des candidats ne sont pas tous cités. Aucun seuil ni montant relevé pour Raphaël Glucksmann.",
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2027-01-01",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0105",
+    "title": "Faut-il climatiser massivement la France ? Ce qu'en pensent les candidats à la présidentielle",
+    "author": null,
+    "organisation": "LCP – Assemblée nationale",
+    "url": "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la",
+    "archivedUrl": null,
+    "published": "2026-12-22",
+    "accessed": "2027-01-01",
+    "category": "presse",
+    "primary": false,
+    "candidates": [
+      "attal",
+      "glucksmann",
+      "le-pen",
+      "lisnard",
+      "melenchon",
+      "philippe",
+      "retailleau",
+      "villepin",
+      "zemmour"
+    ],
+    "themes": [
+      "ecologie"
+    ],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "David Lisnard : « Il faut installer des climatiseurs partout. » Raphaël Glucksmann : « Climatiser certes et d'abord pour les populations les plus vulnérables ». Bruno Retailleau : « Il faut accélérer la climatisation de nos hôpitaux, de nos écoles ainsi que de nos logements. »",
+    "limitations": "Synthèse de presse ; aucun coût relevé.",
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2027-01-01",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0106",
+    "title": "La France doit-elle continuer à aider l'Ukraine ? Ce qu'en pensent les candidats à la présidentielle",
+    "author": null,
+    "organisation": "LCP – Assemblée nationale",
+    "url": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la",
+    "archivedUrl": null,
+    "published": "2026-12-23",
+    "accessed": "2027-01-01",
+    "category": "presse",
+    "primary": false,
+    "candidates": [
+      "attal",
+      "glucksmann",
+      "le-pen",
+      "lisnard",
+      "melenchon",
+      "philippe",
+      "retailleau",
+      "villepin",
+      "zemmour"
+    ],
+    "themes": [
+      "politique-etrangere"
+    ],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "Accord entre Jean-Luc Mélenchon et Les Écologistes : « tant que cette guerre d'agression ne s'arrêtera pas, la France continuera de soutenir l'Ukraine ». Dominique de Villepin propose une adhésion par étapes à l'Union européenne et une aide financière et militaire inscrite dans la durée.",
+    "limitations": "Synthèse de presse ; la position de Dominique de Villepin est résumée, pas citée.",
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2027-01-01",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0107",
+    "title": "Faut-il baisser d'urgence le déficit ? Ce qu'en pensent les candidats à la présidentielle",
+    "author": null,
+    "organisation": "LCP – Assemblée nationale",
+    "url": "https://lcp.fr/actualites/faut-il-baisser-d-urgence-le-deficit-ce-qu-en-pensent-les-candidats-a-la-presidentielle",
+    "archivedUrl": null,
+    "published": "2026-12-24",
+    "accessed": "2027-01-01",
+    "category": "presse",
+    "primary": false,
+    "candidates": [
+      "attal",
+      "glucksmann",
+      "le-pen",
+      "lisnard",
+      "melenchon",
+      "philippe",
+      "retailleau",
+      "villepin",
+      "zemmour"
+    ],
+    "themes": [
+      "finances-publiques"
+    ],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "Marine Le Pen : déficit « sous les 3 % de la richesse nationale d'ici à 2030 ». Bruno Retailleau : sous 3 % en 2031, 2,2 % en 2032. Dominique de Villepin : 2,9 % en 2031. David Lisnard : 80 Md€ d'économies la première année, au moins 200 Md€ par an en fin de mandat. Contre-budget de LFI : 25 Md€ par an pour la dette accumulée.",
+    "limitations": "Synthèse de presse : les chiffres viennent des candidats et n'ont pas été relus dans leurs documents, sauf mention contraire.",
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2027-01-01",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0108",
+    "title": "Moins de lois, recours large aux ordonnances : David Lisnard précise sa vision de l'exercice du pouvoir",
+    "author": "Maxence Kagni",
+    "organisation": "LCP – Assemblée nationale",
+    "url": "https://lcp.fr/actualites/moins-de-lois-recours-large-aux-ordonnances-david-lisnard-precise-sa-vision-de-l",
+    "archivedUrl": null,
+    "published": "2026-12-28",
+    "accessed": "2027-01-01",
+    "category": "presse",
+    "primary": false,
+    "candidates": [
+      "lisnard"
+    ],
+    "themes": [
+      "institutions"
+    ],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "« Je gouvernerai largement par ordonnances », dès l'été 2027 ; retour au septennat « renouvelable une fois » ; révision de l'article 11 pour que toute loi puisse être soumise au référendum.",
+    "limitations": null,
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2027-01-01",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0109",
+    "title": "Plan eau, vie chère, éducation : Teddy Riner dévoile de premières mesures lors d'un meeting",
+    "author": "Maxence Kagni, avec AFP",
+    "organisation": "LCP – Assemblée nationale",
+    "url": "https://lcp.fr/actualites/plan-eau-vie-chere-education-teddy-riner-devoile-de-premieres-mesures-lors-d-un-meeting",
+    "archivedUrl": null,
+    "published": "2026-12-28",
+    "accessed": "2027-01-01",
+    "category": "presse",
+    "primary": false,
+    "candidates": [
+      "riner"
+    ],
+    "themes": [
+      "territoires"
+    ],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "Réunion du 26 décembre 2026 aux Abymes (Guadeloupe) : « Dès le début de mon quinquennat, je lancerai un grand plan de l'eau sur cinq ans, avec un partenariat public-privé » (2 à 2,5 Md€ selon le candidat) ; prix négociés par les préfets sur dix produits essentiels.",
+    "limitations": null,
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2027-01-01",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0110",
+    "title": "Présidentielle 2027 : ce qu'il faut retenir du grand oral des candidats sur la liberté d'informer",
+    "author": null,
+    "organisation": "Public Sénat",
+    "url": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer",
+    "archivedUrl": null,
+    "published": "2026-12-07",
+    "accessed": "2027-01-01",
+    "category": "presse",
+    "primary": false,
+    "candidates": [
+      "attal",
+      "glucksmann",
+      "le-pen",
+      "melenchon",
+      "philippe",
+      "retailleau",
+      "villepin",
+      "zemmour"
+    ],
+    "themes": [
+      "libertes"
+    ],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "Marine Le Pen : « mettre en place à peu près la même législation qu'il existe en Grande-Bretagne » sur le secret des enquêtes. Gabriel Attal : faire de l'éducation aux médias « un enseignement aussi fondamental que lire, écrire et compter ». Dominique de Villepin : « rétablir le bureau de la presse présidentielle beaucoup plus près de l'Elysée ».",
+    "limitations": "Huit candidats interrogés ; David Lisnard n'a pas participé. Aucune mesure relevée pour Bruno Retailleau.",
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2027-01-01",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0111",
+    "title": "Présidentielle 2027 : Matthieu Pigasse renonce à se présenter et prône une « coalition » à gauche autour de Jean-Luc Mélenchon",
+    "author": null,
+    "organisation": "Ouest-France",
+    "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-matthieu-pigasse-renonce-a-se-presenter-et-prone-une-coalition-a-gauche-autour-de-jean-luc-melenchon-83f0e4ac-fc5f-11f1-a606-fb5dc38b9a4b",
+    "archivedUrl": null,
+    "published": "2026-12-20",
+    "accessed": "2027-01-01",
+    "category": "presse",
+    "primary": false,
+    "candidates": [
+      "pigasse",
+      "melenchon"
+    ],
+    "themes": [],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "« Je ne suis pas candidat. » (entretien à Sud Radio) ; « Je ne veux pas ajouter de confusion à la confusion. »",
+    "limitations": null,
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2027-01-01",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0112",
+    "title": "Christine Lagarde élue à la présidence... du Forum économique mondial de Davos, loin de l'Élysée",
+    "author": null,
+    "organisation": "RTBF",
+    "url": "https://www.rtbf.be/article/christine-lagarde-a-trouve-sa-prochaine-presidence-et-ce-ne-sera-pas-celle-de-la-republique-mais-celle-du-forum-economique-mondial-11825584",
+    "archivedUrl": null,
+    "published": "2026-12-04",
+    "accessed": "2027-01-01",
+    "category": "presse",
+    "primary": false,
+    "candidates": [
+      "lagarde"
+    ],
+    "themes": [],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "Élue le 4 décembre 2026 à la présidence du Forum économique mondial ; prise de fonctions « durant la seconde moitié du mois de mars ». Son nom avait circulé pour la présidentielle, sans qu'elle confirme un intérêt.",
+    "limitations": "Aucune déclaration de Christine Lagarde sur la présidentielle n'est citée.",
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2027-01-01",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0113",
+    "title": "Présidentielle 2027 : le maire divers droite de Chalon-sur-Saône Gilles Platret annonce sa candidature",
+    "author": "Astrid Bergere",
+    "organisation": "BFMTV (publié par Yahoo Actualités)",
+    "url": "https://fr.news.yahoo.com/pr%C3%A9sidentielle-2027-maire-divers-droite-143342334.html",
+    "archivedUrl": null,
+    "published": "2026-10-09",
+    "accessed": "2027-01-01",
+    "category": "presse",
+    "primary": false,
+    "candidates": [
+      "platret"
+    ],
+    "themes": [],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "Candidature annoncée le jeudi 8 octobre 2026 à Chalon-sur-Saône, devant ses partisans. Maire « divers droite », vice-président des Républicains jusqu'en 2023.",
+    "limitations": null,
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2027-01-01",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0114",
+    "title": "Les anciens Insoumis de l'Après appellent à voter Mélenchon pour la présidentielle",
+    "author": null,
+    "organisation": "AFP (publié par Boursorama)",
+    "url": "https://www.boursorama.com/actualite-economique/actualites/les-anciens-insoumis-de-l-apres-appellent-a-voter-melenchon-pour-la-presidentielle-3d64c18227ccb18206a30a542168f621",
+    "archivedUrl": null,
+    "published": "2026-12-17",
+    "accessed": "2027-01-01",
+    "category": "presse",
+    "primary": false,
+    "candidates": [
+      "melenchon",
+      "autain"
+    ],
+    "themes": [],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "« L'Après appelle à voter pour Jean-Luc Mélenchon », « sans taire nos critiques » ; 67,2 % des votes, participation de 63,3 %.",
+    "limitations": null,
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2027-01-01",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0115",
+    "title": "Présidentielle 2027 : vers un retrait de Bruno Retailleau ?",
+    "author": "Benjamin Jung",
+    "organisation": "6Médias, avec L'Express (publié par Orange Actualités)",
+    "url": "https://actu.orange.fr/politique/presidentielle-2027-vers-un-retrait-de-bruno-retailleau-l-express-via-6medias-CNT000002uk9Rl.html",
+    "archivedUrl": null,
+    "published": "2027-01-01",
+    "accessed": "2027-01-01",
+    "category": "presse",
+    "primary": false,
+    "candidates": [
+      "retailleau"
+    ],
+    "themes": [],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "Le 15 décembre 2026, Bruno Retailleau a appelé à « un seul candidat de la droite et du centre ». L'article rapporte, de sources anonymes citées par La Dépêche, qu'il envisagerait de se retirer ; un cadre de campagne répond : « Pour le moment, on continue ».",
+    "limitations": "L'hypothèse du retrait repose sur des sources anonymes : aucune annonce du candidat.",
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2027-01-01",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0116",
+    "title": "Présidentielle : Lisnard, une porte de sortie « inespérée » pour Retailleau",
+    "author": "Antonio Rodriguez",
+    "organisation": "AFP (publié par Yahoo Actualités)",
+    "url": "https://fr.news.yahoo.com/pr%C3%A9sidentielle-lisnard-porte-sortie-inesp%C3%A9r%C3%A9e-081423022.html",
+    "archivedUrl": null,
+    "published": "2026-12-16",
+    "accessed": "2027-01-01",
+    "category": "presse",
+    "primary": false,
+    "candidates": [
+      "lisnard",
+      "retailleau"
+    ],
+    "themes": [],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "Bruno Retailleau : « Je continue ma campagne ». David Lisnard, sur RTL : « Nous avons vocation à gouverner ensemble ».",
+    "limitations": null,
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2027-01-01",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0117",
+    "title": "Présidentielle 2027 : Xavier Bertrand fait le pari du dernier entrant",
+    "author": null,
+    "organisation": "Sud Radio",
+    "url": "https://sudradio.fr/politique/presidentielle-2027-xavier-bertrand-fait-le-pari-du-dernier-entrant",
+    "archivedUrl": null,
+    "published": "2026-12-31",
+    "accessed": "2027-01-01",
+    "category": "presse",
+    "primary": false,
+    "candidates": [
+      "bertrand"
+    ],
+    "themes": [],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "« Xavier Bertrand a confirmé qu'il serait candidat », mais « le moment de la déclaration officielle n'était pas venu » ; l'annonce, « un temps envisagée pour la fin de l'année », est « désormais annoncée pour janvier ».",
+    "limitations": null,
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2027-01-01",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0118",
+    "title": "At the end of Q3 2026, the Maastricht debt accounted for 119.6% of GDP",
+    "author": null,
+    "organisation": "Insee, Informations rapides n° 312 (version anglaise)",
+    "url": "https://www.insee.fr/en/statistiques/9211300",
+    "archivedUrl": null,
+    "published": "2026-12-18",
+    "accessed": "2027-01-01",
+    "category": "statistique",
+    "primary": true,
+    "candidates": [],
+    "themes": [
+      "finances-publiques"
+    ],
+    "proposalIds": [],
+    "reference": "Prochaine publication : 26 mars 2027.",
+    "excerpt": "Dette de Maastricht : 3 631,2 Md€ fin septembre 2026 (+37,4 Md€ sur le trimestre), soit 119,6 % du PIB, après 118,9 % fin juin. État : 2 987,4 Md€ ; administrations de sécurité sociale : 301,1 Md€ ; administrations locales : 274,6 Md€ ; organismes divers d'administration centrale : 68,2 Md€. Dette nette : 3 409,8 Md€ (112,3 % du PIB).",
+    "limitations": "Les trimestres précédents sont révisés : 117,6 % fin mars 2026 (117,5 % auparavant) et 118,9 % fin juin (119,0 % auparavant). Version française non accessible le 1er janvier 2027.",
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2027-01-01",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0119",
+    "title": "Quelle revalorisation pour le Smic à compter du 1er décembre ?",
+    "author": null,
+    "organisation": "Service-Public.fr",
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17008?lang=fr",
+    "archivedUrl": null,
+    "published": "2026-11-26",
+    "accessed": "2027-01-01",
+    "category": "statistique",
+    "primary": true,
+    "candidates": [],
+    "themes": [
+      "pouvoir-achat"
+    ],
+    "proposalIds": [],
+    "reference": "Décret n° 2026-1082 du 25 novembre 2026.",
+    "excerpt": "Au 1er décembre 2026 : 12,51 € brut de l'heure, 1 897,35 € brut et 1 501,94 € net par mois pour 35 heures (+1,6 %). La hausse intervient un mois avant la revalorisation habituelle du 1er janvier.",
+    "limitations": "Mayotte : 9,71 € brut de l'heure au 1er décembre 2026.",
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2027-01-01",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0120",
+    "title": "La loi de finances initiale pour 2027 a été promulguée",
+    "author": null,
+    "organisation": "Direction du budget (budget.gouv.fr)",
+    "url": "https://www.budget.gouv.fr/reperes/budget_etat/articles/LFI_2027_promulgu%C3%A9e",
+    "archivedUrl": null,
+    "published": "2026-12-31",
+    "accessed": "2027-01-01",
+    "category": "officiel",
+    "primary": true,
+    "candidates": [],
+    "themes": [
+      "finances-publiques"
+    ],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "Loi n° 2026-1330 du 30 décembre 2026 de finances pour 2027, qui vise « l'objectif de réduction du déficit public à 5 % du PIB en 2027 ». Le Conseil constitutionnel a censuré huit articles.",
+    "limitations": "Présentation par le ministère ; le texte de la loi n'a pas été lu. L'objectif est celui du gouvernement, pas un résultat.",
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2027-01-01",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0121",
+    "title": "Projet de loi de finances pour 2027 – dossier législatif",
+    "author": null,
+    "organisation": "Sénat",
+    "url": "https://www.senat.fr/dossier-legislatif/pjlf2027.html",
+    "archivedUrl": null,
+    "published": null,
+    "accessed": "2027-01-01",
+    "category": "officiel",
+    "primary": true,
+    "candidates": [],
+    "themes": [
+      "finances-publiques"
+    ],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "Texte considéré comme adopté en nouvelle lecture à l'Assemblée nationale (article 49, alinéa 3) le 16 décembre 2026, adopté définitivement le 18 décembre ; décision du Conseil constitutionnel n° 2026-919 DC du 30 décembre ; loi publiée au Journal officiel du 31 décembre 2026.",
+    "limitations": "Le récapitulatif en tête de page donne d'autres dates (9 et 16 décembre) pour les deux dernières lectures ; les dates retenues sont celles du détail.",
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2027-01-01",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0122",
+    "title": "Créateurs de contenus : les règles fixées par l'Arcom durant la présidentielle 2027",
+    "author": null,
+    "organisation": "Arcom",
+    "url": "https://www.arcom.fr/actualites/createurs-de-contenus-les-regles-fixees-par-larcom-durant-la-presidentielle-2027",
+    "archivedUrl": null,
+    "published": null,
+    "accessed": "2027-01-01",
+    "category": "officiel",
+    "primary": true,
+    "candidates": [],
+    "themes": [
+      "institutions"
+    ],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "La page donne encore les périodes calculées sur l'ancien scrutin (égalité à partir du 5 avril 2027) et précise, après l'annonce des 11 et 25 avril, que l'Arcom mettra à jour ce calendrier dans les prochains jours.",
+    "limitations": "Date de publication non relevée ; page lue dans sa version du 1er janvier 2027.",
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2027-01-01",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0123",
+    "title": "Présidentielle 2027 : les enjeux juridiques d'un scrutin avancé",
+    "author": "Jean-Pierre Camby",
+    "organisation": "Le Club des juristes",
+    "url": "https://www.leclubdesjuristes.com/droit/presidentielle-2027-les-enjeux-juridiques-dun-scrutin-avance-19231/",
+    "archivedUrl": null,
+    "published": "2026-12-24",
+    "accessed": "2027-01-01",
+    "category": "presse",
+    "primary": false,
+    "candidates": [
+      "le-pen"
+    ],
+    "themes": [
+      "institutions"
+    ],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "Le décret de convocation des électeurs « interviendra fin janvier 2027 » ; collecte des parrainages jusqu'au 5 mars ; liste des candidats publiée au plus tard le 19 mars (au lieu du 26 mars) ; audience sur le pourvoi de Marine Le Pen le 4 mars.",
+    "limitations": null,
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2027-01-01",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0124",
+    "title": "Gabriel Attal maintient sa candidature après l'échec de la primaire",
+    "author": "Baptiste Pace",
+    "organisation": "AFP (publié par Sud Radio)",
+    "url": "https://www.sudradio.fr/politique/presidentielle-attal-prend-acte-de-labsence-de-primaire-et-entend-maintenir-sa-candidature",
+    "archivedUrl": null,
+    "published": "2026-12-14",
+    "accessed": "2027-01-01",
+    "category": "presse",
+    "primary": false,
+    "candidates": [
+      "attal",
+      "lisnard",
+      "philippe",
+      "retailleau"
+    ],
+    "themes": [],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "Gabriel Attal, au Figaro : « Face au refus des autres, je garde donc ma liberté totale. » « Dès lors que cette primaire n'a pas lieu, il n'y a plus d'outil de sélection des candidatures avant le premier tour. »",
+    "limitations": "Les raisons de l'échec sont celles que donne Gabriel Attal.",
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2027-01-01",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
+  },
+  {
+    "id": "SRC-0125",
+    "title": "Primaire : Gabriel Attal poursuit sa campagne présidentielle",
+    "author": null,
+    "organisation": "Gabriel Attal (site de campagne)",
+    "url": "https://attalpresident.fr/actualites/gabriel-attal-primaire-poursuit-campagne",
+    "archivedUrl": null,
+    "published": "2026-12-15",
+    "accessed": "2027-01-01",
+    "category": "candidat",
+    "primary": true,
+    "candidates": [
+      "attal"
+    ],
+    "themes": [],
+    "proposalIds": [],
+    "reference": null,
+    "excerpt": "« La primaire de la droite et du centre n'aura pas lieu. » « Chacun mène sa campagne, défend son projet dans les semaines et les mois qui viennent ».",
+    "limitations": null,
+    "corrections": [],
+    "verificationHistory": [
+      {
+        "date": "2027-01-01",
+        "result": "Consultée ; contenu conforme à l'extrait enregistré."
+      }
+    ]
   }
 ]

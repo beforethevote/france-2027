@@ -145,6 +145,19 @@
       "note": null
     },
     {
+      "id": "EVT-0026",
+      "date": "2026-10-08",
+      "type": "candidature",
+      "text": "Gilles Platret, maire de Chalon-sur-Saône, annonce sa candidature.",
+      "candidates": [
+        "platret"
+      ],
+      "sources": [
+        "SRC-0113"
+      ],
+      "note": null
+    },
+    {
       "id": "EVT-0011",
       "date": "2026-10-11",
       "type": "investiture",
@@ -280,6 +293,20 @@
       "note": null
     },
     {
+      "id": "EVT-0030",
+      "date": "2026-12-14",
+      "type": "investiture",
+      "text": "Gabriel Attal prend acte de l'absence de primaire de la droite et du centre et maintient sa candidature.",
+      "candidates": [
+        "attal"
+      ],
+      "sources": [
+        "SRC-0124",
+        "SRC-0125"
+      ],
+      "note": null
+    },
+    {
       "id": "EVT-0021",
       "date": "2026-12-16",
       "type": "justice",
@@ -306,6 +333,20 @@
       "note": null
     },
     {
+      "id": "EVT-0027",
+      "date": "2026-12-17",
+      "type": "investiture",
+      "text": "L'Après, mouvement de Clémentine Autain, appelle à voter pour Jean-Luc Mélenchon après un vote des adhérents (67,2 %).",
+      "candidates": [
+        "melenchon",
+        "autain"
+      ],
+      "sources": [
+        "SRC-0114"
+      ],
+      "note": null
+    },
+    {
       "id": "EVT-0023",
       "date": "2026-12-18",
       "type": "investiture",
@@ -316,6 +357,20 @@
       ],
       "sources": [
         "SRC-0081"
+      ],
+      "note": null
+    },
+    {
+      "id": "EVT-0028",
+      "date": "2026-12-20",
+      "type": "retrait",
+      "text": "Matthieu Pigasse, qui n'avait pas déclaré de candidature, annonce qu'il n'est pas candidat.",
+      "candidates": [
+        "pigasse",
+        "melenchon"
+      ],
+      "sources": [
+        "SRC-0111"
       ],
       "note": null
     },
@@ -341,6 +396,19 @@
       "sources": [
         "SRC-0082",
         "SRC-0001"
+      ],
+      "note": null
+    },
+    {
+      "id": "EVT-0029",
+      "date": "2026-12-26",
+      "type": "programme",
+      "text": "Teddy Riner présente ses premières mesures aux Abymes, en Guadeloupe.",
+      "candidates": [
+        "riner"
+      ],
+      "sources": [
+        "SRC-0109"
       ],
       "note": null
     }

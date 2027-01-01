@@ -71,5 +71,31 @@
       "sources",
       "candidates"
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "type": "mise_a_jour",
+    "title": "Mise à jour du 1er janvier 2027",
+    "details": [
+      "Candidatures : Gilles Platret passe au statut « déclarée » (annonce du 8 octobre 2026) ; Matthieu Pigasse, qui n'avait pas déclaré de candidature, annonce le 20 décembre qu'il n'est pas candidat (statut « retirée »). La primaire de la droite et du centre n'aura pas lieu ; Xavier Bertrand renvoie sa déclaration à janvier.",
+      "Correction : le Smic affiché datait du 1er juin 2026. Il est de 1 501,94 € net par mois depuis le 1er décembre 2026 ; le calculateur est corrigé.",
+      "Dette publique : 3 631,2 Md€ fin septembre 2026, soit 119,6 % du PIB (Insee). La loi de finances pour 2027, promulguée le 30 décembre, vise un déficit de 5 % du PIB.",
+      "Positions : onze ajoutées, pour David Lisnard, Dominique de Villepin, Marine Le Pen, Gabriel Attal et Édouard Philippe ; huit complétées, dont les trajectoires de déficit. Teddy Riner présente ses premières mesures.",
+      "Gabriel Attal : la suppression de la CSG porte sur les 3 000 premiers euros bruts ; son site n'affiche plus de coût total depuis le 17 décembre.",
+      "Inscription sur les listes électorales jusqu'au 5 mars 2027 : date désormais confirmée par info.gouv.fr.",
+      "Aucune nouvelle enquête d'intentions de vote. Vingt-deux sources ajoutées (SRC-0104 à SRC-0125), 45 sources relues."
+    ],
+    "affected": [
+      "sources",
+      "candidates",
+      "programmes",
+      "questions",
+      "proposals",
+      "timeline",
+      "election",
+      "france-indicators",
+      "public-finances",
+      "fact-checks"
+    ]
   }
 ]

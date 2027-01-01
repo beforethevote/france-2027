@@ -88,14 +88,14 @@
     "family": "Centre",
     "familyNote": null,
     "status": "declaree",
-    "statusNote": "Candidature officialisée le 22 mai 2026. Son équipe participe aux discussions sur une primaire de la droite et du centre (17 novembre 2026), sans accord conclu à ce stade.",
+    "statusNote": "Candidature officialisée le 22 mai 2026. Après l'échec de la primaire de la droite et du centre, il maintient sa candidature (14 décembre 2026) : « Face au refus des autres, je garde donc ma liberté totale ».",
     "announced": "2026-05-22",
     "roles": "Secrétaire général de Renaissance, ancien Premier ministre.",
     "programme": {
       "status": "publie",
       "title": "Prenons un temps d'avance – Ma vision pour la France",
       "date": null,
-      "note": "PDF de 72 pages ; le site annonce 218 mesures.",
+      "note": "PDF de 72 pages, 74 engagements ; le site annonce 218 mesures.",
       "sources": [
         "SRC-0028"
       ]
@@ -109,9 +109,16 @@
       "SRC-0029",
       "SRC-0018",
       "SRC-0013",
-      "SRC-0097"
+      "SRC-0097",
+      "SRC-0104",
+      "SRC-0105",
+      "SRC-0106",
+      "SRC-0107",
+      "SRC-0110",
+      "SRC-0124",
+      "SRC-0125"
     ],
-    "verified": "2026-12-14",
+    "verified": "2027-01-01",
     "philosophy": "Le programme s'organise en quatre parties : « Les urgences », « Une France puissante », « Des vies meilleures », « Une autre présidence ». Il associe retour à l'équilibre budgétaire, hausse du salaire net et projet fédéral européen (« États-Unis d'Europe »).",
     "priorities": [
       "Hausse du salaire net par la suppression de la CSG sur les revenus d'activité",
@@ -131,8 +138,8 @@
     "analyses": [],
     "openQuestions": [
       "Le PDF du programme n'est pas daté : quelle version fait foi ?",
-      "Le coût de la suppression de la CSG est annoncé à 40 Md€ dans le programme et à 40-50 Md€ sur le site : quelle base de calcul ?",
-      "Participera-t-il à une primaire, et se retirerait-il en cas de défaite ?"
+      "Le coût de la suppression de la CSG est annoncé à environ 40 Md€ dans le programme ; le site, qui donnait 40 à 50 Md€ à la mi-décembre, n'affiche plus de montant : quelle base de calcul ?",
+      "Sans primaire, maintiendra-t-il sa candidature jusqu'au dépôt des parrainages (5 mars 2027) ?"
     ],
     "withdrawn": null,
     "portrait": {
@@ -164,9 +171,10 @@
     "website": null,
     "coverage": "essentielle",
     "sources": [
-      "SRC-0010"
+      "SRC-0010",
+      "SRC-0114"
     ],
-    "verified": "2026-12-14",
+    "verified": "2027-01-01",
     "philosophy": null,
     "priorities": [],
     "record": [],
@@ -277,7 +285,7 @@
     "family": "Droite",
     "familyNote": null,
     "status": "potentielle",
-    "statusNote": "A confirmé le 27 août 2026 son intention d'être candidat et d'officialiser d'ici la fin de l'année ; refuse une primaire. Pas d'officialisation relevée au 25 décembre 2026.",
+    "statusNote": "A confirmé le 27 août 2026 son intention d'être candidat ; refuse une primaire. Selon Sud Radio (31 décembre 2026), « le moment de la déclaration officielle n'était pas venu » : l'annonce, envisagée pour la fin de l'année, est attendue en janvier.",
     "announced": null,
     "roles": "Président de la région Hauts-de-France.",
     "programme": {
@@ -292,9 +300,10 @@
     "sources": [
       "SRC-0008",
       "SRC-0007",
-      "SRC-0009"
+      "SRC-0009",
+      "SRC-0117"
     ],
-    "verified": "2026-12-25",
+    "verified": "2027-01-01",
     "philosophy": null,
     "priorities": [],
     "record": [],
@@ -806,9 +815,13 @@
       "SRC-0037",
       "SRC-0020",
       "SRC-0015",
-      "SRC-0101"
+      "SRC-0101",
+      "SRC-0104",
+      "SRC-0105",
+      "SRC-0106",
+      "SRC-0107"
     ],
-    "verified": "2026-12-14",
+    "verified": "2027-01-01",
     "philosophy": "Les documents publiés placent l'intégration européenne et la sortie des énergies fossiles au centre du projet, financées par une contribution accrue des plus hauts patrimoines.",
     "priorities": [
       "Sortie des énergies fossiles : 200 Md€ d'investissement public sur cinq ans",
@@ -846,7 +859,7 @@
     "family": "Gauche",
     "familyNote": null,
     "status": "potentielle",
-    "statusNote": "Non déclaré ; une trentaine de soutiens l'ont appelé à se présenter (tribune révélée le 30 novembre 2026) ; il prévoit d'attendre janvier.",
+    "statusNote": "Non déclaré ; une trentaine de soutiens l'ont appelé à se présenter (tribune révélée le 30 novembre 2026). Selon LCP (30 décembre 2026), il « devrait en dire davantage en début d'année 2027 ».",
     "announced": null,
     "roles": "Ancien président de la République.",
     "programme": {
@@ -862,7 +875,7 @@
       "SRC-0007",
       "SRC-0008"
     ],
-    "verified": "2026-12-14",
+    "verified": "2027-01-01",
     "philosophy": null,
     "priorities": [],
     "record": [],
@@ -965,7 +978,7 @@
     "family": "Non classé dans les sources consultées",
     "familyNote": null,
     "status": "potentielle",
-    "statusNote": "Spéculations après l'annonce de son départ anticipé de la BCE ; aucune déclaration de candidature.",
+    "statusNote": "Son nom a circulé après l'annonce de son départ anticipé de la BCE ; aucune déclaration de candidature. Élue le 4 décembre 2026 à la présidence du Forum économique mondial, avec une prise de fonctions dans la seconde moitié de mars 2027. Aucune source consultée ne cite un renoncement de sa part.",
     "announced": null,
     "roles": null,
     "programme": {
@@ -978,9 +991,10 @@
     "website": null,
     "coverage": "essentielle",
     "sources": [
-      "SRC-0007"
+      "SRC-0007",
+      "SRC-0112"
     ],
-    "verified": "2026-12-14",
+    "verified": "2027-01-01",
     "philosophy": null,
     "priorities": [],
     "record": [],
@@ -1048,7 +1062,7 @@
     "family": "Non classé dans les sources consultées",
     "familyNote": null,
     "status": "potentielle",
-    "statusNote": "« Pourrait » être candidat selon Toute l'Europe (campagne de financement participatif) ; LCP le compte parmi les candidatures annoncées.",
+    "statusNote": "Sources divergentes : « pourrait » être candidat selon Toute l'Europe (24 décembre 2026, campagne de financement participatif) ; LCP (30 décembre 2026) le compte parmi les candidatures annoncées. Aucune déclaration lue à la source.",
     "announced": null,
     "roles": null,
     "programme": {
@@ -1064,7 +1078,7 @@
       "SRC-0008",
       "SRC-0007"
     ],
-    "verified": "2026-12-14",
+    "verified": "2027-01-01",
     "philosophy": null,
     "priorities": [],
     "record": [],
@@ -1155,9 +1169,14 @@
       "SRC-0079",
       "SRC-0080",
       "SRC-0092",
-      "SRC-0098"
+      "SRC-0098",
+      "SRC-0104",
+      "SRC-0105",
+      "SRC-0106",
+      "SRC-0107",
+      "SRC-0110"
     ],
-    "verified": "2026-12-18",
+    "verified": "2027-01-01",
     "philosophy": "Les textes consultés défendent une « Europe des nations » où « seuls les gouvernements ont l'autorité et la légitimité démocratique », sans sortie de l'Union.",
     "priorities": [
       "Réforme des retraites avec départ entre 60 et 62 ans",
@@ -1222,7 +1241,7 @@
     "family": "Droite",
     "familyNote": null,
     "status": "declaree",
-    "statusNote": "Demande une primaire ouverte de la droite et du centre ; son mouvement précise qu'« aucun accord n'a été conclu à ce stade » (17 novembre 2026).",
+    "statusNote": "Demandait une primaire ouverte de la droite et du centre ; elle n'aura pas lieu, selon Gabriel Attal (14 décembre 2026).",
     "announced": "2026-03-31",
     "roles": "Maire de Cannes, président de Nouvelle Énergie ; a quitté Les Républicains le 31 mars 2026.",
     "programme": {
@@ -1247,9 +1266,16 @@
       "SRC-0013",
       "SRC-0014",
       "SRC-0092",
-      "SRC-0103"
+      "SRC-0103",
+      "SRC-0104",
+      "SRC-0105",
+      "SRC-0106",
+      "SRC-0107",
+      "SRC-0108",
+      "SRC-0116",
+      "SRC-0124"
     ],
-    "verified": "2026-12-14",
+    "verified": "2027-01-01",
     "philosophy": "Toute l'Europe le décrit comme libéral sur le plan économique. Le programme met en avant la liberté (dont la capitalisation), une « réduction drastique des dépenses publiques », un « choc massif de dérégulation » et une « décentralisation radicale ».",
     "priorities": [
       "Âge légal de la retraite à 65 ans et capitalisation",
@@ -1261,7 +1287,7 @@
     "evolutions": [],
     "analyses": [],
     "openQuestions": [
-      "Quel montant global d'économies, et sur quelles dépenses ?",
+      "Sur quelles dépenses porteraient les économies annoncées (80 Md€ la première année, au moins 200 Md€ par an en fin de mandat) ?",
       "Quel calendrier pour le relèvement de l'âge légal ?"
     ],
     "withdrawn": null,
@@ -1427,7 +1453,7 @@
     "family": "Gauche",
     "familyNote": "Classé à gauche par Toute l'Europe ; les promoteurs de la primaire de la droite et du centre parlent d'« extrêmes » sans que les sources consultées détaillent ce classement.",
     "status": "declaree",
-    "statusNote": "Soutenu par Les Écologistes après un vote des adhérents (67 % pour, du 10 au 13 décembre 2026) ; Marine Tondelier s'est retirée le 13 décembre.",
+    "statusNote": "Soutenu par Les Écologistes après un vote des adhérents (67 % pour, du 10 au 13 décembre 2026) ; Marine Tondelier s'est retirée le 13 décembre. L'Après appelle aussi à voter pour lui depuis le 17 décembre (67,2 % des votes des adhérents).",
     "announced": "2026-05-03",
     "roles": "Candidat de La France insoumise ; quatrième candidature à l'élection présidentielle.",
     "programme": {
@@ -1448,9 +1474,13 @@
       "SRC-0023",
       "SRC-0024",
       "SRC-0016",
-      "SRC-0102"
+      "SRC-0102",
+      "SRC-0104",
+      "SRC-0106",
+      "SRC-0107",
+      "SRC-0114"
     ],
-    "verified": "2026-12-14",
+    "verified": "2027-01-01",
     "philosophy": "Le programme est structuré en six parties, de la « bifurcation écologique et sociale » à la fondation d'une 6e République et à « un monde ordonné ».",
     "priorities": [
       "Retraite à 60 ans",
@@ -1620,9 +1650,14 @@
       "SRC-0027",
       "SRC-0017",
       "SRC-0014",
-      "SRC-0099"
+      "SRC-0099",
+      "SRC-0104",
+      "SRC-0105",
+      "SRC-0106",
+      "SRC-0107",
+      "SRC-0110"
     ],
-    "verified": "2026-12-14",
+    "verified": "2027-01-01",
     "philosophy": "Le programme est organisé autour de quatre blocs : l'ordre et la protection, une économie forte et des comptes en ordre, l'avenir des enfants et la qualité de vie, les grands défis de demain.",
     "priorities": [
       "Retraite à 65 ans et capitalisation collective",
@@ -1704,8 +1739,8 @@
     "party": "Sans parti indiqué",
     "family": "Gauche",
     "familyNote": null,
-    "status": "potentielle",
-    "statusNote": "N'a pas exclu d'être candidat ; favorable à une alliance de la gauche.",
+    "status": "retiree",
+    "statusNote": "Avait laissé ouverte une candidature. Le 20 décembre 2026, il déclare : « Je ne suis pas candidat » et défend une « coalition » autour de Jean-Luc Mélenchon.",
     "announced": null,
     "roles": null,
     "programme": {
@@ -1718,16 +1753,17 @@
     "website": null,
     "coverage": "essentielle",
     "sources": [
-      "SRC-0007"
+      "SRC-0007",
+      "SRC-0111"
     ],
-    "verified": "2026-12-14",
+    "verified": "2027-01-01",
     "philosophy": null,
     "priorities": [],
     "record": [],
     "evolutions": [],
     "analyses": [],
     "openQuestions": [],
-    "withdrawn": null,
+    "withdrawn": "2026-12-20",
     "portrait": {
       "author": "Nathan Fabry",
       "year": 2026,
@@ -1743,9 +1779,9 @@
     "party": "Ex-Les Républicains",
     "family": "Non classé dans les sources consultées",
     "familyNote": null,
-    "status": "potentielle",
-    "statusNote": "Cité par LCP parmi les personnalités qui n'ont pas tranché.",
-    "announced": null,
+    "status": "declaree",
+    "statusNote": "Candidature annoncée le 8 octobre 2026 à Chalon-sur-Saône ; LCP le compte parmi les candidatures annoncées dans sa liste du 30 décembre 2026.",
+    "announced": "2026-10-08",
     "roles": "Maire de Chalon-sur-Saône.",
     "programme": {
       "status": "non_documente",
@@ -1757,9 +1793,10 @@
     "website": null,
     "coverage": "essentielle",
     "sources": [
-      "SRC-0007"
+      "SRC-0007",
+      "SRC-0113"
     ],
-    "verified": "2026-12-14",
+    "verified": "2027-01-01",
     "philosophy": null,
     "priorities": [],
     "record": [],
@@ -1826,7 +1863,7 @@
     "family": "Droite",
     "familyNote": null,
     "status": "investie",
-    "statusNote": "Campagne lancée le 12 février 2026 ; désigné par les adhérents de LR le 19 avril 2026 (73,8 %). Son équipe participe aux discussions sur une primaire de la droite et du centre.",
+    "statusNote": "Campagne lancée le 12 février 2026 ; désigné par les adhérents de LR le 19 avril 2026 (73,8 %). Il a appelé le 15 décembre à « un seul candidat de la droite et du centre » et déclaré : « Je continue ma campagne » (AFP, 16 décembre). La presse évoque un possible retrait, d'après des sources anonymes ; aucune annonce au 1er janvier 2027.",
     "announced": "2026-02-12",
     "roles": "Candidat désigné par les adhérents des Républicains.",
     "programme": {
@@ -1855,9 +1892,15 @@
       "SRC-0095",
       "SRC-0096",
       "SRC-0092",
-      "SRC-0100"
+      "SRC-0100",
+      "SRC-0104",
+      "SRC-0105",
+      "SRC-0106",
+      "SRC-0107",
+      "SRC-0115",
+      "SRC-0116"
     ],
-    "verified": "2026-12-25",
+    "verified": "2027-01-01",
     "philosophy": "Le site présente un projet « radical parce que l'heure l'exige, sérieux parce que je serai prêt le premier jour », articulé autour de la souveraineté populaire (référendum), de la réduction du déficit et du travail.",
     "priorities": [
       "Référendum étendu à toute la matière législative",
@@ -1893,19 +1936,22 @@
     "announced": "2026-11-09",
     "roles": "Judoka, triple champion olympique en individuel ; candidature annoncée au Parisien (« ni de droite, ni de gauche »).",
     "programme": {
-      "status": "non_documente",
-      "title": null,
-      "date": null,
-      "note": "Aucun programme présidentiel analysé dans cette version.",
-      "sources": []
+      "status": "partiel",
+      "title": "Premières mesures (plan eau, vie chère, éducation)",
+      "date": "2026-12-26",
+      "note": "Mesures présentées en réunion publique en Guadeloupe ; pas de programme écrit consulté.",
+      "sources": [
+        "SRC-0109"
+      ]
     },
     "website": null,
     "coverage": "essentielle",
     "sources": [
       "SRC-0008",
-      "SRC-0007"
+      "SRC-0007",
+      "SRC-0109"
     ],
-    "verified": "2026-12-14",
+    "verified": "2027-01-01",
     "philosophy": null,
     "priorities": [],
     "record": [],
@@ -2113,9 +2159,14 @@
       "SRC-0008",
       "SRC-0007",
       "SRC-0040",
-      "SRC-0015"
+      "SRC-0015",
+      "SRC-0104",
+      "SRC-0105",
+      "SRC-0106",
+      "SRC-0107",
+      "SRC-0110"
     ],
-    "verified": "2026-12-14",
+    "verified": "2027-01-01",
     "philosophy": "Le programme est découpé en quatre parties : « Dire la vérité », « Redresser l'État », « Vivre ensemble », « Continuer la France ».",
     "priorities": [
       "Rétablissement de l'impôt sur la fortune",

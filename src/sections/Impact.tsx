@@ -79,10 +79,10 @@ export function Impact() {
         </Calc>
 
         <Calc title="Smic à 1 700 € net" who="Proposition de Jean-Luc Mélenchon, appliquée « immédiatement » selon le programme."
-          formula="gain mensuel = (1 700 − 1 477,93) × quotité de travail"
-          assumptions={[`Smic net en vigueur depuis le 1er juin 2026 : ${euro(SMIC_NET)} pour un temps plein.`, "Le montant proposé s'applique au prorata du temps de travail."]}
+          formula="gain mensuel = (1 700 − 1 501,94) × quotité de travail"
+          assumptions={[`Smic net en vigueur depuis le 1er décembre 2026 : ${euro(SMIC_NET)} pour un temps plein.`, "Le montant proposé s'applique au prorata du temps de travail."]}
           limits="Montant net indicatif. Les effets sur les prestations sous conditions de ressources, sur l'impôt, sur l'emploi et sur les salaires proches du Smic ne sont pas simulés."
-          sources={[...src(/A18916/), ...src(/melenchon-444841/)]}>
+          sources={[...src(/A17008/), ...src(/melenchon-444841/)]}>
           <NumInput label="Temps de travail" value={share} onChange={setShare} min={10} max={100} step={5} suffix="% d'un temps plein" />
           <div className="mt-4 grid gap-3 sm:grid-cols-3">
             <Result label="Aujourd'hui" value={euro(smic.now)} sub="net par mois" />
