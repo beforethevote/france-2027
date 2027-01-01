@@ -24,12 +24,12 @@
     "status": "publie",
     "title": "Prenons un temps d'avance – Ma vision pour la France",
     "date": null,
-    "note": "PDF de 72 pages ; le site annonce 218 mesures.",
+    "note": "PDF de 72 pages, 74 engagements ; le site annonce 218 mesures.",
     "website": "https://attalpresident.fr/",
     "sources": [
       "SRC-0028"
     ],
-    "verified": "2026-12-14"
+    "verified": "2027-01-01"
   },
   {
     "candidate": "batho",
@@ -156,14 +156,14 @@
     "status": "partiel",
     "title": "Révolution écologique (livret) et premières propositions",
     "date": "2026-11-09",
-    "note": "Programme complet non publié au 10 décembre 2026 ; les volets social et immigration ne sont pas encore dévoilés.",
+    "note": "Programme complet non publié au 1er janvier 2027 : le site ne propose que le livret écologique ; les volets social et immigration ne sont pas dévoilés.",
     "website": "https://glucks2027.fr/",
     "sources": [
       "SRC-0036",
       "SRC-0015",
       "SRC-0020"
     ],
-    "verified": "2026-12-14"
+    "verified": "2027-01-01"
   },
   {
     "candidate": "kazib",
@@ -211,7 +211,7 @@
       "SRC-0038",
       "SRC-0039"
     ],
-    "verified": "2026-12-14"
+    "verified": "2027-01-01"
   },
   {
     "candidate": "legendre",
@@ -235,7 +235,7 @@
       "SRC-0015",
       "SRC-0022"
     ],
-    "verified": "2026-12-14"
+    "verified": "2027-01-01"
   },
   {
     "candidate": "markovic",
@@ -302,7 +302,7 @@
     "sources": [
       "SRC-0025"
     ],
-    "verified": "2026-12-14"
+    "verified": "2027-01-01"
   },
   {
     "candidate": "philippot",
@@ -339,17 +339,19 @@
       "SRC-0030",
       "SRC-0019"
     ],
-    "verified": "2026-12-25"
+    "verified": "2027-01-01"
   },
   {
     "candidate": "riner",
-    "status": "non_documente",
-    "title": null,
-    "date": null,
-    "note": "Aucun programme présidentiel analysé dans cette version.",
+    "status": "partiel",
+    "title": "Premières mesures (plan eau, vie chère, éducation)",
+    "date": "2026-12-26",
+    "note": "Mesures présentées en réunion publique en Guadeloupe ; pas de programme écrit consulté.",
     "website": null,
-    "sources": [],
-    "verified": "2026-12-14"
+    "sources": [
+      "SRC-0109"
+    ],
+    "verified": "2027-01-01"
   },
   {
     "candidate": "rohou",
@@ -386,7 +388,7 @@
       "SRC-0040",
       "SRC-0015"
     ],
-    "verified": "2026-12-14"
+    "verified": "2027-01-01"
   },
   {
     "candidate": "zemmour",

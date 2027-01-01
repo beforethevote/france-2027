@@ -186,12 +186,12 @@
         "SRC-0028"
       ],
       "verdict": "chiffrage_candidat",
-      "finding": "Le site du candidat évoque de son côté « environ 40 à 50 milliards d'euros ». Les deux documents du même candidat ne donnent pas le même ordre de grandeur ; aucune évaluation indépendante n'a été trouvée.",
+      "finding": "Le site du candidat évoquait de son côté « environ 40 à 50 milliards d'euros » le 14 décembre 2026 ; la page, modifiée le 17 décembre, n'affiche plus de montant. Aucune évaluation indépendante n'a été trouvée.",
       "evidenceSources": [
         "SRC-0029"
       ],
       "limits": "Les deux chiffres peuvent porter sur des périmètres différents.",
-      "verified": "2026-12-14"
+      "verified": "2027-01-01"
     }
   ]
 }

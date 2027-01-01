@@ -38,12 +38,12 @@ describe("âge légal en vigueur (fiche Service-Public du 27 février 2026)", ()
 describe("Smic à 1 700 € net", () => {
   it("calcule le gain à temps plein", () => {
     const r = smicScenario(1);
-    expect(r.monthly).toBe(222.07);
-    expect(r.yearly).toBe(2664.84);
-    expect(r.pct).toBeCloseTo(15.03, 1);
+    expect(r.monthly).toBe(198.06);
+    expect(r.yearly).toBe(2376.72);
+    expect(r.pct).toBeCloseTo(13.19, 1);
   });
   it("applique le prorata et borne la quotité", () => {
-    expect(smicScenario(0.5).monthly).toBeCloseTo(111.03, 1);
+    expect(smicScenario(0.5).monthly).toBeCloseTo(99.03, 1);
     expect(smicScenario(2).after).toBe(1700);
     expect(smicScenario(-1).after).toBe(0);
   });

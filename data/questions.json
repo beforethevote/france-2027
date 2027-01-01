@@ -198,9 +198,9 @@
     "id": "q-salaires",
     "theme": "pouvoir-achat",
     "text": "Que proposent-ils pour les salaires et le Smic ?",
-    "context": "Le Smic net est de 1 477,93 € par mois depuis le 1er juin 2026. Les prix ont augmenté de 2,8 % sur un an en novembre 2026, tirés par l'énergie (+18,6 %). Le pouvoir d'achat par unité de consommation a progressé de 13,4 % entre 2005 et 2025.",
+    "context": "Le Smic net est de 1 501,94 € par mois depuis le 1er décembre 2026. Les prix ont augmenté de 2,8 % sur un an en novembre 2026, tirés par l'énergie (+18,6 %). Le pouvoir d'achat par unité de consommation a progressé de 13,4 % entre 2005 et 2025.",
     "contextSources": [
-      "SRC-0076",
+      "SRC-0119",
       "SRC-0050",
       "SRC-0053"
     ],
@@ -212,17 +212,17 @@
     "positions": [
       {
         "candidate": "attal",
-        "summary": "Supprimer la CSG sur les revenus d'activité, jusqu'à 270 € nets de plus par mois.",
+        "summary": "Supprimer la CSG sur les 3 000 premiers euros bruts des revenus d'activité, jusqu'à 270 € nets de plus par mois.",
         "measures": [
           "Exemple : +270 € par mois pour 2 200 € net",
-          "Coût annoncé : 40 à 50 Md€, financé par des économies sociales",
+          "Coût : environ 40 Md€ par an selon le programme ; le site n'affiche plus de montant",
           "Objectif : +50 % de salaires en dix ans"
         ],
         "sources": [
           "SRC-0029",
           "SRC-0028"
         ],
-        "verified": "2026-12-14"
+        "verified": "2027-01-01"
       },
       {
         "candidate": "melenchon",
@@ -535,10 +535,11 @@
     "id": "q-deficit",
     "theme": "finances-publiques",
     "text": "Quelle trajectoire pour le déficit et la dette ?",
-    "context": "Le déficit public a atteint 5,1 % du PIB en 2025 (152,5 Md€) et la dette 119,0 % du PIB fin juin 2026. La charge d'intérêts passe de 65,7 Md€ en 2025 à 77,4 Md€ en 2026. Selon la Cour des comptes, il manquait 89,6 Md€ en 2025 pour simplement stabiliser la dette.",
+    "context": "Le déficit public a atteint 5,1 % du PIB en 2025 (152,5 Md€) et la dette 119,6 % du PIB fin septembre 2026. La charge d'intérêts passe de 65,7 Md€ en 2025 à 77,4 Md€ en 2026. Selon la Cour des comptes, il manquait 89,6 Md€ en 2025 pour simplement stabiliser la dette. La loi de finances pour 2027 vise un déficit de 5 % du PIB.",
     "contextSources": [
       "SRC-0074",
-      "SRC-0045"
+      "SRC-0118",
+      "SRC-0120"
     ],
     "indicators": [
       "deficit",
@@ -571,33 +572,43 @@
       },
       {
         "candidate": "le-pen",
-        "summary": "Le contre-budget du RN met en avant plus de 11 Md€ d'économies sur la contribution européenne ; pas de trajectoire complète dans les sources consultées.",
-        "measures": [],
+        "summary": "Déficit « sous les 3 % de la richesse nationale d'ici à 2030 » et règle d'or.",
+        "measures": [
+          "140 Md€ d'économies sur le quinquennat, selon LCP",
+          "Le contre-budget du RN met en avant plus de 11 Md€ sur la contribution européenne"
+        ],
         "sources": [
+          "SRC-0107",
           "SRC-0021"
         ],
-        "verified": "2026-12-14"
+        "verified": "2027-01-01"
       },
       {
         "candidate": "lisnard",
-        "summary": "« Réduction drastique des dépenses publiques », sans montant sur les pages consultées.",
-        "measures": [],
+        "summary": "Règle d'or sur les dépenses de fonctionnement, hors investissement ; 80 Md€ d'économies la première année.",
+        "measures": [
+          "Au moins 200 Md€ par an d'économies en fin de mandat, selon LCP",
+          "« Réduction drastique des dépenses publiques » (programme)"
+        ],
         "sources": [
+          "SRC-0107",
           "SRC-0034"
         ],
-        "verified": "2026-12-14"
+        "verified": "2027-01-01"
       },
       {
         "candidate": "melenchon",
         "summary": "Geler la part de la dette publique française détenue par la BCE ; suspendre la règle des 3 %.",
         "measures": [
+          "Contre-budget de LFI : 25 Md€ par an consacrés à la dette accumulée",
           "Financement direct par la BCE : interdit par l'article 123 du TFUE, selon Toute l'Europe"
         ],
         "sources": [
           "SRC-0024",
-          "SRC-0016"
+          "SRC-0016",
+          "SRC-0107"
         ],
-        "verified": "2026-12-14"
+        "verified": "2027-01-01"
       },
       {
         "candidate": "philippe",
@@ -614,25 +625,28 @@
       },
       {
         "candidate": "retailleau",
-        "summary": "Trajectoire de 197 Md€, dont 146 Md€ pour réduire le déficit ; règle d'or.",
+        "summary": "Déficit sous 3 % du PIB en 2031 et à 2,2 % en 2032 ; 197 Md€ d'économies, dont 146 Md€ pour réduire le déficit ; règle d'or.",
         "measures": [
-          "Les sous-totaux affichés ne se recoupent pas"
+          "Excédent primaire visé d'ici à 2030, selon LCP",
+          "Les sous-totaux affichés sur son site ne se recoupent pas"
         ],
         "sources": [
-          "SRC-0032"
+          "SRC-0032",
+          "SRC-0107"
         ],
-        "verified": "2026-12-14"
+        "verified": "2027-01-01"
       },
       {
         "candidate": "villepin",
-        "summary": "« Une trajectoire réaliste pour passer sous les 3 % de déficits ».",
+        "summary": "Trajectoire fixée par une loi organique ; déficit à 2,9 % du PIB en 2031, selon LCP.",
         "measures": [
-          "Prop. 001 et 002"
+          "Prop. 001 et 002 : « une trajectoire réaliste pour passer sous les 3 % de déficits »"
         ],
         "sources": [
-          "SRC-0040"
+          "SRC-0040",
+          "SRC-0107"
         ],
-        "verified": "2026-12-14"
+        "verified": "2027-01-01"
       }
     ]
   },
@@ -697,6 +711,17 @@
           "SRC-0033"
         ],
         "verified": "2026-12-14"
+      },
+      {
+        "candidate": "villepin",
+        "summary": "« Garantir un emploi ou une formation à tous les jeunes » ; rien de relevé sur l'assurance chômage.",
+        "measures": [
+          "Prop. 148"
+        ],
+        "sources": [
+          "SRC-0040"
+        ],
+        "verified": "2027-01-01"
       }
     ]
   },
@@ -1002,6 +1027,17 @@
           "SRC-0025"
         ],
         "verified": "2026-12-14"
+      },
+      {
+        "candidate": "villepin",
+        "summary": "Accélérer le recrutement de magistrats ; créer un « Secrétariat d'État à la Police Judiciaire ».",
+        "measures": [
+          "Prop. 018 et 026"
+        ],
+        "sources": [
+          "SRC-0040"
+        ],
+        "verified": "2027-01-01"
       }
     ]
   },
@@ -1273,6 +1309,15 @@
         "verified": "2026-12-14"
       },
       {
+        "candidate": "lisnard",
+        "summary": "Adaptation aux canicules : « Il faut installer des climatiseurs partout. » Aucun objectif d'émissions relevé.",
+        "measures": [],
+        "sources": [
+          "SRC-0105"
+        ],
+        "verified": "2027-01-01"
+      },
+      {
         "candidate": "melenchon",
         "summary": "-65 % d'émissions d'ici 2033 ; « règle verte ».",
         "measures": [],
@@ -1505,6 +1550,15 @@
         "verified": "2026-12-14"
       },
       {
+        "candidate": "lisnard",
+        "summary": "« Un plan d'investissement dans les infrastructures routières et ferroviaires », sans montant.",
+        "measures": [],
+        "sources": [
+          "SRC-0035"
+        ],
+        "verified": "2027-01-01"
+      },
+      {
         "candidate": "melenchon",
         "summary": "Interdiction des vols de nuit de 23 h à 6 h.",
         "measures": [],
@@ -1521,6 +1575,17 @@
           "SRC-0025"
         ],
         "verified": "2026-12-14"
+      },
+      {
+        "candidate": "villepin",
+        "summary": "« Nationaliser les autoroutes » ; « une obligation de desserte universelle quotidienne régulière ».",
+        "measures": [
+          "Prop. 231 et 113"
+        ],
+        "sources": [
+          "SRC-0040"
+        ],
+        "verified": "2027-01-01"
       }
     ]
   },
@@ -1744,12 +1809,17 @@
       },
       {
         "candidate": "melenchon",
-        "summary": "Cessez-le-feu et retrait russe ; tout changement de frontière soumis au vote des populations.",
-        "measures": [],
-        "sources": [
-          "SRC-0016"
+        "summary": "Cessez-le-feu, retrait des troupes russes et négociations ; soutien maintenu tant que dure la guerre, selon l'accord avec Les Écologistes.",
+        "measures": [
+          "« tant que cette guerre d'agression ne s'arrêtera pas, la France continuera de soutenir l'Ukraine »",
+          "Vote des populations sur tout changement de frontière : après la controverse, LFI a réaffirmé l'intégrité territoriale de l'Ukraine, selon Toute l'Europe",
+          "Opposé à l'adhésion de l'Ukraine à l'Union, selon Toute l'Europe"
         ],
-        "verified": "2026-12-14"
+        "sources": [
+          "SRC-0016",
+          "SRC-0106"
+        ],
+        "verified": "2027-01-01"
       },
       {
         "candidate": "philippe",
@@ -1768,6 +1838,15 @@
           "SRC-0019"
         ],
         "verified": "2026-12-14"
+      },
+      {
+        "candidate": "villepin",
+        "summary": "Aide financière et militaire inscrite dans la durée ; adhésion de l'Ukraine à l'Union européenne par étapes.",
+        "measures": [],
+        "sources": [
+          "SRC-0106"
+        ],
+        "verified": "2027-01-01"
       }
     ]
   },
@@ -1801,13 +1880,18 @@
       },
       {
         "candidate": "lisnard",
-        "summary": "Référendum pour trancher face aux juridictions supranationales ; « décentralisation radicale ».",
-        "measures": [],
+        "summary": "Retour au septennat renouvelable une fois ; gouverner « largement par ordonnances » dès l'été 2027 ; référendum possible sur toute loi.",
+        "measures": [
+          "Révision de l'article 11 de la Constitution",
+          "Subsidiarité inscrite dans la Constitution ; « décentralisation radicale »",
+          "Référendum pour trancher face aux juridictions supranationales"
+        ],
         "sources": [
+          "SRC-0108",
           "SRC-0034",
           "SRC-0022"
         ],
-        "verified": "2026-12-14"
+        "verified": "2027-01-01"
       },
       {
         "candidate": "melenchon",
@@ -1861,6 +1945,15 @@
     "indicators": [],
     "positions": [
       {
+        "candidate": "attal",
+        "summary": "Liberté d'informer : éducation aux médias comme « un enseignement aussi fondamental que lire, écrire et compter » ; conférences de presse régulières.",
+        "measures": [],
+        "sources": [
+          "SRC-0110"
+        ],
+        "verified": "2027-01-01"
+      },
+      {
         "candidate": "glucksmann",
         "summary": "Inscrire le droit à l'avortement et à la contraception dans la Charte des droits fondamentaux de l'Union.",
         "measures": [],
@@ -1868,6 +1961,15 @@
           "SRC-0020"
         ],
         "verified": "2026-12-14"
+      },
+      {
+        "candidate": "le-pen",
+        "summary": "Liberté d'informer : sur le secret des enquêtes, « à peu près la même législation qu'il existe en Grande-Bretagne » ; audiovisuel public réduit.",
+        "measures": [],
+        "sources": [
+          "SRC-0110"
+        ],
+        "verified": "2027-01-01"
       },
       {
         "candidate": "lisnard",
@@ -1886,6 +1988,28 @@
           "SRC-0016"
         ],
         "verified": "2026-12-14"
+      },
+      {
+        "candidate": "philippe",
+        "summary": "Liberté d'informer : conférences de presse régulières à l'Élysée ; maintien d'un audiovisuel public.",
+        "measures": [],
+        "sources": [
+          "SRC-0110"
+        ],
+        "verified": "2027-01-01"
+      },
+      {
+        "candidate": "villepin",
+        "summary": "« Interdire les dispositifs d'enregistrement dissimulés et garantir le droit à l'image des personnes privées ».",
+        "measures": [
+          "Prop. 179",
+          "Bureau de la presse présidentielle rapproché de l'Élysée"
+        ],
+        "sources": [
+          "SRC-0040",
+          "SRC-0110"
+        ],
+        "verified": "2027-01-01"
       }
     ]
   },
@@ -1952,6 +2076,17 @@
           "SRC-0019"
         ],
         "verified": "2026-12-14"
+      },
+      {
+        "candidate": "villepin",
+        "summary": "Un « consortium européen de modèles frontières » en intelligence artificielle.",
+        "measures": [
+          "Prop. 039"
+        ],
+        "sources": [
+          "SRC-0040"
+        ],
+        "verified": "2027-01-01"
       }
     ]
   },

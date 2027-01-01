@@ -162,13 +162,21 @@
         "sources": [
           "SRC-0074"
         ]
+      },
+      {
+        "label": "Objectif 2027 (loi de finances)",
+        "value": "5 % du PIB",
+        "sources": [
+          "SRC-0120"
+        ]
       }
     ],
     "sources": [
       "SRC-0059",
       "SRC-0047",
       "SRC-0052",
-      "SRC-0074"
+      "SRC-0074",
+      "SRC-0120"
     ],
     "limits": "Les chiffres sont révisés à chaque notification (avril et octobre). Série extraite le 14 décembre 2026 (mise à jour Eurostat du 21 octobre 2026).",
     "verified": "2026-12-14",
@@ -185,9 +193,9 @@
     "decimals": 1,
     "definition": "Dette brute consolidée des administrations publiques au sens de Maastricht, en valeur nominale.",
     "latest": {
-      "v": 119,
-      "period": "fin juin 2026",
-      "note": "Soit 3 595,5 Md€."
+      "v": 119.6,
+      "period": "fin septembre 2026",
+      "note": "Soit 3 631,2 Md€."
     },
     "series": [
       {
@@ -283,7 +291,7 @@
     },
     "extraSeries": {
       "label": "Série trimestrielle Insee, % du PIB",
-      "period": "T3 2023 – T2 2026",
+      "period": "T3 2023 – T3 2026",
       "points": [
         {
           "x": "2023 T3",
@@ -327,15 +335,20 @@
         },
         {
           "x": "2026 T1",
-          "y": 117.5
+          "y": 117.6
         },
         {
           "x": "2026 T2",
-          "y": 119
+          "y": 118.9
+        },
+        {
+          "x": "2026 T3",
+          "y": 119.6
         }
       ],
       "sources": [
-        "SRC-0046"
+        "SRC-0046",
+        "SRC-0118"
       ]
     },
     "comparison": {
@@ -378,38 +391,46 @@
     },
     "facts": [
       {
-        "label": "Dette fin juin 2026",
-        "value": "3 595,5 Md€",
+        "label": "Dette fin septembre 2026",
+        "value": "3 631,2 Md€",
         "sources": [
-          "SRC-0045"
+          "SRC-0118"
         ]
       },
       {
         "label": "Dont État",
-        "value": "2 942,1 Md€",
+        "value": "2 987,4 Md€",
         "sources": [
-          "SRC-0045"
+          "SRC-0118"
         ]
       },
       {
         "label": "Dont administrations de sécurité sociale",
-        "value": "309,4 Md€",
+        "value": "301,1 Md€",
         "sources": [
-          "SRC-0045"
+          "SRC-0118"
         ]
       },
       {
         "label": "Dont administrations publiques locales",
-        "value": "274,9 Md€",
+        "value": "274,6 Md€",
         "sources": [
-          "SRC-0045"
+          "SRC-0118"
         ]
       },
       {
         "label": "Dette nette",
-        "value": "3 366,8 Md€, soit 111,4 % du PIB",
+        "value": "3 409,8 Md€, soit 112,3 % du PIB",
         "sources": [
-          "SRC-0045"
+          "SRC-0118"
+        ]
+      },
+      {
+        "label": "Dette fin juin 2026 (première publication)",
+        "value": "3 595,5 Md€, soit 119,0 % du PIB ; ratio révisé à 118,9 %",
+        "sources": [
+          "SRC-0045",
+          "SRC-0118"
         ]
       },
       {
@@ -422,12 +443,13 @@
     ],
     "sources": [
       "SRC-0060",
+      "SRC-0118",
       "SRC-0045",
       "SRC-0046",
       "SRC-0074"
     ],
-    "limits": "La dette 2025 vaut 115,6 % dans la notification d'avril 2026 et 115,7 % dans celle d'octobre : l'écart tient aux révisions. Le ratio trimestriel fluctue avec le calendrier des émissions. Prochaine publication Insee annoncée pour le 18 décembre 2026.",
-    "verified": "2026-12-14",
+    "limits": "La dette 2025 vaut 115,6 % dans la notification d'avril 2026 et 115,7 % dans celle d'octobre : l'écart tient aux révisions. Le ratio trimestriel fluctue avec le calendrier des émissions. Prochaine publication Insee annoncée pour le 26 mars 2027.",
+    "verified": "2027-01-01",
     "irregular": false,
     "projection": false,
     "breakdown": null
@@ -442,7 +464,7 @@
     "latest": {
       "v": 57.3,
       "period": "2025",
-      "note": "Extraction d'octobre 2026 ; 57,2 % dans l'extraction de juillet."
+      "note": "Données Eurostat du 21 octobre 2026."
     },
     "series": [
       {
@@ -527,10 +549,10 @@
       },
       {
         "x": "2025",
-        "y": 57.2
+        "y": 57.3
       }
     ],
-    "seriesPeriod": "2005–2025, données annuelles (extraction de juillet 2026)",
+    "seriesPeriod": "2005–2025, données annuelles (données Eurostat du 21 octobre 2026)",
     "chart": "line",
     "comparison": {
       "period": "2025",
@@ -579,8 +601,8 @@
       "SRC-0061",
       "SRC-0074"
     ],
-    "limits": "Eurostat (57,2–57,3 %) et la Cour des comptes (56,6 %) ne retiennent pas le même périmètre : les deux chiffres ne se comparent pas directement. La répartition par fonction (retraites, santé, éducation, défense…) n'a pas pu être extraite dans cette version.",
-    "verified": "2026-12-14",
+    "limits": "Eurostat (57,3 %) et la Cour des comptes (56,6 %) ne retiennent pas le même périmètre : les deux chiffres ne se comparent pas directement. La répartition par fonction (retraites, santé, éducation, défense…) n'a pas pu être extraite dans cette version.",
+    "verified": "2027-01-01",
     "reference": null,
     "irregular": false,
     "projection": false,
@@ -597,7 +619,7 @@
     "latest": {
       "v": 52.2,
       "period": "2025",
-      "note": "Extraction d'octobre 2026 ; 52,1 % dans l'extraction de juillet."
+      "note": "Données Eurostat du 21 octobre 2026."
     },
     "series": [
       {
@@ -682,10 +704,10 @@
       },
       {
         "x": "2025",
-        "y": 52.1
+        "y": 52.2
       }
     ],
-    "seriesPeriod": "2005–2025, données annuelles (extraction de juillet 2026)",
+    "seriesPeriod": "2005–2025, données annuelles (données Eurostat du 21 octobre 2026)",
     "chart": "line",
     "comparison": {
       "period": "2025",
@@ -726,7 +748,7 @@
       "SRC-0062"
     ],
     "limits": "Les recettes totales sont plus larges que les seuls prélèvements obligatoires. Le détail par impôt n'a pas été relevé dans cette version.",
-    "verified": "2026-12-14",
+    "verified": "2027-01-01",
     "reference": null,
     "irregular": false,
     "projection": false,
@@ -1450,13 +1472,20 @@
     "decimals": 2,
     "definition": "Salaire minimum interprofessionnel de croissance, pour un temps plein (35 heures), net de cotisations.",
     "latest": {
-      "v": 1477.93,
-      "period": "depuis le 1er juin 2026",
-      "note": "Brut mensuel : 1 867,02 € ; horaire brut : 12,31 €."
+      "v": 1501.94,
+      "period": "depuis le 1er décembre 2026",
+      "note": "Brut mensuel : 1 897,35 € ; horaire brut : 12,51 €."
     },
     "series": null,
     "comparison": null,
     "facts": [
+      {
+        "label": "Revalorisation du 1er décembre 2026",
+        "value": "+1,6 %, un mois avant la date habituelle du 1er janvier",
+        "sources": [
+          "SRC-0119"
+        ]
+      },
       {
         "label": "Revalorisation du 1er juin 2026",
         "value": "+2,41 %, automatique, liée à l'inflation",
@@ -1473,11 +1502,12 @@
       }
     ],
     "sources": [
+      "SRC-0119",
       "SRC-0076",
       "SRC-0054"
     ],
     "limits": "Montant net indicatif pour un temps plein ; il varie selon la situation du salarié. Série historique et comparaison européenne non relevées.",
-    "verified": "2026-12-14",
+    "verified": "2027-01-01",
     "seriesPeriod": null,
     "chart": null,
     "reference": null,

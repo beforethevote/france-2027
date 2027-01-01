@@ -8,7 +8,7 @@
     "SRC-0082",
     "SRC-0003"
   ],
-  "verified": "2026-12-25",
+  "verified": "2027-01-01",
   "milestones": [
     {
       "date": "2026-07-01",
@@ -48,10 +48,11 @@
     },
     {
       "date": "2026-12-28",
-      "label": "Début de la période d'équité des temps de parole, contrôlée par l'Arcom (jusqu'au 8 mars).",
+      "label": "Début de la période d'équité des temps de parole (jusqu'au 8 mars), selon Toute l'Europe. L'Arcom n'avait pas encore publié son calendrier mis à jour au 1er janvier 2027.",
       "status": "prevu",
       "sources": [
-        "SRC-0003"
+        "SRC-0003",
+        "SRC-0122"
       ]
     },
     {
@@ -60,7 +61,8 @@
       "status": "prevu",
       "sources": [
         "SRC-0003",
-        "SRC-0082"
+        "SRC-0082",
+        "SRC-0123"
       ]
     },
     {
@@ -79,15 +81,17 @@
       "status": "prevu",
       "sources": [
         "SRC-0003",
-        "SRC-0083"
+        "SRC-0083",
+        "SRC-0004"
       ]
     },
     {
       "date": "2027-03-09",
-      "label": "Publication attendue de la liste officielle des candidats (au plus tard le quatrième vendredi précédant le premier tour).",
+      "label": "Publication attendue de la liste officielle des candidats (au plus tard le 19 mars, quatrième vendredi précédant le premier tour).",
       "status": "prevu",
       "sources": [
-        "SRC-0003"
+        "SRC-0003",
+        "SRC-0123"
       ]
     },
     {
@@ -208,9 +212,10 @@
     {
       "title": "Des temps de parole encadrés",
       "key": "Égalité stricte dès le 29 mars",
-      "text": "Équité du 28 décembre 2026 au 8 mars 2027, étendue au temps d'antenne du 9 au 28 mars, puis égalité stricte pendant la campagne officielle à partir du 29 mars.",
+      "text": "Équité du 28 décembre 2026 au 8 mars 2027, étendue au temps d'antenne du 9 au 28 mars, puis égalité stricte pendant la campagne officielle à partir du 29 mars. Ce calendrier est celui de Toute l'Europe ; l'Arcom annonce une mise à jour du sien.",
       "sources": [
-        "SRC-0003"
+        "SRC-0003",
+        "SRC-0122"
       ]
     },
     {
@@ -226,7 +231,7 @@
     {
       "title": "S'inscrire sur les listes électorales",
       "key": "Jusqu'au 5 mars 2027",
-      "text": "Jusqu'au vendredi 5 mars 2027 (jusqu'au 1er avril dans certaines situations), selon les sources publiées après le changement de dates. La page d'info.gouv.fr, en cours de mise à jour, indiquait encore le 12 mars. L'inscription est automatique pour les jeunes recensés à 16 ans. Il faut être français, avoir 18 ans la veille du scrutin et jouir de ses droits civils.",
+      "text": "Jusqu'au vendredi 5 mars 2027 (jusqu'au 1er avril dans certaines situations). L'inscription est automatique pour les jeunes recensés à 16 ans. Il faut être français, avoir 18 ans la veille du scrutin et jouir de ses droits civils.",
       "sources": [
         "SRC-0003",
         "SRC-0083",
